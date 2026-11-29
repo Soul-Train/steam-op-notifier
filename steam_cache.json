@@ -1650,6 +1650,19 @@
 "ts": "2026-09-11T13:11:40.717377+00:00",
 "verdict": "Very Positive"
 },
+"2113540": {
+"desc": "This is a journey without return When you wake up... In the strange space, the bronze gate that eats people, the strange rules of the game, and the ever-changing nightmare world appear in front of you Everything starts from here",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "\u68a6\u9b47\uff1a\u65e0\u5f52 Nightmare without return",
+"price": "$4.89",
+"release": "Sep 30, 2022",
+"ts": "2026-11-29T22:58:20.440406+00:00"
+},
 "2121510": {
 "desc": "Tenebris Somnia is a 2D retro survival horror adventure game with live action cutscenes created by an award winning film crew from Argentina. Unveil the depths of a disturbing story by solving puzzles and fighting horrible creatures. ...What if they aren't just nightmares?",
 "descriptors": [],
@@ -6875,6 +6888,21 @@
 "ts": "2026-08-27T00:24:38.574670+00:00",
 "verdict": "Very Positive"
 },
+"3376860": {
+"desc": "A time-travel romance visual novel where sweet dates quickly turn into a high-stakes mystery...as handsome boys around you start dying right before your eyes! Trapped between dreams and memories, fighting fate itself\u2014can you find a way to save everyone? Dear time traveler, welcome home.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "The Retrospection Of Tomorrow",
+"price": "$11.99",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T23:00:24.929551+00:00"
+},
 "3380950": {
 "desc": "DISCOPUP is a mystery game about a seal who wants to sneak inside a dogs-only party. Explore the city and meet shady characters as your search for the perfect dog costume.",
 "descriptors": [],
@@ -10618,6 +10646,18 @@
 "ts": "2026-09-30T15:32:17.026777+00:00",
 "verdict": "Very Positive"
 },
+"3991790": {
+"desc": "Heroes and villains fight the cosmos in this tactical roguelike! Every move unleashes an attack in quick battles that reward creative strategies. Combine necromancy, explosives, mimicry and more to thwart the evolving Astral threat!",
+"descriptors": [],
+"genres": [
+"Indie",
+"Strategy"
+],
+"name": "Attack of the Astrals",
+"price": "$9.59",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T23:00:20.805077+00:00"
+},
 "3992580": {
 "desc": "Play as Vroombi, a brave little robo-vacuum who needs to keep Lily's house nice and clean! Clean away dust, dirt and debris in this satisfying twist on an interactive cleaning simulator. What awaits little Vroombi at night? What is Lily scared of?",
 "descriptors": [
@@ -12706,12 +12746,9 @@
 "Free To Play"
 ],
 "name": "HoloTrials: Case Covered",
-"pct": 99,
 "price": "Free",
 "release": "Sep 9, 2026",
-"total": 78,
-"ts": "2026-09-11T13:11:17.464162+00:00",
-"verdict": "Very Positive"
+"ts": "2026-11-29T22:58:24.082978+00:00"
 },
 "4253570": {
 "desc": "Gently restore old objects by cleaning away layers of dust, rust, and time. Reshine is a minimalistic, relaxing experience: use a range of tools to watch years of grime disappear before your eyes. No management, no pressure - just you and the satisfaction of bringing vintage treasures back to life.",
@@ -15692,6 +15729,22 @@
 "ts": "2026-08-08T21:24:44.263502+00:00",
 "verdict": "Very Positive"
 },
+"4609470": {
+"desc": "Fight through evil monsters and demons in this Incremental RPG. Collect loot, unlock upgrades and recruit party members to destroy the Demon King. Use abilities strategically or set them to autocast and enjoy the ride.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Casual",
+"RPG"
+],
+"name": "Your party died again",
+"price": "$5.39",
+"release": "Nov 23, 2026",
+"ts": "2026-11-29T23:00:47.306772+00:00"
+},
 "4612650": {
 "desc": "Watch the behavior of the office clerks closely and find the one who is merely pretending to be human. You have only one bullet to survive this cycle. Make a mistake, and the anomaly will attack you.",
 "descriptors": [
@@ -18250,6 +18303,17 @@
 "release": "Nov 2, 2026",
 "ts": "2026-11-03T19:57:42.418626+00:00"
 },
+"4990940": {
+"desc": "Run your own PC shop with friends! Build and repair computers, diagnose faulty parts, stock shelves, set prices, sell hardware and custom PCs, serve customers, manage orders, upgrade your store, unlock new components and grow your business together.",
+"descriptors": [],
+"genres": [
+"Indie"
+],
+"name": "PC Store Together",
+"price": "$11.04",
+"release": "Nov 24, 2026",
+"ts": "2026-11-29T23:00:43.531475+00:00"
+},
 "4991240": {
 "desc": "Witch's Cabin Cleanup is a cozy organizing simulator where you sort 5,313 curios in a cluttered witch's cabin. Clean, learn spells, and restore order in a calm and atmospheric environment.",
 "descriptors": [],
@@ -18807,6 +18871,18 @@
 "release": "Nov 16, 2026",
 "ts": "2026-11-26T22:05:21.463722+00:00"
 },
+"5066090": {
+"desc": "A cozy first-person game about restoring stained glass. Relax and enjoy cleaning up dusty shards, as you match their shapes and colors, and rebuild six beautiful windows in a ruined mountain chapel. Unlock magical upgrades and take as long as you want, with no deadlines and no way to lose.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Simulation"
+],
+"name": "Piece and Quiet: A Stained Glass Restoration",
+"price": "$8.99",
+"release": "Nov 27, 2026",
+"ts": "2026-11-29T23:00:39.879294+00:00"
+},
 "5067360": {
 "desc": "Take on the role of a town\u2019s rules-driven (and reckless) bus driver in Thank You Bus Driver! Drive fast, slap faster, and toss any rulebreakers out of your bus to reach true victory: being appreciated.",
 "descriptors": [],
@@ -19060,6 +19136,23 @@
 "price": "Free",
 "release": "Nov 10, 2026",
 "ts": "2026-11-11T23:17:18.690086+00:00"
+},
+"5110520": {
+"desc": "2040. You wake in a city half-swallowed by another world. Dig anywhere, build anything - a shack, a castle, a fortress. Capture the monster girls roaming the wastes and they fight, work and live beside you. Every seventh night a horde comes. Raise walls, set traps and survive until dawn.",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"Early Access"
+],
+"name": "Monster Girls Survival & Craft 2040",
+"price": "$11.69",
+"release": "Nov 18, 2026",
+"ts": "2026-11-29T23:00:36.193219+00:00"
 },
 "5111890": {
 "desc": "&quot;Weeping Souls&quot; is a visual novel game. The player takes on the role of the protagonist and chooses the right path to ensure the safety of themselves and their friends. The game features multiple endings, determined by your choices.",
@@ -20059,6 +20152,21 @@
 "release": "Nov 12, 2026",
 "ts": "2026-11-17T23:45:46.058372+00:00"
 },
+"5390670": {
+"desc": "&quot;Deeper...&quot; is a short game about an obsessed diver. Diving accumulates DEEP, which you can spend to enhance your next dive. Your wife will faithfully wait and assist you but how long will you keep her worrying?",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Indie",
+"Free To Play"
+],
+"name": "Deeper...",
+"price": "Free",
+"release": "Nov 22, 2026",
+"ts": "2026-11-29T23:00:28.990302+00:00"
+},
 "5391260": {
 "desc": "Fish It!: Sort the Aquarium Shop is a cozy organizing simulator where you put back over 4,100 unique fish into their aquariums. Fill the tanks, unlock helpful abilities, and enjoy the satisfying loop of turning total aquatic chaos into a clean, well-organized shop at your own pace.",
 "descriptors": [],
@@ -20164,6 +20272,20 @@
 "price": "Free",
 "release": "Nov 11, 2026",
 "ts": "2026-11-16T19:08:29.214499+00:00"
+},
+"5451260": {
+"desc": "Your store. Your robot. Your code. A relaxed management game where you don't click to sell, you program. Your robot does exactly what your Java, C#, Python, JavaScript or C++ code tells it: walk to a rack, pick up tomatoes, take a customer's order, pack the bag.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Code Market",
+"price": "$8.99",
+"release": "Nov 16, 2026",
+"ts": "2026-11-29T23:00:51.002647+00:00"
 },
 "5457010": {
 "desc": "777 HERO is a pixel-art idle RPG that captures all the heart-pounding moments of pachinko! And of course! It's built so that even people who know nothing about pachinko can have plenty of fun, so don't worry! The controls are super simple too!",
@@ -20361,6 +20483,19 @@
 "price": "$0.79",
 "release": "Nov 24, 2026",
 "ts": "2026-11-26T00:50:27.611416+00:00"
+},
+"5569910": {
+"desc": "One morning, every color in town is gone. Grab a brush and bring it back: paint houses, cars, trees and towers until the gray city glows again. A calm, satisfying first-person incremental game \u2014 from a single brush to a paint cannon. Almost half a million square meters are waiting.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Paint the Town",
+"price": "$1.86",
+"release": "Nov 27, 2026",
+"ts": "2026-11-29T23:00:32.685750+00:00"
 },
 "564940": {
 "desc": "Alone With You is a bittersweet sci-fi adventure game that goes right for the heart. Escape a doomed space colony with the help of your troubled AI companion and four chatty holograms in this unique blend of adventure &amp; visual novel storytelling.",
