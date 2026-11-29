@@ -3534,6 +3534,20 @@
 "ts": "2026-08-27T22:45:27.006981+00:00",
 "verdict": "Very Positive"
 },
+"2715880": {
+"desc": "A co-op farming and crafting sim for up to 4 players where every job is done by hand. Grow crops through four seasons, work hands-on benches to bake, mill and cook, and deliver orders to pay off the farm's debt together. 90s small-town charm, no shortcuts.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Early Access"
+],
+"name": "Farmer's Diary",
+"price": "$11.99",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T01:49:58.912783+00:00"
+},
 "2719060": {
 "desc": "\u300cMaybe one day, I won't have to fight when I fly.\u300d",
 "descriptors": [
@@ -4325,12 +4339,9 @@
 "Racing"
 ],
 "name": "over the hill",
-"pct": 93,
-"price": "$19.99",
+"price": "$24.99",
 "release": "Oct 14, 2026",
-"total": 222,
-"ts": "2026-10-14T20:26:06.931487+00:00",
-"verdict": "Very Positive"
+"ts": "2026-11-29T01:47:02.290146+00:00"
 },
 "2933200": {
 "desc": "Tukoni: Forest Keepers is a cute &amp; cozy puzzle adventure. Play as Traveller, a forest spirit on a special journey, as you explore magical hand-drawn locations, meet charming characters, solve handcrafted puzzles, collect herbs and tea recipes, and help the forest prepare for the coming winter.",
@@ -4503,6 +4514,20 @@
 "total": 690,
 "ts": "2026-08-02T04:22:43.969910+00:00",
 "verdict": "Very Positive"
+},
+"2984800": {
+"desc": "Run a guitar shop by day. Smash monsters by night. \ud83c\udfb8",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie",
+"Simulation",
+"Early Access"
+],
+"name": "Double Whammy",
+"price": "$13.49",
+"release": "Nov 24, 2026",
+"ts": "2026-11-29T01:49:52.021018+00:00"
 },
 "2984850": {
 "desc": "Rita is a cozy adventure where a little chicklet solves word-based puzzles to transform the world around her. Follow her story across generations, meet her grandchicklet, and be a part of her legacy.",
@@ -5123,6 +5148,20 @@
 "total": 357,
 "ts": "2026-08-14T14:13:26.978690+00:00",
 "verdict": "Very Positive"
+},
+"3109590": {
+"desc": "Run your very own cat cafe! Lead your cats on adventures into a magical city, gather ingredients to cook scrumptious dishes, customize your dream cafe, and bring bliss to your loyal customers in this cozy management lifesim. \ud83d\udc31",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Cat Cafe Manager 2: Big City Bliss",
+"price": "$21.24",
+"release": "Nov 25, 2026",
+"ts": "2026-11-29T01:49:21.078726+00:00"
 },
 "3115160": {
 "desc": "Obliterate heretics in the name of the Emperor in Warhammer 40,000: Boltgun 2! Play as Ultramarine Malum Caedo or Sister of Battle Nyra Veyrath in this sequel to retro FPS Warhammer 40,000: Boltgun with MORE enemies, MORE weapons, and NEW ways to purge!",
@@ -5836,6 +5875,20 @@
 "total": 70,
 "ts": "2026-08-25T02:16:47.937221+00:00",
 "verdict": "Very Positive"
+},
+"3224600": {
+"desc": "Am I Nima is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Indie"
+],
+"name": "Am I Nima",
+"price": "$16.19",
+"release": "Nov 27, 2026",
+"ts": "2026-11-29T01:47:05.931996+00:00"
 },
 "3226060": {
 "desc": "&quot;Dream Echoes&quot; is an atypical top-down RogueLite ARPG centered on loot grinding and meta-progression. Explore the dream world, collect &quot;Concepts&quot;, and enjoy highly free combinative combat. Upon waking, gather &quot;Memories&quot; to carry some &quot;Concepts&quot; into your next adventure\u2026",
@@ -6976,6 +7029,19 @@
 "ts": "2026-08-09T21:25:51.823972+00:00",
 "verdict": "Very Positive"
 },
+"3425460": {
+"desc": "Become the owner of a game store! Organize shelves, repair CDs, negotiate profits, promote your store via live stream, and increase customer satisfaction.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Console Shop Simulator",
+"price": "$14.39",
+"release": "Nov 28, 2026",
+"ts": "2026-11-29T01:49:55.434522+00:00"
+},
 "3431300": {
 "desc": "Zone out on an endless drive through infinite scenic landscapes. Generate a unique world, set the scene to suit your mood, and just drive...",
 "descriptors": [],
@@ -7292,6 +7358,18 @@
 "total": 61,
 "ts": "2026-07-31T04:20:14.878378+00:00",
 "verdict": "Very Positive"
+},
+"3498700": {
+"desc": "A thrilling top-down shooter inspired by pinball mechanics. Master your weapon and use the recoil to control your ball, while protecting your mothership from waves of invading robots. Upgrade your equipment, polish your skills, and win the war!",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie"
+],
+"name": "Appulse",
+"price": "$10.39",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T01:49:31.451437+00:00"
 },
 "3499520": {
 "desc": "Piano in online multiplayer lobbies, with leaderboards, gamified training modes (ear, sheet, rhythm, 4K/7K and falling notes). Play any song using either a QWERTY computer/laptop keyboard or a piano. Convert any piano video or sheet music into falling notes tutorial/MIDI.",
@@ -7667,6 +7745,18 @@
 "total": 62,
 "ts": "2026-09-16T13:58:21.627516+00:00",
 "verdict": "Very Positive"
+},
+"3565090": {
+"desc": "Blow up blobs and battle bosses in co-op! Find your favorite goobie and master its abilities and evolutions. Combine mutations into unique builds and collect powerful evolving omens in this roguelite shooter.",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie"
+],
+"name": "Goobies 2",
+"price": "$9.59",
+"release": "Nov 27, 2026",
+"ts": "2026-11-29T01:49:28.010524+00:00"
 },
 "3565980": {
 "desc": "A late-night thrill turns into a nightmare. Olivia sneaks into Creepwood Wonderland Carnival with her boyfriend, expecting a fun night alone in the park. But something feels off. Distant footsteps. Faint whispers. Someone else is here\u2026 Watching.",
@@ -9021,6 +9111,18 @@
 "price": "$17.99",
 "release": "Nov 13, 2026",
 "ts": "2026-11-15T00:37:10.607054+00:00"
+},
+"3810590": {
+"desc": "Life is brief... But death? That's another story. Celestial is a competitive card game where experience is worth its weight in gold. Weave your tale with beautifully illustrated cards. Uncover powerful synergies to claim victory. Follow the paths of the Penumbra, or match wits against other players.",
+"descriptors": [],
+"genres": [
+"Strategy",
+"Free To Play"
+],
+"name": "Celestial Decks",
+"price": "Free",
+"release": "Nov 18, 2026",
+"ts": "2026-11-29T01:49:38.259824+00:00"
 },
 "3812600": {
 "desc": "Run a quaint electronics repair shop in mid-2000s Tokyo. Grow your business by carefully restoring iconic video game consoles, cell phones, music players, and other nostalgic devices. Talk to customers, hear their stories, and see how your decisions impact both their lives and your shop.",
@@ -11236,6 +11338,19 @@
 "price": "$17.99",
 "release": "Nov 9, 2026",
 "ts": "2026-11-10T22:08:20.916894+00:00"
+},
+"4088520": {
+"desc": "Welcome to the MEOWFACTORY! Automate production lines and manage limited space to achieve perfection. Connect machines with conveyor lines and minimize hand (well, paw) labour! In the near and depressing future, when the world is on the verge of destruction, ONLY MEOWORKERS can revive production!",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "MeowFactory",
+"price": "$14.44",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T01:50:02.313094+00:00"
 },
 "4092940": {
 "desc": "A shooting dopamine machine! Lucky Shot is a roguelike mag-builder FPS where you master different weapons, build wild combos, and break the game to reach massive high scores.",
@@ -13731,6 +13846,19 @@
 "ts": "2026-07-25T04:01:26.551005+00:00",
 "verdict": "Very Positive"
 },
+"4370210": {
+"desc": "You and your friend are locked in the same body! In this co-op adventure, learn to control the same character, venture into your spiritual realm, and unravel the machinations of the Samsara megastructure! Communication will be key!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Split Brain Samsara",
+"price": "$7.19",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T01:49:45.115258+00:00"
+},
 "4376090": {
 "desc": "This is a story about a strong-willed newlywed wife who begins to change after meeting a Black man. Due to his own inadequacy, the protagonist arranges a partner for her\u2014but the man she meets is a large, imposing figure, and from then on, she starts to change in unsettling ways\u2026",
 "descriptors": [],
@@ -15820,6 +15948,19 @@
 "ts": "2026-08-29T19:37:41.992477+00:00",
 "verdict": "Very Positive"
 },
+"4642320": {
+"desc": "Dig Dig Dino! is a game about digging... For dinosaurs bones and other treasure!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Dig! Dig! Dino!",
+"price": "$4.99",
+"release": "Nov 18, 2026",
+"ts": "2026-11-29T01:49:03.963412+00:00"
+},
 "4643090": {
 "desc": "Lilith has returned from the fantasy world to become your desktop companion. Watch her wander freely across your screen with lively animations and dynamic real-time behaviors. Spend cozy everyday moments together as she keeps you company and eases the stress of daily life.",
 "descriptors": [],
@@ -16079,6 +16220,20 @@
 "total": 57,
 "ts": "2026-08-06T04:01:53.156338+00:00",
 "verdict": "Very Positive"
+},
+"4667460": {
+"desc": "Wolf in Woof is a single-player Werewolf game where wolves hide among cute dog NPCs. Through speech, suspicion, alliances, voting, and deduction, players must uncover the hidden wolves\u2014enjoying tense mind games without matchmaking or social pressure.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "\u6c6a\u91cc\u4e2a\u72fc Wolf in Woof",
+"price": "$12.79",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T01:49:34.848030+00:00"
 },
 "4668220": {
 "desc": "Grow crops, automate production, and manage your own store. Turn fresh harvests into valuable products and create a wide range of goods. Optimize your workflow with efficient production chains and smart business decisions. Expand your facilities and build the fully automated farm-to-market business.",
@@ -16426,6 +16581,20 @@
 "total": 55,
 "ts": "2026-10-17T16:05:59.304569+00:00",
 "verdict": "Very Positive"
+},
+"4729050": {
+"desc": "A cozy train-themed idle game. Build your own train at the bottom of your screen, trade goods, carry passengers, and grow crops as you enjoy a relaxing journey through a beautiful pixel-art world.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Vibe Train",
+"price": "$7.19",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T01:49:17.637134+00:00"
 },
 "4732690": {
 "desc": "Arknights: Endfield is a 3D real-time strategy RPG from Gryphline. You will take on the role of the Endministrator of Endfield Industries, explore Talos-II, and defend and expand the frontiers of human civilization.",
@@ -18550,6 +18719,18 @@
 "ts": "2026-08-28T22:52:25.739360+00:00",
 "verdict": "Very Positive"
 },
+"5049560": {
+"desc": "Alone at School: Christmas is an atmospheric horror walking simulator. Arriving at school before everyone else on Christmas morning, you soon realize that someone, or something, is already waiting for you in the empty halls.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie"
+],
+"name": "Alone at  School:Christmas",
+"price": "$5.39",
+"release": "Nov 25, 2026",
+"ts": "2026-11-29T01:49:24.507363+00:00"
+},
 "5051080": {
 "desc": "Beat swarms of old people and take their bricks in this action roguelike. Rip them from their disgusting old hands. You need bricks. You need all the bricks for yourself because you\u2019re a slimy little brick weasel. You are like a brick vampire and bricks are the blood you need!",
 "descriptors": [],
@@ -18577,6 +18758,22 @@
 "price": "$2.54",
 "release": "Nov 18, 2026",
 "ts": "2026-11-19T02:12:07.844542+00:00"
+},
+"5052710": {
+"desc": "A live-action interactive romance. Lin Yu joins a travel dating show as its only male contestant after failing his exams. Meet four women in first person, shape relationships through dates and choices, and discover multiple endings. Is the love on camera real?",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Casual",
+"Indie",
+"RPG"
+],
+"name": "lucky me",
+"price": "$10.39",
+"release": "Nov 27, 2026",
+"ts": "2026-11-29T01:49:07.378987+00:00"
 },
 "5064170": {
 "desc": "Your weapons fire on their own. Your job is to keep moving. Wall-run, dash and bunny-hop through hordes of monsters across 11 worlds, and turn 71 weapons and 131 items into an unstoppable build. Play solo or in online co-op for up to 4 players.",
@@ -18825,6 +19022,17 @@
 "release": "Nov 3, 2026",
 "ts": "2026-11-05T17:02:11.896226+00:00"
 },
+"5102610": {
+"desc": "Grab your trusty bat and smash pi\u00f1atas in this colorful incremental game. Buy weapons, unlock upgrades, rebirth, and build your strangely arranged home. Everything is cute, everything is fine, and the pi\u00f1atas are definitely not alive.",
+"descriptors": [],
+"genres": [
+"Casual"
+],
+"name": "Kick The Pi\u00f1ata!",
+"price": "$3.39",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T01:49:41.672723+00:00"
+},
 "5103870": {
 "desc": "An AI-directed RPG that unfolds in real time.",
 "descriptors": [],
@@ -19058,6 +19266,22 @@
 "total": 51,
 "ts": "2026-10-11T15:15:29.360856+00:00",
 "verdict": "Very Positive"
+},
+"5165390": {
+"desc": "Local gangs got you laid off your shit job. In the urban jungle of possibilities, your survival instincts kick in to keep a roof over your head, find ways to make bread alone or with your buddies.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Indie",
+"Simulation",
+"Early Access"
+],
+"name": "HOOD",
+"price": "$7.99",
+"release": "Nov 27, 2026",
+"ts": "2026-11-29T01:50:05.761453+00:00"
 },
 "5166890": {
 "desc": "Post Office: Tidy Up! is a cozy sorting simulator where you shelve 3,360 parcels scattered across a postal depot by an earthquake. Read every label, find its courier, country and numbered slot, and restore order at your own pace.",
@@ -19623,6 +19847,18 @@
 "release": "Nov 13, 2026",
 "ts": "2026-11-15T21:28:22.626210+00:00"
 },
+"5303440": {
+"desc": "In the far future, explore an abandoned planet aboard three distinct vehicles. Drive deep beneath the sea, glide high amongst the clouds, and fly even higher in orbit. Immerse in the atmosphere, avoid eldritch dangers and figure out the truth in this two hours long cosmic horror adventure.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Free To Play"
+],
+"name": "The Temple",
+"price": "Free",
+"release": "Nov 24, 2026",
+"ts": "2026-11-29T01:49:14.219877+00:00"
+},
 "5303520": {
 "desc": "A short kinetic visual novel about nationality, prejudice, and doomed love. Set in the Free City of Danzig in the 30s, Amber Eyes tells the story of a Polish taxi driver hopelessly in love with a German man.",
 "descriptors": [],
@@ -20060,6 +20296,19 @@
 "release": "Nov 24, 2026",
 "ts": "2026-11-26T00:50:52.983347+00:00"
 },
+"5529210": {
+"desc": "Tidy up the auto repair shop! Sort the tools and spare parts, put everything in its place, clean off the dirt, and build a car piece by piece!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Auto Mechanic Tidy Up",
+"price": "$3.99",
+"release": "Nov 26, 2026",
+"ts": "2026-11-29T01:49:48.585328+00:00"
+},
 "5531790": {
 "desc": "Tidy up the oasis! Scoop the desert into your backpack, turn sand into gold and upgrade from a cotton glove to a full-blown sandstorm. Uncover a green oasis, hidden treasure and helpful robots, alone or with up to 3 friends in online co-op.",
 "descriptors": [],
@@ -20086,6 +20335,20 @@
 "price": "Free",
 "release": "Nov 17, 2026",
 "ts": "2026-11-24T19:53:22.097984+00:00"
+},
+"5558370": {
+"desc": "A small cutesy game where you provide magical potions to a variety of strange characters.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Free To Play"
+],
+"name": "Lavender's The One Stop Potion Shop",
+"price": "Free",
+"release": "Nov 24, 2026",
+"ts": "2026-11-29T01:49:10.831241+00:00"
 },
 "5568320": {
 "desc": "How much do you remember from school? Start with pinyin and arithmetic, then work your way up to China's university entrance exam in this single-player exam simulator. Write essays, show your work in math, and open your marked papers to see where you earned or lost points.",
@@ -20300,6 +20563,17 @@
 "total": 3717,
 "ts": "2026-07-19T04:18:50.151279+00:00",
 "verdict": "Overwhelmingly Positive"
+},
+"813780": {
+"desc": "42 Civilizations, 229 Campaign Missions, Singleplayer, Co-Op, Multiplayer, In-Game Editor, Mods, Cross-play...It is good to be the king.",
+"descriptors": [],
+"genres": [
+"Strategy"
+],
+"name": "Age of Empires II: Definitive Edition",
+"price": "$23.44",
+"release": "Nov 14, 2019",
+"ts": "2026-11-29T01:47:09.339729+00:00"
 },
 "821250": {
 "desc": "Sail, scavenge, and rescue survivors in a vibrant floating city-builder. Captain your drifters across the endless garbage sea to uncover soaked ruins, rusting factories, and stories from the old world.",
