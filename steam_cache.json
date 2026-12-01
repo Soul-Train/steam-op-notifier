@@ -7187,6 +7187,18 @@
 "ts": "2026-10-01T15:55:19.771533+00:00",
 "verdict": "Very Positive"
 },
+"3446770": {
+"desc": "Sakura Arms is a unique on-the-spot deck-building card game. Choose two Megami, combine their martial arts, anticipate your opponent\u2019s tactics, and build a 10-card deck after seeing both sides\u2019 selections.",
+"descriptors": [],
+"genres": [
+"Strategy",
+"Early Access"
+],
+"name": "Sakura Arms ~Radiant Duels~ ",
+"price": "$17.99",
+"release": "Nov 29, 2026",
+"ts": "2026-12-01T03:26:56.218756+00:00"
+},
 "3453910": {
 "desc": "The original cooking horror returns in an unhinged co-op experience for 1-4 players. Grill burgers, serve customers, and hit your quota before the kitchen turns into a nightmare. When Asset Joy begins her hunt, try to escape alive and extract your hard-earned cash to survive another shift.",
 "descriptors": [],
@@ -7251,6 +7263,18 @@
 "total": 75,
 "ts": "2026-10-16T19:49:13.126798+00:00",
 "verdict": "Very Positive"
+},
+"3479310": {
+"desc": "A challenging hand-drawn 2D platform game. Master the pogo technique and climb to the top of the tower, where its creator awaits.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie"
+],
+"name": "The Pogo Witch",
+"price": "$4.49",
+"release": "Nov 26, 2026",
+"ts": "2026-12-01T03:26:27.758468+00:00"
 },
 "3479420": {
 "desc": "Okko The Exiled is an action-packed adventure where you stomp, launch and bash your way through Kutala, a land of demons, on a quest to defeat the Demon Lord Yalda and link Okko\u2019s isolated world with the heavens.",
@@ -11573,7 +11597,7 @@
 "name": "Phantom Blade Zero",
 "price": "$59.99",
 "release": "Oct 28, 2026",
-"ts": "2026-10-29T15:48:20.201458+00:00"
+"ts": "2026-12-01T03:24:33.906438+00:00"
 },
 "4120790": {
 "desc": "A cozy sorting game set in a quiet Tokyo workshop. Clients bring you boxes of clutter: buttons, coins, gears, stamps. Sort, match, and piece everything together with satisfying ASMR clicks. No timers. Mistakes cost nothing. Just the joy of tidying up.",
@@ -14833,6 +14857,20 @@
 "ts": "2026-10-16T19:49:16.423318+00:00",
 "verdict": "Very Positive"
 },
+"4516210": {
+"desc": "Build a film and television empire in a living entertainment industry beginning in the 1980s. Create and manage productions, cast unique talent, outmaneuver rival studios, climb the box office and grab television ratings in this immersive, old-school tycoon sim.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Studio Sim",
+"price": "$15.19",
+"release": "Nov 27, 2026",
+"ts": "2026-12-01T03:26:45.653921+00:00"
+},
 "4516490": {
 "desc": "nudge is a cozy organization-sim about finding space for your work, mom, and huge assortment of gacha toys. Unbox over 50 collectibles from 8 unique sets, decorate your first apartment, and try to find room for everything in your life, including mom.",
 "descriptors": [],
@@ -15036,6 +15074,18 @@
 "total": 80,
 "ts": "2026-08-21T05:32:44.425157+00:00",
 "verdict": "Very Positive"
+},
+"4535780": {
+"desc": "In this adventure game, play as a scientist immune to a deadly virus. Scavenge for resources, develop a vaccine, and test it on Amber, a recently infected girl. Manage supplies, explore dangerous areas, and build a bond that could save humanity. Enjoy post-apocalyptic life with a zombie girl!",
+"descriptors": [],
+"genres": [
+"RPG",
+"Simulation"
+],
+"name": "Love is Undead",
+"price": "$6.39",
+"release": "Nov 27, 2026",
+"ts": "2026-12-01T03:26:38.525748+00:00"
 },
 "4535880": {
 "desc": "\u2605 Surreal dice-rolling roguelike about luck and greed \u2605 Feed your dice dumplings, collect game bending trinkets, roll too much and lose it all. Or get lucky, unlock King Fetus, meet God and you might just wake up.",
@@ -16697,6 +16747,18 @@
 "total": 51,
 "ts": "2026-07-26T04:24:40.232269+00:00",
 "verdict": "Very Positive"
+},
+"4738220": {
+"desc": "NGL Biathlon 2027 is a biathlon simulator. Pick an athlete from a large roster or create one, develop them in a career from junior to the Big Crystal Globe, build your own tournaments and take on human opponents online. Every discipline, relays included, and 15 tracks",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Sports"
+],
+"name": "NGL Biathlon 2027",
+"price": "$17.59",
+"release": "Nov 25, 2026",
+"ts": "2026-12-01T03:26:31.212590+00:00"
 },
 "4739040": {
 "desc": "\ud83d\udd25 UP TO 8-PLAYER HARDCORE DISCIPLINE SIMULATOR!!! \ud83d\udcaa Build power at max speed and WIN! Upload your target pics, use gadgets, and wreck faces in insane massive brawls! Dominate, sweat, and become the ABSOLUTE GOD OF DISCIPLINE!!! \ud83d\ude08",
@@ -18375,6 +18437,20 @@
 "release": "Nov 12, 2026",
 "ts": "2026-11-14T01:11:30.534329+00:00"
 },
+"4992770": {
+"desc": "A purely minimalist, text-based idle incremental game! Focused on time management and strategic planning, carefully prioritize your action queue under strict time limits. Death is inevitable, but every loop makes you stronger. Build your automation routines and break the infinite loop!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "Infinite Loop: Incremental",
+"price": "$3.59",
+"release": "Nov 26, 2026",
+"ts": "2026-12-01T03:26:42.104224+00:00"
+},
 "4995030": {
 "desc": "Unwind in a relaxing first-person Tidy Up game where you'll sort and arrange 5,648 treasures in a papercraft world. Level up, unlock new skills, and tally every coin. Play solo or tidy up together with friends. Supports up to 32 players in online co-op.",
 "descriptors": [],
@@ -18401,6 +18477,19 @@
 "total": 54,
 "ts": "2026-09-02T13:10:05.497462+00:00",
 "verdict": "Very Positive"
+},
+"4997480": {
+"desc": "Draw maps, make nations fight and create historical or fantasy timelapses with Mapping Creator: a tool to unleash creativity!",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Mapping Creator",
+"price": "$6.29",
+"release": "Nov 27, 2026",
+"ts": "2026-12-01T03:26:52.793507+00:00"
 },
 "5000170": {
 "desc": "A survival horror game for 1\u20134 players. Operate a giant drilling machine. Explore caves, collect valuables, and escape the creatures below. Return to the surface to sell what you found and buy upgrades and equipment. Play solo or in online co-op.",
@@ -18970,6 +19059,17 @@
 "price": "Free",
 "release": "Nov 19, 2026",
 "ts": "2026-11-22T22:18:14.682163+00:00"
+},
+"5088910": {
+"desc": "A challenging &amp; fast paced SINGLE PLAYER arcade-style beat 'em up!",
+"descriptors": [],
+"genres": [
+"Action"
+],
+"name": "DecoGear Dimensions",
+"price": "$11.99",
+"release": "Nov 23, 2026",
+"ts": "2026-12-01T03:26:59.704496+00:00"
 },
 "5088960": {
 "desc": "Let's show\u3008Yuu\u3009, the new student, around school. A short psycho-horror visual novel depicting a mysterious relationship with her, unfolding without context like a dream. The Steam version of an experimental retro game designed to fit on a single 3.5-inch floppy disk.",
@@ -19777,6 +19877,19 @@
 "release": "Oct 26, 2026",
 "ts": "2026-10-29T15:47:39.808876+00:00"
 },
+"5228390": {
+"desc": "Football manager inspired by 90s classics. Run your club, sign and sell players, and set tactics. Enjoy matches via results, spectator or interactive mode. Play solo, with up to 4 local managers or 8 online players. Includes an editor and patches.",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Sports",
+"Strategy"
+],
+"name": "PERSONAL COMPUTER SOCCER by David Minayo",
+"price": "$20.00",
+"release": "Nov 29, 2026",
+"ts": "2026-12-01T03:26:34.787668+00:00"
+},
 "5228920": {
 "desc": "Brick By Brick is a relaxing tidy-up game you can play solo or co-op with up to 5 players. Collect, sort, and place 18,490 bricks to rebuild a charming town. Unlock helpful abilities and watch scattered piles become finished buildings. One brick at a time!",
 "descriptors": [],
@@ -20404,6 +20517,20 @@
 "price": "$5.39",
 "release": "Nov 20, 2026",
 "ts": "2026-11-24T19:53:15.261994+00:00"
+},
+"5526720": {
+"desc": "Answer 911 calls with your own voice. Every caller hears what you say and answers back: panicked, confused, sometimes barely able to speak. Pull out the details that matter, find them on the map, and send police, fire, and EMS. Work the shift solo or with up to six dispatchers.",
+"descriptors": [
+5
+],
+"genres": [
+"Indie",
+"Simulation"
+],
+"name": "Dispatch Simulator",
+"price": "$19.99",
+"release": "Nov 20, 2026",
+"ts": "2026-12-01T03:26:49.183341+00:00"
 },
 "5527800": {
 "desc": "An asteroid will hit Earth in 90 days. The government held a tender, and one miner came with his own pickaxe. He asked for no money and said the asteroid would pay for itself. Dig 5,000,000 m\u00b3 in first person, solo or in online co-op for up to 8. Sell the ore and buy ship guns that fire as you dig.",
