@@ -2170,6 +2170,19 @@
 "ts": "2026-10-08T16:00:13.549797+00:00",
 "verdict": "Very Positive"
 },
+"2315020": {
+"desc": "Your choices matter in Froguelike where you play as a frog on a mission to eat all the bugs. Level up, choose new tongues and upgrades, become unstoppable and run straight into the swarm! Unlock all frogs, tongues, items and chapters to become the most powerful frog in the pond.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Froguelike",
+"price": "$2.39",
+"release": "Dec 2, 2026",
+"ts": "2026-12-02T22:18:31.541096+00:00"
+},
 "2320980": {
 "desc": "Welcome to Loftia, a cozy, multiplayer world where you can build towards a brighter, more sustainable future! Connect with friends both old and new, to farm, craft, explore, decorate, and create a meaningful impact - together.",
 "descriptors": [],
@@ -2666,6 +2679,20 @@
 "price": "$1.69",
 "release": "Oct 31, 2026",
 "ts": "2026-11-03T19:57:35.286237+00:00"
+},
+"2488340": {
+"desc": "A town sim where you raise generations of residents. Unlock new stores and facilities, help your residents find love, or cash in on the stock market!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Dream Town Island",
+"price": "$7.40",
+"release": "Nov 12, 2023",
+"ts": "2026-12-02T22:16:21.001061+00:00"
 },
 "2492670": {
 "desc": "Solid Snake's final mission. Five years after the Big Shell incident, in an era where war has become a business due to the rise of PMCs (Private Military Contractors). To stop Liquid Ocelot's uprising, the legendary hero Solid Snake faces his final battle.",
@@ -4108,6 +4135,21 @@
 "price": "$8.09",
 "release": "Nov 10, 2026",
 "ts": "2026-11-13T01:38:21.907845+00:00"
+},
+"2849750": {
+"desc": "A top-down destruction roguelite. Bring down every building on your grudge list and turn the living town against itself: gas stations and propane tanks take out the vigilantes, police and soldiers sent to stop you. Between runs, build and customize your Killdozer with new armor, guns and mounts.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Simulation"
+],
+"name": "KILLDOZER SIMULATOR",
+"price": "$8.99",
+"release": "Dec 1, 2026",
+"ts": "2026-12-02T22:18:18.211243+00:00"
 },
 "2854440": {
 "desc": "You, a military officer from our great autocratic motherland, must protect our precious rockets from the evil capitalist enemy in this revolutionary base building strategy game. Bribe! Surveil! Purge! Imbibe! The end justifies the means when you have to protect our invaluable rockets!",
@@ -8578,6 +8620,19 @@
 "ts": "2026-09-23T14:01:53.716562+00:00",
 "verdict": "Very Positive"
 },
+"3700120": {
+"desc": "Legion Warfare\uff0cRoguelike\uff0cLoot Grinding\uff0cSemi-Automated Combat\uff0cWestern Fantasy\uff0cTop-Down Combat. In the game, you will control the hero, lead a powerful army, release powerful magic, have a strong city defense, and coordinate resource collection to resist the enemy's strong attack",
+"descriptors": [],
+"genres": [
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "Magic Kingdom",
+"price": "$3.99",
+"release": "Dec 1, 2026",
+"ts": "2026-12-02T22:18:21.568887+00:00"
+},
 "3702120": {
 "desc": "You are trapped in the observatory of a star-obsessed professor atop Mount Clearveil. Plan your survival during the day, confront the darkness of the basement at night. Can you break the ritual and uncover the mystery?",
 "descriptors": [],
@@ -10883,6 +10938,20 @@
 "total": 655,
 "ts": "2026-08-27T00:25:02.989184+00:00",
 "verdict": "Very Positive"
+},
+"4013270": {
+"desc": "This is the trash can where all failed works gather. When you awaken, you come across three false Alices. In order to become the one true Alice, they attempt to kill each other. Who will become the real Alice? This is a visual novel where your decisions, will change the ending of the story.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Adventure"
+],
+"name": "The False Alice -Retold Tale-",
+"price": "$19.99",
+"release": "Nov 26, 2026",
+"ts": "2026-12-02T22:18:48.557271+00:00"
 },
 "4013510": {
 "desc": "Create unique creatures, use them to gather rare resources, and fuse them into even more powerful beings! This RPG combines classic exploration with a deep crafting system where your monsters are your ultimate tool for looting, combat, and discovery.",
@@ -14196,6 +14265,17 @@
 "ts": "2026-08-28T22:52:29.475946+00:00",
 "verdict": "Very Positive"
 },
+"4414620": {
+"desc": "Build miniature diorama scenes, piece by piece. Complete beautiful book nooks as you place furniture, decorations, and small details. Relax and enjoy the peaceful satisfaction of every detail falling into place, as you discover more about each moment in time.",
+"descriptors": [],
+"genres": [
+"Casual"
+],
+"name": "Book Nook",
+"price": "$7.99",
+"release": "Dec 1, 2026",
+"ts": "2026-12-02T22:18:38.407940+00:00"
+},
 "4415740": {
 "desc": "The Pale Mimic is an atmospheric horror set in the untamed Alaskan wilderness. As a high profile fugitive on the run, it\u2019s just you and your dog surviving in the chilling forests, until something else shows up uninvited.",
 "descriptors": [
@@ -14212,6 +14292,22 @@
 "total": 97,
 "ts": "2026-08-19T09:27:51.038883+00:00",
 "verdict": "Very Positive"
+},
+"4416070": {
+"desc": "Accompany Nai in her normal Sunday routine of watching TV, eating ramen and ruminating on her past.",
+"descriptors": [
+1,
+2,
+5
+],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Naishitai: The parts I'm missing.",
+"price": "$3.39",
+"release": "Nov 29, 2026",
+"ts": "2026-12-02T22:18:34.852290+00:00"
 },
 "4421010": {
 "desc": "You're broke, smash piggy banks, bills must be paid. A short active incremental game. Get money, upgrade, and get debt free!",
@@ -14789,6 +14885,21 @@
 "total": 69,
 "ts": "2026-09-09T13:19:52.580819+00:00",
 "verdict": "Very Positive"
+},
+"4507410": {
+"desc": "An interactive escape room game where your choices determine your fate. Right before a &quot;long holiday,&quot; you find yourself trapped in the office with beautiful women for unknown reasons. Collect clues, cooperate with them, and escape this place!",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"RPG",
+"Simulation"
+],
+"name": "Locked in love : The Office",
+"price": "$19.99",
+"release": "Nov 23, 2026",
+"ts": "2026-12-02T22:18:41.876995+00:00"
 },
 "4508020": {
 "desc": "Hole Is Mine is an incremental adventure about purifying a divine Hole. Dive inside and launch your Mini'Ohs to mine for you. Extract impurities, upgrade your power, and find hidden secrets to grow the Village, customizing your Mini'Ohs with incredible powers. The Hole has spoken!",
@@ -16669,6 +16780,20 @@
 "release": "Oct 29, 2026",
 "ts": "2026-11-02T19:02:14.836010+00:00"
 },
+"4725220": {
+"desc": "Slice, squeeze, and sell in this juicy incremental game. Upgrade your blade to make it bigger and sharper than ever, slice every fruit in existence, and sell their juice through the Pachinko shop to grow richer and unlock powerful upgrades through the Skill Tree.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Slice of Fortune",
+"price": "$3.99",
+"release": "Nov 26, 2026",
+"ts": "2026-12-02T22:18:24.909159+00:00"
+},
 "4727860": {
 "desc": "War Footing puts you in command of a nation's defenses. With limited time &amp; resources, and tension rising, can you build the military needed to save your country's independence?",
 "descriptors": [
@@ -17116,6 +17241,19 @@
 "total": 65,
 "ts": "2026-09-03T13:11:42.794751+00:00",
 "verdict": "Very Positive"
+},
+"4801600": {
+"desc": "&quot;Ten great war-chariots lead the vanguard.&quot; \u2014 Shijing 2D turn-based tactical RPG. Four cultural origins, procedurally generated continents, individual soldier recruitment and training, chain-of-command formations, hex-grid combat, fight outnumbered.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Strategy",
+"Early Access"
+],
+"name": "YuanRong",
+"price": "$16.99",
+"release": "Nov 23, 2026",
+"ts": "2026-12-02T22:18:51.959738+00:00"
 },
 "4809710": {
 "desc": "Paystreak is a top-down gold mining tycoon about running your own modern day gold rush. Take over a small claim, start by hand, and reinvest every ounce into machines, crews, and new land. Sell when the price is right and turn a struggling camp into a mining empire.",
@@ -17591,6 +17729,19 @@
 "total": 60,
 "ts": "2026-07-30T03:54:24.210383+00:00",
 "verdict": "Very Positive"
+},
+"4869280": {
+"desc": "A unique blend of Tower Defense, Deckbuilding and Real-Time Strategy: build fortifications, manage limited resources, cast spells, and decide which dark lords to save before the final battle against the forces of good. And don\u2019t forget to raise your kraken!",
+"descriptors": [],
+"genres": [
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "Defender of Darkness",
+"price": "$4.89",
+"release": "Nov 30, 2026",
+"ts": "2026-12-02T22:18:28.256800+00:00"
 },
 "4870430": {
 "desc": "Tidy Up History is a cozy cleaning sim where you inherit a chaotic museum. Tidy messy rooms, unlock new abilities, and find hidden keys to open new wings. Uncover historical knowledge to properly identify and showcase artifacts, returning the museum to its former glory.",
@@ -19521,6 +19672,19 @@
 "release": "Nov 9, 2026",
 "ts": "2026-11-10T22:08:55.438872+00:00"
 },
+"5178240": {
+"desc": "Pull 100,000 weeds! Zone out solo or chill and chat with up to 6 players in this endless weeding sim. Feed your goat to earn cash and unlock better weeding gear!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Just Weeding",
+"price": "$4.49",
+"release": "Nov 26, 2026",
+"ts": "2026-12-02T22:18:55.378075+00:00"
+},
 "5179280": {
 "desc": "Goddess Cultivation: Idle RPG is a fantasy idle JRPG. Summon goddesses, forge bonds, fight goblins &amp; minotaurs, and uncover a conspiracy. It blends turn-based combat, collection &amp; customization, balancing tactics with relaxed offline growth.",
 "descriptors": [
@@ -19834,6 +19998,20 @@
 "ts": "2026-10-02T15:16:12.137386+00:00",
 "verdict": "Very Positive"
 },
+"5220670": {
+"desc": "Run, jump, and race your way to the finish together! Create your own missions, collect a variety of BE@RBRICK(BEARBRICK), and explore a growing MMORPG world filled with adventure. Play, create, and connect your way. LET'S PLAY &amp; CONNECT!",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Casual",
+"Massively Multiplayer"
+],
+"name": "BE@RBRICK HEROES",
+"price": "Free",
+"release": "Nov 29, 2026",
+"ts": "2026-12-02T22:18:45.221410+00:00"
+},
 "5221510": {
 "desc": "The grand opening is tomorrow, and someone has helpfully unpacked the entire delivery onto the floor. Pick the flowers up an armful at a time, sort them by species into baskets, paint them in patterns, and have the place ready by morning. No timers, nobody watching. A cozy first-person tidy-up.",
 "descriptors": [],
@@ -20039,6 +20217,17 @@
 "price": "Free",
 "release": "Oct 21, 2026",
 "ts": "2026-10-30T15:30:05.011401+00:00"
+},
+"5279840": {
+"desc": "You're a robot that was left behind to clean up all of humanity's trash. Break down trash piece by piece and recycle them into tools, upgrades and a whole crew of helper bots. Stack up all the trash and restore the planet in this physics-driven incremental game. Play solo or invite up to 2 friends.",
+"descriptors": [],
+"genres": [
+"Simulation"
+],
+"name": "SCRAPSCRAP",
+"price": "$6.39",
+"release": "Dec 1, 2026",
+"ts": "2026-12-02T22:16:24.477645+00:00"
 },
 "5295330": {
 "desc": "Water TD is a tower defense game where the enemy is a real flood. Hundreds of thousands of drops pour downhill toward your base, piling up, finding gaps and carving the terrain as they go. Shoot it, burn it, zap it, or blow it back. Just don't expect the ground to hold.",
