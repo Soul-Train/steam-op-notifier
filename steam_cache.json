@@ -1045,6 +1045,21 @@
 "ts": "2026-10-09T15:43:49.687061+00:00",
 "verdict": "Very Positive"
 },
+"1731410": {
+"desc": "A hand-drawn, dark-fantasy roguelite deckbuilder where you build a run around gear, equipment and weapon mastery. Fight tactical card battles, and push deeper through a branching \u201cdungeon crawl\u201d structure.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Indie",
+"Strategy"
+],
+"name": "Monastery",
+"price": "$9.59",
+"release": "Dec 1, 2026",
+"ts": "2026-12-04T01:40:51.284177+00:00"
+},
 "1742440": {
 "desc": "COP BASTARD is a classic FPS set in early \u201990s Japan. Play as a tough detective and blast through waves of yakuza in relentless action inspired by \u201990s films. No puzzles, perks or upgrades - just corridors, enemies and the chance to spit in their faces.",
 "descriptors": [
@@ -2449,12 +2464,9 @@
 "RPG"
 ],
 "name": "Sephiria",
-"pct": 94,
-"price": "$8.99",
+"price": "$17.99",
 "release": "Jul 31, 2026",
-"total": 6395,
-"ts": "2026-08-01T04:19:18.817015+00:00",
-"verdict": "Very Positive"
+"ts": "2026-12-04T01:38:18.252524+00:00"
 },
 "2437330": {
 "desc": "A combo-based deckbuilding roguelike through a space-time loop: collect cards, receive blessings, add pets to your party, and grow stronger. Chain together cards in the right order for max power, and act before the enemy does. Build synergistic decks, find many secrets, and make BIG numbers!",
@@ -4196,6 +4208,20 @@
 "release": "Oct 29, 2026",
 "ts": "2026-10-30T15:30:12.183914+00:00"
 },
+"2870790": {
+"desc": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Dumpster Gang",
+"price": "$8.49",
+"release": "Dec 4, 2026",
+"ts": "2026-12-04T01:40:31.152750+00:00"
+},
 "2871010": {
 "desc": "Heroine, a close-combat magic-user, and her partner, an axe to fight and collect magical Tools!",
 "descriptors": [
@@ -4279,6 +4305,20 @@
 "total": 1937,
 "ts": "2026-08-13T14:20:04.500470+00:00",
 "verdict": "Very Positive"
+},
+"2885870": {
+"desc": "Become the custodian of a store dealing in occult antiquities. Explore the quaint and gloomy town of Undermere, where strange goings-on and dark mysteries abound. Find and identify arcane artefacts, use your collection to aid the townsfolk with their unusual problems \u2014 and remember to pet your cat!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Strange Antiquities",
+"price": "$17.99",
+"release": "Sep 17, 2025",
+"ts": "2026-12-04T01:39:00.409589+00:00"
 },
 "2895680": {
 "desc": "You are the lifeline supporting an expedition into the unknown. Keep both yourself and your squad alive by interpreting instrument readings, explore the facilities, and uncover something ancient and eager to be born.",
@@ -4900,6 +4940,21 @@
 "price": "Free",
 "release": "Nov 17, 2026",
 "ts": "2026-11-21T22:00:17.741314+00:00"
+},
+"3048420": {
+"desc": "A quiet town awaits death. Two young women fall in love.",
+"descriptors": [
+5
+],
+"genres": [
+"Casual",
+"Indie",
+"Free To Play"
+],
+"name": "Set Yourself on Fire",
+"price": "Free",
+"release": "Apr 24, 2026",
+"ts": "2026-12-04T01:38:21.535354+00:00"
 },
 "3048840": {
 "desc": "Hungry Horrors is a story-driven deckbuilder set in the folklore of the British Isles. Cook real traditional dishes, chain flavour synergies, meet mythical characters, and feed legendary Horrors before they feed on you.",
@@ -8432,6 +8487,19 @@
 "ts": "2026-09-24T13:58:43.622732+00:00",
 "verdict": "Very Positive"
 },
+"3681610": {
+"desc": "In this RPG, you befriend monsters from the DRAGON QUEST series, raise them up, synthesize new creatures, and pit them against other monsters in battle. Join fledgling monster wranglers Bianca and Nera as they set off on the adventure of a lifetime.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"RPG"
+],
+"name": "DRAGON QUEST MONSTERS: The Withered World",
+"price": "$59.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-04T01:41:01.645283+00:00"
+},
 "3681780": {
 "desc": "Feed your cute little monsters, then put them to work. No breaks, no unions, no mercy. Keep them productive long enough and your adorable workforce won't stay little: overfed and overworked, they'll swell into towering, monstrous beasts. Capitalism has never looked so squishy.",
 "descriptors": [],
@@ -8945,7 +9013,7 @@
 "name": "Virtue and a Sledgehammer",
 "price": "$14.99",
 "release": "Oct 27, 2026",
-"ts": "2026-10-28T15:41:19.389493+00:00"
+"ts": "2026-12-04T01:38:24.883781+00:00"
 },
 "3744190": {
 "desc": "A psychological horror adventure experienced through a &quot;selfie-cam&quot; perspective. Contradictions in the timeline, subtle anomalies in the footage\u2014every detail holds the key to the truth. Reconstruct her fragmented records, and uncover what was truly left behind.",
@@ -10867,6 +10935,19 @@
 "ts": "2026-08-21T05:30:54.469912+00:00",
 "verdict": "Overwhelmingly Positive"
 },
+"4004820": {
+"desc": "Freestyle Football 2 is a fast-paced, 5v5 match-based online multiplayer soccer game. Each position has a unique role, and you'll utilize a variety of strategies and skills to achieve victory with your team. Stylish play and unique characters transform the pitch into a stage.",
+"descriptors": [],
+"genres": [
+"Action",
+"Massively Multiplayer",
+"Sports"
+],
+"name": "FreeStyle Football 2",
+"price": "$29.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-04T01:40:41.128741+00:00"
+},
 "4009450": {
 "desc": "Petunia's Purgatory is a creepy-cute idle farming game that lives at the bottom of your screen. Grow cursed crops, feed the Elder God, and keep Petunia sane before her hallucinations invade your desktop.",
 "descriptors": [],
@@ -12287,6 +12368,19 @@
 "release": "Nov 8, 2026",
 "ts": "2026-11-15T21:27:57.170431+00:00"
 },
+"4188310": {
+"desc": "A hand-drawn comedy quiz about Chinese family terms and famous characters. Pick or drag the right character card through 5 themes and 23 chapters, from family dinners to Chinese classics. Get it wrong? Clear a 60-second rhythm-squatting challenge before you try again!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "What\u2019s father\u2019s father called?",
+"price": "$1.69",
+"release": "Nov 29, 2026",
+"ts": "2026-12-04T01:40:27.516252+00:00"
+},
 "4190960": {
 "desc": "LOST &amp; FOUND is a free to play dynamic sorting game. Match forms to the right items and build your own warehouse, or compete with your friends in multiplayer mode after your shift is over.",
 "descriptors": [],
@@ -12409,6 +12503,20 @@
 "total": 552,
 "ts": "2026-08-07T21:31:39.823721+00:00",
 "verdict": "Overwhelmingly Positive"
+},
+"4200960": {
+"desc": "The shadows are your ally. Return to the city as Garrett, master thief, in this remastered classic by Nightdive Studios. Pickpocket, prowl, and outsmart in a world where trust is a luxury and every stolen secret comes at a price.",
+"descriptors": [
+5
+],
+"genres": [
+"Action",
+"Adventure"
+],
+"name": "Thief: The Dark Project Remastered",
+"price": "$29.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-04T01:40:44.628181+00:00"
 },
 "4206910": {
 "desc": "Run your own Korean restaurant in Kimbap Heaven Simulator. Dive into a realistic cooking experience\u2014wash, blanch, and roll your way to success. Satisfy customers with delicious recipes, manage your finances, and expand your business to build a culinary empire.",
@@ -15485,6 +15593,22 @@
 "ts": "2026-08-30T19:38:04.309372+00:00",
 "verdict": "Very Positive"
 },
+"4567020": {
+"desc": "Cursed the womb that bears emptiness beneath its heart. For twenty-five years children have been born without souls, and a soul can only be restored by taking another\u2019s. Ilaya Cassette wants to know what\u2019s wrong with her. A gothic visual novel, fully voiced in Russian. Prologue and Part I out now.",
+"descriptors": [
+1,
+2,
+5
+],
+"genres": [
+"Adventure",
+"Indie"
+],
+"name": "AMEN: The Quiet Exodus",
+"price": "$10.79",
+"release": "Dec 1, 2026",
+"ts": "2026-12-04T01:40:24.114521+00:00"
+},
 "4568830": {
 "desc": "Astral Court DX is an arcade precision platformer! You're on death-row in a prison in Heaven, HOWEVER the Astral Court grants you with a chance at bail as long as you complete their death-defying trials! How will you weigh against justice?",
 "descriptors": [
@@ -15795,6 +15919,19 @@
 "total": 64,
 "ts": "2026-08-31T16:37:22.508261+00:00",
 "verdict": "Very Positive"
+},
+"4601470": {
+"desc": "You're a train conductor in a world that doesn't sleep anymore. People are losing their minds, and Wanderers hide among them. Your job sounds simple: get the train to the City, watch the passengers, and never forget that the train demands sacrifices.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"Simulation"
+],
+"name": "Going my way?",
+"price": "$8.49",
+"release": "Dec 1, 2026",
+"ts": "2026-12-04T01:40:34.521037+00:00"
 },
 "4602120": {
 "desc": "500 STABS. 20 MINUTES TO ESCAPE. A horror roguelite about stabbing yourself in the hand 500 times to escape a deadly trap. Can you make it out with all your fingers? Or will you bleed out on the table?",
@@ -19549,6 +19686,36 @@
 "release": "Nov 20, 2026",
 "ts": "2026-11-21T22:00:21.211460+00:00"
 },
+"5143140": {
+"desc": "Build your dream squad and unwind in a whimsical floating-island world! Treeworld: Sky Haven is a cozy idle RPG where you assemble cute heroes, gear up your party, conquer mysterious mazes, and progress effortlessly\u2014even while you relax.",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Adventure",
+"Casual",
+"Massively Multiplayer",
+"RPG"
+],
+"name": "Treeworld: Sky Haven",
+"price": "Free",
+"release": "Dec 1, 2026",
+"ts": "2026-12-04T01:40:48.037790+00:00"
+},
+"5152560": {
+"desc": "\ud83e\udd55Harvest an absurd number of carrots in a first-person incremental game. Start with hands, unlock tools and buy robots. Explore huge carrot fields, catch Mandrakes, and turn manual labor into harvesting automated system \ud83e\udd16",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Quadrillion Carrots",
+"price": "$5.09",
+"release": "Dec 3, 2026",
+"ts": "2026-12-04T01:40:58.216984+00:00"
+},
 "5155360": {
 "desc": "Rival gangs fight for control of Chicago. Pick a side, customize your weapons, and fight other players across a variety of action-packed game modes. Spin the block and take over the streets in this chaotic multiplayer FPS.",
 "descriptors": [
@@ -20535,6 +20702,19 @@
 "release": "Nov 12, 2026",
 "ts": "2026-11-17T23:46:03.383873+00:00"
 },
+"5404590": {
+"desc": "Save your family as &quot;Thoasten&quot;! Drag, aim, and flip: In this brutally hard 2D physics platformer, you fling yourself golf-style through a dangerous kitchen, defeat evil bread bosses, and chase the ultimate best time on the global speedrun leaderboard.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Toast Flipper",
+"price": "$3.59",
+"release": "Nov 30, 2026",
+"ts": "2026-12-04T01:40:54.632703+00:00"
+},
 "5413320": {
 "desc": "Silver Service is a cozy tidying game where you put 11,132 portions back where they belong aboard a cruise liner, solo or with up to 3 friends. Fill your tray, find the right display, unlock upgrades, and to unwind, grab your fishing rod and see what\u2019s hiding under the water.",
 "descriptors": [],
@@ -20694,6 +20874,19 @@
 "price": "$6.99",
 "release": "Nov 24, 2026",
 "ts": "2026-11-27T21:48:11.908704+00:00"
+},
+"5513980": {
+"desc": "One night, you casually start a livestream to show viewers around your room. From that night on, your peaceful everyday life begins to fall apart...",
+"descriptors": [
+5
+],
+"genres": [
+"Indie"
+],
+"name": "Haishin",
+"price": "$2.54",
+"release": "Nov 24, 2026",
+"ts": "2026-12-04T01:40:37.803630+00:00"
 },
 "5524170": {
 "desc": "Return to the flower shop for a Christmas tidy-up. Sort 16 festive flower varieties, stock gifts, decorate the tree, and discover the notes left behind.",
