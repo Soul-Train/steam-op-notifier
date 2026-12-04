@@ -1405,6 +1405,19 @@
 "release": "Oct 8, 2026",
 "ts": "2026-10-23T14:01:19.573701+00:00"
 },
+"1970220": {
+"desc": "Go forward. Kill enemies. Collect loot. Get stronger. And again. An unusual mix of genres will allow you to focus solely on the choice of equipment and upgrades.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Walk Hero",
+"price": "$8.49",
+"release": "Dec 2, 2026",
+"ts": "2026-12-04T23:40:17.997020+00:00"
+},
 "1983620": {
 "desc": "A metroidvania that combines the visual style of classic retro games with the fluid gameplay of modern titles. Explore different worlds, face challenging enemies and bosses, and absorb their powers to destroy the Core of Infinitevania.",
 "descriptors": [],
@@ -3464,6 +3477,19 @@
 "ts": "2026-07-28T03:58:30.374153+00:00",
 "verdict": "Very Positive"
 },
+"2686570": {
+"desc": "Waltz and Jam is a single-player action-adventure platformer following the adventures of Waltz, a pure soul, and Jam, his lovable dog companion. It is set in an afterlife born from a unique reimagination of the Seven Deadly Sins.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Casual"
+],
+"name": "Waltz and Jam",
+"price": "$21.24",
+"release": "Dec 2, 2026",
+"ts": "2026-12-04T23:40:10.811317+00:00"
+},
 "2695260": {
 "desc": "A marriage between first person exploration and visual novel, blessed with a sprinkle of puzzle gameplay. Immerse yourself in a period drama that intertwines romance with murder mystery, as a young cleric who must resist or give in to the charms of a strikingly beautiful maid.",
 "descriptors": [
@@ -3561,6 +3587,20 @@
 "total": 58,
 "ts": "2026-07-27T04:34:37.604058+00:00",
 "verdict": "Very Positive"
+},
+"2710920": {
+"desc": "Aeterna Lucis is our purest metroidvania yet and the sequel to Aeterna Noctis. Become the Queen of Light, explore a vast, hand-drawn interconnected world, awaken new powers and face epic bosses to stop the Supreme God Chaos.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Aeterna Lucis",
+"price": "$24.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-04T23:40:14.377615+00:00"
 },
 "2712590": {
 "pct": 94,
@@ -3702,6 +3742,34 @@
 "total": 4868,
 "ts": "2026-07-30T15:04:40.974681+00:00",
 "verdict": "Very Positive"
+},
+"2740170": {
+"desc": "Manage your own horse racing stables, breed and train future champions. Compete across diverse tracks, balance finances, manage staff, and expand your reach in the world of horse racing. Turn ambition into legacy, one choice at a time.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Racing",
+"RPG",
+"Simulation"
+],
+"name": "Horse Racing Manager",
+"price": "$19.99",
+"release": "Dec 4, 2026",
+"ts": "2026-12-04T23:40:32.545777+00:00"
+},
+"2743850": {
+"desc": "Tricky Madness is bringing back arcade fun and 2000s personality with extreme physics, unrealistic maps, insane speeds, big air and crazy tricks. It's not just about finding the fastest route. It's about finding every route, hitting everything and crafting the perfect run.",
+"descriptors": [],
+"genres": [
+"Racing",
+"Simulation",
+"Sports",
+"Early Access"
+],
+"name": "Tricky Madness",
+"price": "$7.99",
+"release": "Nov 15, 2024",
+"ts": "2026-12-04T23:38:00.068018+00:00"
 },
 "2760580": {
 "pct": 91,
@@ -5258,6 +5326,20 @@
 "total": 357,
 "ts": "2026-08-14T14:13:26.978690+00:00",
 "verdict": "Very Positive"
+},
+"3107930": {
+"desc": "Ready to take the ultimate internet culture exam? Face 100 questions about legendary memes, forgotten internet icons, and questionable cultural knowledge. Play solo or compete with friends and find out who spent their best years online.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"RPG",
+"Simulation"
+],
+"name": "MEMOLOGY 2: OLD TIMES",
+"price": "$0.59",
+"release": "Mar 3, 2025",
+"ts": "2026-12-04T23:38:03.760847+00:00"
 },
 "3109590": {
 "desc": "Run your very own cat cafe! Lead your cats on adventures into a magical city, gather ingredients to cook scrumptious dishes, customize your dream cafe, and bring bliss to your loyal customers in this cozy management lifesim. \ud83d\udc31",
@@ -9906,12 +9988,9 @@
 "Simulation"
 ],
 "name": "Invokyr",
-"pct": 95,
 "price": "$9.74",
 "release": "Oct 8, 2026",
-"total": 175,
-"ts": "2026-10-09T15:43:56.313214+00:00",
-"verdict": "Very Positive"
+"ts": "2026-12-04T23:38:07.750386+00:00"
 },
 "3883710": {
 "desc": "LET'S BE HONEST. You're in deep shit. Straitjacket locked tight. Hood over your head. And the atmosphere? Definitely not a dream vacation. But hey\u2026 it happened. You did what you did. And now you're here...",
@@ -12380,6 +12459,22 @@
 "price": "$1.69",
 "release": "Nov 29, 2026",
 "ts": "2026-12-04T01:40:27.516252+00:00"
+},
+"4189120": {
+"desc": "In Haven, magic thrives and debauchery is strictly forbidden. Defy a ruthless new ruler as you and your friends quest, loot, party, and battle your way across the kingdom to bring freedom back to its people.",
+"descriptors": [
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Debauchery & Magic",
+"price": "$19.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-04T23:40:50.122153+00:00"
 },
 "4190960": {
 "desc": "LOST &amp; FOUND is a free to play dynamic sorting game. Match forms to the right items and build your own warehouse, or compete with your friends in multiplayer mode after your shift is over.",
@@ -17276,16 +17371,12 @@
 "genres": [
 "Action",
 "Adventure",
-"Casual",
-"Early Access"
+"Casual"
 ],
 "name": "Jeffrey Eggstein",
-"pct": 93,
-"price": "$3.99",
-"release": "Jul 17, 2026",
-"total": 108,
-"ts": "2026-07-19T04:21:01.895072+00:00",
-"verdict": "Very Positive"
+"price": "$4.99",
+"release": "Dec 4, 2026",
+"ts": "2026-12-04T23:38:11.732630+00:00"
 },
 "4778330": {
 "desc": "Sardoinky is a weird, chill, hand drawn clicker about opening cans of sardines. Buy a can, crack it open and sell whatever is inside. Spend the cash on better cans and upgrades. Collect every fish and find out what the company is hiding.",
@@ -18766,6 +18857,20 @@
 "ts": "2026-09-02T13:10:05.497462+00:00",
 "verdict": "Very Positive"
 },
+"4996610": {
+"desc": "&quot;SEVEN DAYS: Strange Locked-Room Life&quot; is a suspenseful escape-room visual novel. You are a reporter trapped with a drug company heiress for seven days. Can you survive the mastermind\u2019s orders, uncover the truth, and escape before you lose your mind?",
+"descriptors": [
+5
+],
+"genres": [
+"RPG",
+"Simulation"
+],
+"name": "SEVEN DAYS: Strange Locked-Room Life",
+"price": "$8.09",
+"release": "Dec 2, 2026",
+"ts": "2026-12-04T23:40:25.198819+00:00"
+},
 "4997480": {
 "desc": "Draw maps, make nations fight and create historical or fantasy timelapses with Mapping Creator: a tool to unleash creativity!",
 "descriptors": [],
@@ -19599,6 +19704,20 @@
 "ts": "2026-09-19T12:50:24.232121+00:00",
 "verdict": "Very Positive"
 },
+"5129200": {
+"desc": "Build a football club from the lower leagues up. As the owner, hire your manager, discover players and develop young talent. Explore a detailed football world and shape your club over decades. Leave the team and tactics to your manager or have your say before each match.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Sports",
+"Strategy"
+],
+"name": "President FC: Football Club Owner",
+"price": "$14.86",
+"release": "Nov 30, 2026",
+"ts": "2026-12-04T23:40:46.639045+00:00"
+},
 "5130150": {
 "desc": "Put Back Stuff is a cozy organisation simulator where you put items back where they belong. Enjoy meditative, play at your pace organisation.",
 "descriptors": [],
@@ -19955,6 +20074,23 @@
 "total": 203,
 "ts": "2026-10-03T14:08:17.481247+00:00",
 "verdict": "Very Positive"
+},
+"5188230": {
+"desc": "The world broke a thousand years ago and no one is coming to fix it. Ashram Online is a classic tab-target MMORPG: four lineages, three eternal paths, real bosses and a first dungeon to solve. Fully voiced in 7 languages, with controller support. Earn everything. No pay-to-win.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"Massively Multiplayer"
+],
+"name": "Ashram Online",
+"price": "$9.99",
+"release": "Dec 1, 2026",
+"ts": "2026-12-04T23:40:43.135471+00:00"
 },
 "5189160": {
 "desc": "Start with a few shapes and build an army tens of thousands strong. Paint your troops onto the battlefield and send them to war against enormous hordes in this incremental auto battler where every unit is individually simulated.",
@@ -20373,6 +20509,19 @@
 "release": "Nov 3, 2026",
 "ts": "2026-11-04T16:45:11.612519+00:00"
 },
+"5275590": {
+"desc": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Early Access"
+],
+"name": "Dirt Town",
+"price": "$19.99",
+"release": "Dec 4, 2026",
+"ts": "2026-12-04T23:40:21.637238+00:00"
+},
 "5279620": {
 "desc": "Halloween On Goober Street is a first-person horror-comedy taking place on Halloween night. Players must Trick-or-Treat their way to 100 candies or face the consequences. With lots of fun interactions and scares with the zippiest of characters, this Halloween night is one sure to be remembered.",
 "descriptors": [],
@@ -20715,6 +20864,19 @@
 "release": "Nov 30, 2026",
 "ts": "2026-12-04T01:40:54.632703+00:00"
 },
+"5406740": {
+"desc": "Top-down racing for people who love a good fight for a corner. AI drivers defend and make mistakes. Tyres wear and grip best when warm. Rubber builds up on the line, and in changing weather the track dries where the cars drive. Best played with a controller. Race a season or go online.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Racing",
+"Sports"
+],
+"name": "Corner Cutters",
+"price": "$12.74",
+"release": "Dec 3, 2026",
+"ts": "2026-12-04T23:40:39.659196+00:00"
+},
 "5413320": {
 "desc": "Silver Service is a cozy tidying game where you put 11,132 portions back where they belong aboard a cruise liner, solo or with up to 3 friends. Fill your tray, find the right display, unlock upgrades, and to unwind, grab your fishing rod and see what\u2019s hiding under the water.",
 "descriptors": [],
@@ -20782,6 +20944,19 @@
 "price": "$4.79",
 "release": "Nov 12, 2026",
 "ts": "2026-11-16T19:08:32.869200+00:00"
+},
+"5458160": {
+"desc": "RIP ME! is a pixel-art booster pack incremental. Rip packs, pull shiny hits, clean and grade your best cards, then show them off in your display case. Build a Rip Bot, chase God Packs and misprints across an ever-growing lineup of series, and hunt the legendary Grails.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "RIP ME!",
+"price": "$3.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-04T23:40:36.062136+00:00"
 },
 "5458210": {
 "desc": "A chaotic online co-op building game for 1\u20138 players. Make bricks, build a giant pyramid and turn a small operation into a massive automated production line. Work together, hire help and find increasingly ridiculous ways to get those bricks to the top.",
@@ -20966,6 +21141,17 @@
 "price": "Free",
 "release": "Nov 17, 2026",
 "ts": "2026-11-24T19:53:22.097984+00:00"
+},
+"5541730": {
+"desc": "Run a hospital's night lab by hand. Open each sample capsule, label the tubes, spin the centrifuge and check every result before you stamp it. Buy machines and desk toys, paint the walls, or bring a friend.",
+"descriptors": [],
+"genres": [
+"Simulation"
+],
+"name": "Night Lab",
+"price": "$8.49",
+"release": "Dec 2, 2026",
+"ts": "2026-12-04T23:40:28.882617+00:00"
 },
 "5558370": {
 "desc": "A small cutesy game where you provide magical potions to a variety of strange characters.",
