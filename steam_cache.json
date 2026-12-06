@@ -2631,6 +2631,21 @@
 "ts": "2026-07-30T03:54:20.919892+00:00",
 "verdict": "Very Positive"
 },
+"2471390": {
+"desc": "BloodRush: Undying Wish is an extremely fast-paced hack n' slash roguelike set in a gothic, undying world. Dash, shoot and strike with ability combos, weaving between enemies like an improvised dance. Death is gone; bring her back.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Indie"
+],
+"name": "BloodRush: Undying Wish",
+"price": "$7.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-06T02:02:00.314222+00:00"
+},
 "2477710": {
 "desc": "A cozy creature-collecting life sim with deep creature care, roguelite action, and a focus on nurturing, discovery, and atmosphere. Raise adorable Nimbits, build cozy custom habitats, and explore the shifting Underwild to uncover rare species and support their conservation.",
 "descriptors": [],
@@ -3207,6 +3222,20 @@
 "total": 80,
 "ts": "2026-07-25T04:01:39.982244+00:00",
 "verdict": "Very Positive"
+},
+"2594620": {
+"desc": "Grab your sketchbook,\u00a0relax, explore, and draw in your very own Figure Drawing Garden - an immersive virtual garden designed for you to practice and improve at figure drawing.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Animation & Modeling"
+],
+"name": "Figure Drawing Garden",
+"price": "$13.59",
+"release": "Dec 1, 2026",
+"ts": "2026-12-06T02:02:35.237387+00:00"
 },
 "2599270": {
 "desc": "Follow Chud on his fight against Dr Soystein's 'jak army in this spine-tingling survival shooter. NOW FEATURING BADLANDSCHUGS",
@@ -4275,6 +4304,19 @@
 "price": "$11.74",
 "release": "Oct 29, 2026",
 "ts": "2026-10-30T15:30:12.183914+00:00"
+},
+"2861730": {
+"desc": "You're the last chef in a post-apocalyptic world. Attract adventurers with monstrous food, make them sign contracts with the Food Devils and organize expeditions to collect wicked ingredients! Customize your characters, build the perfect restaurant and plan every move in this Tactics-RPG Roguelite.",
+"descriptors": [],
+"genres": [
+"RPG",
+"Strategy",
+"Early Access"
+],
+"name": "Food Devils",
+"price": "$17.99",
+"release": "Nov 24, 2026",
+"ts": "2026-12-06T02:02:14.132908+00:00"
 },
 "2870790": {
 "desc": "Play as a gang of mischievous raccoons in this chaotic co-op sandbox for 1-4 players. Complete ridiculous missions, steal everything you can carry, and outsmart a relentless Exterminator determined to throw your gang behind bars.",
@@ -9261,6 +9303,19 @@
 "ts": "2026-10-12T18:27:46.173677+00:00",
 "verdict": "Very Positive"
 },
+"3788110": {
+"desc": "A fantasy party game for up to 8 players, where everyone joins in from their phones. Type what you want to do, vote for the best idea, and roll dice to see if it works!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"RPG"
+],
+"name": "DungeonBox",
+"price": "$22.49",
+"release": "Dec 4, 2026",
+"ts": "2026-12-06T02:02:24.696730+00:00"
+},
 "3788590": {
 "desc": "Sign is a visual novel series that blends fantasy, urban life, and adventure. The story follows Lyra, a high school girl who encounters Cygnus, a witch from another world. Together, they embark on a journey to reclaim the witch\u2019s lost powers.",
 "descriptors": [
@@ -10871,6 +10926,20 @@
 "total": 77,
 "ts": "2026-09-30T15:32:17.026777+00:00",
 "verdict": "Very Positive"
+},
+"3989790": {
+"desc": "Explore, race, and freeride in Cranked and experience the raw thrill of downhill mountain biking. It\u2019s fast, responsive, and grounded -- we're chasing what it really feels like to ride. Easy to pick up, impossible to put down, and packed with virtually endless skill depth.",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie",
+"Racing",
+"Simulation"
+],
+"name": "Cranked",
+"price": "$25.49",
+"release": "Dec 1, 2026",
+"ts": "2026-12-06T02:02:21.126267+00:00"
 },
 "3991790": {
 "desc": "Heroes and villains fight the cosmos in this tactical roguelike! Every move unleashes an attack in quick battles that reward creative strategies. Combine necromancy, explosives, mimicry and more to thwart the evolving Astral threat!",
@@ -13133,6 +13202,18 @@
 "total": 58,
 "ts": "2026-09-26T13:33:47.763809+00:00",
 "verdict": "Very Positive"
+},
+"4264410": {
+"desc": "WELCOME TO THE \u201cSTEP THEATER\u201d :) \u201cSTEP THEATER\u201d is a vibrant rhythm game where the story unfolds and the screen comes closer to success with every step you take. Dive in and enjoy this charming, vibrant drama!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "STEP THEATER",
+"price": "$6.38",
+"release": "Dec 2, 2026",
+"ts": "2026-12-06T02:02:28.256649+00:00"
 },
 "4268590": {
 "desc": "Func Key is a word-spelling roguelike deckbuilder where your keyboard is your class: six boards, six different ways to play. Spell words, build your board, and bend the rules with mods, all to the soothing thock of the mechanical keyboard.",
@@ -16775,6 +16856,23 @@
 "release": "Nov 18, 2026",
 "ts": "2026-11-21T22:00:24.873206+00:00"
 },
+"4676660": {
+"desc": "Return to Campus 2 brings back absurd open-world comedy, now with online multiplayer! Play as a super-rich heir exploring a modern city and a medieval world. Complete quests, meet NPCs, cruise around, pick fights, and cause chaos across two eras.",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Free To Play"
+],
+"name": "Return to Campus II: Billionaire Heir Goes to School",
+"price": "Free",
+"release": "Dec 4, 2026",
+"ts": "2026-12-06T02:02:03.784609+00:00"
+},
 "4676750": {
 "desc": "Pixel-art isekai roguelike dungeon crawler! 5 classes, mix skills &amp; items freely in turn-based combat across deadly random dungeons. Fight goblins, orcs, undead; collect artifacts, beat hidden bosses. Death = rebirth, endless builds await. Become the hero saving the kingdom!",
 "descriptors": [],
@@ -17011,6 +17109,18 @@
 "price": "$17.99",
 "release": "Oct 29, 2026",
 "ts": "2026-11-02T19:02:14.836010+00:00"
+},
+"4714820": {
+"desc": "Super Reap is a cozy active incremental harvesting game where you swing your scythe through wildly overgrown crops, sell resources for coins, unlock talents, skill cards, gear, and new harvesting methods, and transform a rundown farm into an efficient reaping paradise.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "SuperReap",
+"price": "$4.79",
+"release": "Dec 1, 2026",
+"ts": "2026-12-06T02:02:31.772265+00:00"
 },
 "4725220": {
 "desc": "Slice, squeeze, and sell in this juicy incremental game. Upgrade your blade to make it bigger and sharper than ever, slice every fruit in existence, and sell their juice through the Pachinko shop to grow richer and unlock powerful upgrades through the Skill Tree.",
@@ -19321,6 +19431,19 @@
 "release": "Nov 27, 2026",
 "ts": "2026-11-29T01:49:07.378987+00:00"
 },
+"5061290": {
+"desc": "A cozy first-person sorting game set in a cluttered 1980s basement. Find thousands of scattered dice, identify their sets and return each one to the correct display. Play solo or in co-op, choose a fantasy class and unlock magical powers that make sorting easier.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Roll for Order: Sort Every Set!",
+"price": "$5.39",
+"release": "Dec 1, 2026",
+"ts": "2026-12-06T02:02:10.659067+00:00"
+},
 "5064170": {
 "desc": "Your weapons fire on their own. Your job is to keep moving. Wall-run, dash and bunny-hop through hordes of monsters across 11 worlds, and turn 71 weapons and 131 items into an unstoppable build. Play solo or in online co-op for up to 4 players.",
 "descriptors": [],
@@ -19391,6 +19514,22 @@
 "price": "$1.69",
 "release": "Nov 10, 2026",
 "ts": "2026-11-15T21:28:15.316174+00:00"
+},
+"5069820": {
+"desc": "Corruption stains a prosperous age. New clerk Xie Ning hits a drowning murder and serial slayings in Luanyang. Ghost tales spread. Choose evidence or heart. Under the Jade Gate: Ancient crime interactive game. Outwit killers, meet unique people. Your choices shape all endings.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Casual",
+"RPG",
+"Simulation"
+],
+"name": "Under the Jade Gate",
+"price": "$7.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-06T02:02:07.227083+00:00"
 },
 "5084260": {
 "desc": "Help Fireboy and Watergirl explore the Forest Temple, the first game in the series. Play solo or team up with a friend locally or via Steam's Remote Play Together!",
@@ -19527,6 +19666,24 @@
 "total": 50,
 "ts": "2026-10-06T18:45:56.361994+00:00",
 "verdict": "Very Positive"
+},
+"5096020": {
+"desc": "A tactical PvP card RPG in a world run by mercenaries. Climb the rankings in short, brutal real-time battles, recruit legendary fighters, and build a deck around your Commander. Seize territory with your alliance and get to know your crew off the battlefield.",
+"descriptors": [
+1,
+2,
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Massively Multiplayer",
+"RPG"
+],
+"name": "LYSSA: Goddess of Rage",
+"price": "Free",
+"release": "Dec 4, 2026",
+"ts": "2026-12-06T02:02:17.623663+00:00"
 },
 "5097840": {
 "desc": "A wizard-academy library has vanished under its own books. Hire gnomes, unlock shelves, and let the tidying run itself \u2014 a cozy idle game about turning magical chaos into calm, one neatly filed spellbook at a time.",
@@ -20544,6 +20701,19 @@
 "price": "$6.39",
 "release": "Dec 1, 2026",
 "ts": "2026-12-02T22:16:24.477645+00:00"
+},
+"5292590": {
+"desc": "You awaken from a long sleep as a robot. All you know is that this game is called PW7A. Turn your insights into the power to open new paths in this compact 2D pixel-art puzzle adventure.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "PW7A",
+"price": "$2.54",
+"release": "Dec 1, 2026",
+"ts": "2026-12-06T02:01:56.834950+00:00"
 },
 "5295330": {
 "desc": "Water TD is a tower defense game where the enemy is a real flood. Hundreds of thousands of drops pour downhill toward your base, piling up, finding gaps and carving the terrain as they go. Shoot it, burn it, zap it, or blow it back. Just don't expect the ground to hold.",
