@@ -1133,6 +1133,20 @@
 "release": "Oct 19, 2026",
 "ts": "2026-10-29T15:47:57.934315+00:00"
 },
+"1764530": {
+"desc": "Sailing simulator featuring realistic sailing physics and a vast open world to explore. Embark on cargo delivery missions, customize your boat, try fishing and cooking. A relaxing day sail, or an epic ocean voyage? Your sailing adventure starts here!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Sailwind",
+"price": "$24.99",
+"release": "Dec 5, 2026",
+"ts": "2026-12-06T23:04:26.213241+00:00"
+},
 "1796580": {
 "desc": "Sorry We're Closed is an eccentric story-driven survival horror game about demons, angels and what happens when both sides collide. A mix of classic fixed-camera exploration and arcade-style shooting where Michelle must use her Third Eye to see between worlds, uncover secrets and solve puzzles.",
 "descriptors": [
@@ -3061,6 +3075,19 @@
 "total": 96,
 "ts": "2026-09-24T13:58:36.915304+00:00",
 "verdict": "Very Positive"
+},
+"2540650": {
+"desc": "After chance meetings in your second year of college, decide how you want to spend the last two years of undergrad with your friends\u2014 both old and new\u2014 in this partially customizable amare visual novel.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Early Access"
+],
+"name": "Keyframes",
+"price": "$24.99",
+"release": "Dec 1, 2026",
+"ts": "2026-12-06T23:04:05.784803+00:00"
 },
 "2542020": {
 "desc": "Shatter the shackles of time as you jump, swing, and slash through a fantastic world in this love letter to classic 3D action platformers. Zirian, accompanied by his mechanical Cuckoo, must save his sister from a mysterious Clock Tower that has plunged the land into eternal night.",
@@ -7247,6 +7274,20 @@
 "ts": "2026-10-02T15:16:05.240300+00:00",
 "verdict": "Very Positive"
 },
+"3420920": {
+"desc": "Build your goblin shop empire in this competitive goblin store management for solo or 2\u20134 friends. Set prices, fight for fame, and sabotage rivals\u2014all in a race to survive 10 chaotic days. Outsmart, out-sell, or outlast your way to victory in Trade Rivals \u2013 Goblin Age!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Trade Rivals - Goblin Age",
+"price": "$3.15",
+"release": "Dec 6, 2026",
+"ts": "2026-12-06T23:04:32.826238+00:00"
+},
 "3421740": {
 "desc": "Paint, combine and discover! Garden Ink is a cozy sandbox game. Combine decorations and use painting tools to customize your world. With hand-painted graphics and a relaxing soundtrack, it\u2019s time to discover every cute surprise.",
 "descriptors": [],
@@ -9223,6 +9264,20 @@
 "total": 1545,
 "ts": "2026-09-17T14:00:04.333396+00:00",
 "verdict": "Overwhelmingly Positive"
+},
+"3755200": {
+"desc": "Build your city block by block and defeat waves of mechs in this tower defense roguelike! Combine powerful cannons with unique effects to survive the unforgiving wasteland and explore the underground to gather resources and find powerful relics.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Cannon Keep",
+"price": "$9.74",
+"release": "Dec 2, 2026",
+"ts": "2026-12-06T23:04:29.521575+00:00"
 },
 "3755350": {
 "desc": "Explore, talk, and solve puzzles with cards in a solo tabletop adventure! Play as Alice, a girl trapped in the Beyond. Drag cards to craft items, meet curious companions, and find your way home. Stuck? Try a different card\u2014and a different approach. This charming fairy-tale world has its secrets.",
@@ -11741,9 +11796,9 @@
 "Simulation"
 ],
 "name": "S.O.N.A.R. - Submarine Operators Not Actually Ready",
-"price": "$8.49",
+"price": "$9.99",
 "release": "Oct 29, 2026",
-"ts": "2026-10-30T15:29:57.535614+00:00"
+"ts": "2026-12-06T23:01:59.988326+00:00"
 },
 "4096910": {
 "desc": "Organize. Optimize. Obliterate. Void Reaver is a sci-fi bullet heaven where your backpack is your firepower. Grid-manage 300+ weapons and artifacts into explosive synergies, unlock specialized skill trees, and blast through alien hordes to a high-octane electronic soundtrack.",
@@ -13701,6 +13756,19 @@
 "release": "Jun 22, 2026",
 "ts": "2026-11-26T00:48:23.976283+00:00"
 },
+"4314170": {
+"desc": "Physics-driven ski game with fully simulated bodies and flexible skis. No trick buttons. Control, timing, and motion earn every move. Full customization, tunable physics, community maps, multiplayer.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Sports"
+],
+"name": "Jibbers",
+"price": "$19.99",
+"release": "Dec 6, 2026",
+"ts": "2026-12-06T23:04:22.940032+00:00"
+},
 "4315040": {
 "desc": "Start with a campfire. Build a kingdom. Hearth and Hamlet is a medieval citybuilder clicker that blends resource management, in-depth upgrade trees and relaxing idle gameplay. Build your empire by researching new technologies, passing new laws, trading with far-off lands, and more.",
 "descriptors": [],
@@ -14867,6 +14935,19 @@
 "total": 50,
 "ts": "2026-07-29T04:01:37.765981+00:00",
 "verdict": "Very Positive"
+},
+"4456110": {
+"desc": "An arcade-incremental game where you DESTROY planets! Build a fleet, upgrade weapons, max out your skill tree and destroy your target slowly. You'll advance deep into the galaxy, strategically shattering planets to their cores to unlock the next celestial.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Simulation",
+"Strategy"
+],
+"name": "Planet No More",
+"price": "$3.99",
+"release": "Dec 4, 2026",
+"ts": "2026-12-06T23:04:19.362986+00:00"
 },
 "4457150": {
 "desc": "A bite-sized puzzle adventure in a garden full of deceptively cute plants. Play as a tiny glowing lamp and shape them with your light to make your way deeper and find your pup.",
@@ -17011,6 +17092,18 @@
 "ts": "2026-07-26T04:24:46.873578+00:00",
 "verdict": "Very Positive"
 },
+"4703230": {
+"desc": "Don't touch the walls. While 1 is a minimalist mouse-only action game centered around this simple concept. Create a loop around the level while avoiding obstacles synchronized to the music.",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie"
+],
+"name": "While 1",
+"price": "$3.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-06T23:03:58.846120+00:00"
+},
 "4704000": {
 "desc": "Shark Mart is a crazy co-op simulator about sharks undercover disguised as friendly dolphins. Run the shop, and scrub whales to secretly kidnap unsuspecting fish and cook up tasty delicacies! But beware - the Fish Police are out to expose your toothy secret...",
 "descriptors": [],
@@ -19023,6 +19116,20 @@
 "ts": "2026-09-11T13:11:54.135578+00:00",
 "verdict": "Very Positive"
 },
+"5002300": {
+"desc": "My Otaku Girlfriend is an RPG blending map exploration, puzzles, and mini-games. At an anime club after-party, Yuichi plans to confess to his crush, Maki\u2014until a game of &quot;King's Game&quot; spirals out of control...",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "My Otaku Girlfriend",
+"price": "$3.99",
+"release": "Dec 5, 2026",
+"ts": "2026-12-06T23:04:09.208530+00:00"
+},
 "5005590": {
 "desc": "A story-driven Sudoku adventure by puzzle setter Nurator, featured on Cracking the Cryptic. Explore a mysterious mansion of handcrafted Sudoku variants, master increasingly intricate puzzles, and uncover the secret hidden beyond the grid.",
 "descriptors": [],
@@ -19079,6 +19186,20 @@
 "price": "$5.39",
 "release": "Nov 2, 2026",
 "ts": "2026-11-08T15:44:39.388908+00:00"
+},
+"5011450": {
+"desc": "Run chaotic restaurants in this fantasy medieval realm! Seat demanding magical creatures with your Demon Chef and serve over 100 unique dishes as you upgrade your taverns all across the kingdom! As the only human trapped in this fantasy medieval realm, your only way back to Earth is to wait tables.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Check Please!",
+"price": "$8.99",
+"release": "Dec 4, 2026",
+"ts": "2026-12-06T23:04:02.345066+00:00"
 },
 "5013160": {
 "desc": "Co-op hookah shop sim for 1 to 4 friends. Run Ghalyan's Hookah Lounge on a space station: pack the bowl, light the coals, serve the aliens and act normal. Nothing on this station is normal.",
@@ -20403,6 +20524,19 @@
 "ts": "2026-09-23T14:01:36.723952+00:00",
 "verdict": "Very Positive"
 },
+"5207980": {
+"desc": "OUTLIER is an online hide-and-seek game for up to 16 players, set in an uncharted zone of the Backrooms where strange symptoms have begun to appear. Blend into a crowd of identical hazmat suits and secretly let out the unbearable urge. The Overseer is watching. Can you act normal to the end?",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "OUTLIER",
+"price": "$4.95",
+"release": "Dec 1, 2026",
+"ts": "2026-12-06T23:04:12.499988+00:00"
+},
 "5211290": {
 "desc": "GroundInFlames is real-time tactics about modern combined-arms warfare. Trenches, suppression and squad morale, FPV drones and electronic warfare, honest armor penetration and vehicle modules. Manpower is scarce, supply runs out, and the enemy only knows what it has seen.",
 "descriptors": [],
@@ -21312,6 +21446,19 @@
 "release": "Nov 17, 2026",
 "ts": "2026-11-24T19:53:22.097984+00:00"
 },
+"5535320": {
+"desc": "5,434 Christmas items are scattered across the shop. Put them back where they belong and enjoy the wonderful order. No timer, no stress. Upgrade your skills with the candy you earn and arrange colourful, twinkling Christmas items on the shelves of a huge two-storey shop as you like. Merry Christmas!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Tidy Up Christmas Shop",
+"price": "$5.09",
+"release": "Dec 1, 2026",
+"ts": "2026-12-06T23:04:15.830810+00:00"
+},
 "5541730": {
 "desc": "Run a hospital's night lab by hand. Open each sample capsule, label the tubes, spin the centrifuge and check every result before you stamp it. Buy machines and desk toys, paint the walls, or bring a friend.",
 "descriptors": [],
@@ -21730,6 +21877,19 @@
 "total": 29,
 "ts": "2026-08-04T04:00:51.507877+00:00",
 "verdict": "Positive"
+},
+"951240": {
+"desc": "Obenseuer is an urban survival RPG where you become the property manager of a run-down, unfinished tenement building in the isolated quarantine district of Obenseuer. Maintain and upgrade your tenement for rent, uncover the secrets of this infamous district and grow your wealth with your craft.",
+"descriptors": [],
+"genres": [
+"Indie",
+"RPG",
+"Early Access"
+],
+"name": "Obenseuer",
+"price": "$17.49",
+"release": "Dec 11, 2018",
+"ts": "2026-12-06T23:02:03.393333+00:00"
 },
 "965190": {
 "desc": "Run a cozy late-night store. Prep fresh sushi and rolls, stock the shelves, and serve customers until dawn. A chill store management game where every night shift is yours to own.",
