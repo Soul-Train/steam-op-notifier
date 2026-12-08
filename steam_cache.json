@@ -387,6 +387,23 @@
 "ts": "2026-09-23T14:01:43.596501+00:00",
 "verdict": "Very Positive"
 },
+"1411580": {
+"desc": "You are stranded in the vast expanse of the island. Alone, without any means to call for help, you must do what you can to survive. Explore The land as you hunt for supplies to craft the tools, weapons, and base you\u2019ll need to stay alive. Stay Alive!",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"Massively Multiplayer"
+],
+"name": "ZI Survival",
+"price": "",
+"release": "Coming soon",
+"ts": "2026-12-08T02:44:27.723604+00:00"
+},
 "1422940": {
 "desc": "Soar through 3 custom maps or explore the entire globe with Google Earth integration. Pilot hang gliders, paragliders, paramotors, mini-wings, speed-wings, ultralight trikes, or racing drones. Customize weather conditions and fly solo or with friends. Perfect for seasoned pilots and newcomers alike!",
 "descriptors": [],
@@ -4457,6 +4474,20 @@
 "release": "Sep 17, 2025",
 "ts": "2026-12-04T01:39:00.409589+00:00"
 },
+"2886090": {
+"desc": "A dungeon management sim in a fantasy world of adventurers and dungeons. Become master of the Novice Dungeon and run it your way. A popular dungeon adventurers flock to, or a deadly one full of monsters and traps? The choice is yours. But every choice has a price. What ending awaits your dungeon?",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"RPG",
+"Simulation"
+],
+"name": "Novice Dungeon Master",
+"price": "$8.99",
+"release": "Dec 7, 2026",
+"ts": "2026-12-08T02:46:23.715016+00:00"
+},
 "2895680": {
 "desc": "You are the lifeline supporting an expedition into the unknown. Keep both yourself and your squad alive by interpreting instrument readings, explore the facilities, and uncover something ancient and eager to be born.",
 "descriptors": [
@@ -4606,6 +4637,23 @@
 "total": 44,
 "ts": "2026-08-27T22:43:58.025546+00:00",
 "verdict": "Positive"
+},
+"2938980": {
+"desc": "Go on an adventure with your friends to the abandoned St. Mercy Hospital and uncover its secrets. Can you save your friends or at least save yourself from the horror that awaits?",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Adventure",
+"Indie",
+"RPG",
+"Early Access"
+],
+"name": "Unfriendly Friend",
+"price": "$8.49",
+"release": "Dec 2, 2026",
+"ts": "2026-12-08T02:46:06.430050+00:00"
 },
 "2939510": {
 "desc": "Forget the stress of survival. In this cozy open-world sim, you don't fight nature, you join it. Build your dream cabin piece by piece, cook complex meals with crops you watered yourself, and fill your photo album with rare wildlife. A serene experience where the only enemy is inefficiency.",
@@ -6424,6 +6472,19 @@
 "ts": "2026-08-01T04:19:15.489681+00:00",
 "verdict": "Very Positive"
 },
+"3284200": {
+"desc": "Play as Pelle, a curious cleaner muri tasked with restoring an island back to life! Explore mysterious ruins, clean away corruption, befriend cute critters, collect sketches, and save the Wildwood\u2019s nature spirit in this cozy cleaning-sim adventure!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Muri: Wildwoods",
+"price": "$14.44",
+"release": "Dec 7, 2026",
+"ts": "2026-12-08T02:45:52.492323+00:00"
+},
 "3285880": {
 "desc": "In MONOMOON, the way forward is reserved for the knowing and the daring. Guided by moonlight, you\u2019ll uncover hidden truths and wander through a tiny and mysterious open world.",
 "descriptors": [],
@@ -6794,6 +6855,19 @@
 "total": 429,
 "ts": "2026-08-04T04:02:24.918714+00:00",
 "verdict": "Very Positive"
+},
+"3333850": {
+"desc": "Arkheron is a fast-paced, team-based PvP game where items grant powerful abilities to master. Combine them to outplay rival teams with skill and creativity as you fight your way up the Tower. Every run challenges you to adapt, survive, and master new combinations.",
+"descriptors": [],
+"genres": [
+"Action",
+"Free To Play",
+"Early Access"
+],
+"name": "Arkheron",
+"price": "Free",
+"release": "Nov 27, 2026",
+"ts": "2026-12-08T02:46:30.584206+00:00"
 },
 "3335310": {
 "desc": "Your daughter has been kidnapped. In the trilogy\u2019s final chapter, enter a nightmare to save her, survive what hunts you, and uncover the Red Nun\u2019s truth through retrocognition, mirror abilities and moth manipulation. A modern return to classic survival horror with an Italian neo-giallo twist.",
@@ -7273,6 +7347,19 @@
 "total": 57,
 "ts": "2026-10-02T15:16:05.240300+00:00",
 "verdict": "Very Positive"
+},
+"3419080": {
+"desc": "Restore a deserted world in a cozy soilpunk simulation. Grow plants, rebuild wildlife habitats, and revive entire ecosystems. Upcycle abandoned junk into tools and decorations, befriend ancient nature spirits, and hug ALL the animals as you transform a forgotten world into a thriving paradise.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "The Regreening",
+"price": "$14.39",
+"release": "Dec 5, 2026",
+"ts": "2026-12-08T02:46:09.906699+00:00"
 },
 "3420920": {
 "desc": "Build your goblin shop empire in this competitive goblin store management for solo or 2\u20134 friends. Set prices, fight for fame, and sabotage rivals\u2014all in a race to survive 10 chaotic days. Outsmart, out-sell, or outlast your way to victory in Trade Rivals \u2013 Goblin Age!",
@@ -9670,6 +9757,22 @@
 "ts": "2026-09-25T14:22:45.806508+00:00",
 "verdict": "Very Positive"
 },
+"3837160": {
+"desc": "Like strawberries? If they went extinct, how would we find their taste again? This fundamentalist suspense &amp; sci-fi visual novel lets you step into the shoes of an Ocular to unravel a series of conspiracies woven from tech ethics and human nature in a near-future world that could arrive anytime.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Indie",
+"RPG",
+"Simulation"
+],
+"name": "Strawberry Flavor Sci-Fi",
+"price": "$6.39",
+"release": "Dec 6, 2026",
+"ts": "2026-12-08T02:45:55.892291+00:00"
+},
 "3837350": {
 "desc": "Staffer Retro is a mystery adventure game where you uncover past incidents related to \u2018Mana\u2019, the source of supernatural powers. Gather information through dialogue and exploration, and piece together clues found in documents to guide the choices of Verita Retro, the protagonist.",
 "descriptors": [
@@ -12001,6 +12104,22 @@
 "ts": "2026-08-19T09:27:44.333377+00:00",
 "verdict": "Very Positive"
 },
+"4129970": {
+"desc": "It's 30 late night conversations about breakups and insecurities with your friends, but instead of closure, you get an awkward, oversharing narrator who judges every choice you make.",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Casual",
+"Indie",
+"Free To Play"
+],
+"name": "Late Night Chats",
+"price": "Free",
+"release": "Dec 4, 2026",
+"ts": "2026-12-08T02:46:02.965745+00:00"
+},
 "4130120": {
 "desc": "COMBINE WEAPONS in the microscopic shooter with macroscopic depth. BUILD YOUR NANOBOT from hundreds of parts. SURVIVE the microbial onslaught once more in this psychedelic dive to the Abyss, full of mutations, minerals, anomalies and powerup polyps. SHMUP mode turns it into a vertical shoot 'em up!",
 "descriptors": [],
@@ -12118,6 +12237,20 @@
 "total": 59,
 "ts": "2026-10-04T14:34:09.132635+00:00",
 "verdict": "Very Positive"
+},
+"4139890": {
+"desc": "Explore an ancient, living forest as a tiny gnome in this co-op PVE survival crafting adventure inspired by Nordic folklore. Gather, craft and build a home for your gnome family amongst the treetops, and encounter the V\u00e4sen, mythical beings both friendly and dangerous. Play solo or up to 8 players",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"Early Access"
+],
+"name": "TROLLHEIM: GNOMES",
+"price": "$19.99",
+"release": "Dec 7, 2026",
+"ts": "2026-12-08T02:46:16.852670+00:00"
 },
 "4140530": {
 "desc": "A cozy horror game where you craft plants for late-night customers while you manage a small plant shop. Expand your plant collection, upgrade your shop &amp; grow your business.",
@@ -12343,6 +12476,18 @@
 "ts": "2026-07-15T14:46:40.502315+00:00",
 "verdict": "Very Positive"
 },
+"4164330": {
+"desc": "Oomi\u2019s Nook is a cozy and relaxing sticker decor game. Decorate a little room with hand-drawn style stickers according to the drawing or unleash your creativity! Follow the lighthearted everyday life of the adorable Oomi family and watch them live leisurely in the world you create!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Oomi\u2019s Nook",
+"price": "$7.49",
+"release": "Dec 5, 2026",
+"ts": "2026-12-08T02:45:59.309050+00:00"
+},
 "4164790": {
 "desc": "The apocalypse is here, and you saw it coming. Survival Log is a zombie-apocalypse hoarding survival sim. Hoard supplies, reinforce your home, and optimize every run before zombies flood the city. Every failure becomes experience. You must adapt and survive this time.",
 "descriptors": [],
@@ -12359,6 +12504,18 @@
 "total": 2213,
 "ts": "2026-08-31T16:37:18.878982+00:00",
 "verdict": "Very Positive"
+},
+"4168190": {
+"desc": "Command the Chinese People\u2019s Liberation Army in the War of Liberation. Fight the campaigns turn by turn on a hex map, defeat the reactionary forces of the Kuomintang and fight for the liberation of all China.",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Strategy"
+],
+"name": "Crimson Banner: War of Liberation",
+"price": "$9.99",
+"release": "Dec 6, 2026",
+"ts": "2026-12-08T02:46:13.452303+00:00"
 },
 "4169820": {
 "desc": "Our Brief Eternity is a visual novel in which you play as Lin Xiaocou, an ordinary office worker whose quiet life is turned upside down when two girls from another world unexpectedly move in. Amid the warmth, comedy, and chaos of everyday life together, can you find a happy ending for everyone?",
@@ -21193,6 +21350,17 @@
 "release": "Nov 14, 2026",
 "ts": "2026-11-22T22:18:18.107226+00:00"
 },
+"5417370": {
+"desc": "Touhou Auto Chess is a single-player roguelite auto battler based on the Touhou Project. Recruit companions from Gensokyo and build diverse team compositions by combining equipment, treasures, and synergies. Discover fresh combos with your favorite characters!",
+"descriptors": [],
+"genres": [
+"Strategy"
+],
+"name": "Touhou Auto Chess",
+"price": "$2.99",
+"release": "Nov 26, 2026",
+"ts": "2026-12-08T02:46:20.280995+00:00"
+},
 "5441620": {
 "desc": "Noon casts the shortest shadows. A honkaku mystery told as an interactive sound novel: every clue is in black and white, on pages you've read. Amesaka, winter 2015. A son lies dead at the foot of the stairs; by morning the housekeeper has confessed. The soup spilled on the steps is still warm.",
 "descriptors": [
@@ -21508,6 +21676,19 @@
 "price": "$1.86",
 "release": "Nov 27, 2026",
 "ts": "2026-11-29T23:00:32.685750+00:00"
+},
+"5588570": {
+"desc": "Build your dream cat caf\u00e9! Adopt adorable cats, care for them, and fill your caf\u00e9 with love. Decorate your space, collect unique cats, play with your furry friends, and welcome happy customers. Grow your business and create the ultimate cozy paradise for CAT !!!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "My Cat Cafe Simulator",
+"price": "$5.99",
+"release": "Dec 4, 2026",
+"ts": "2026-12-08T02:46:27.130316+00:00"
 },
 "564940": {
 "desc": "Alone With You is a bittersweet sci-fi adventure game that goes right for the heart. Escape a doomed space colony with the help of your troubled AI companion and four chatty holograms in this unique blend of adventure &amp; visual novel storytelling.",
