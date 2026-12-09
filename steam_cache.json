@@ -3121,6 +3121,21 @@
 "ts": "2026-08-14T14:13:23.623668+00:00",
 "verdict": "Very Positive"
 },
+"2547010": {
+"desc": "A narrative first-person platformer set inside a decaying megastructure. Traverse through ruined architecture, solve environmental puzzles, and descend into the depths of a dying world to uncover an unsettling truth.",
+"descriptors": [
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Indie"
+],
+"name": "Mik",
+"price": "$8.99",
+"release": "Dec 7, 2026",
+"ts": "2026-12-09T02:17:24.007729+00:00"
+},
 "2548880": {
 "desc": "A fever dream experience about the total collapse of reality as it lingers between states of erasure and transcendence.",
 "descriptors": [
@@ -3450,6 +3465,23 @@
 "total": 53,
 "ts": "2026-08-19T09:27:31.082203+00:00",
 "verdict": "Very Positive"
+},
+"2659460": {
+"desc": "Lead a Roman legion through enemy hordes in a survivors-like where every level-up adds a new soldier. Evolve your troops, strengthen your general, and build an unstoppable army. Conquer for Rome.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "Blood of Rome",
+"price": "$8.99",
+"release": "Dec 8, 2026",
+"ts": "2026-12-09T02:17:13.108199+00:00"
 },
 "2660230": {
 "desc": "Kill the Shadow is a detective game with multiple endings, featuring 2.5D pixel art and semi-open exploration and investigation. Play as Lucas, a former police officer, alongside a mysterious Shadow who can see the \u201cpast.\u201d Remember\u2014every choice you make will change the fate of countless characters!",
@@ -8665,6 +8697,20 @@
 "ts": "2026-09-11T13:11:20.767185+00:00",
 "verdict": "Very Positive"
 },
+"3656280": {
+"desc": "A turn-based MMO that doesn't rush you. Short dailies, offline gains, free trading, and guild wars. Log in with something to do, log off without anxiety.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Casual",
+"Massively Multiplayer"
+],
+"name": "Supreme Legend",
+"price": "Free",
+"release": "Dec 6, 2026",
+"ts": "2026-12-09T02:17:27.567780+00:00"
+},
 "3659090": {
 "desc": "Stick with the same color, bounce off the rest! Snatch the soap, sabotage your friends! Adorable jelly critters are here for chaotic, hilarious showdowns! Supports 4-player local and up to 6-player online battles, plus a map editor so you can jump into laugh-out-loud matches anytime!",
 "descriptors": [],
@@ -11995,6 +12041,20 @@
 "ts": "2026-07-27T04:34:44.103363+00:00",
 "verdict": "Very Positive"
 },
+"4112640": {
+"desc": "Multi-world rogue-lite endless challenge. The surface world hides dangers, the inner world overflows with treasure. Transcend worlds and master time through soul transference. Fight your way out and escape this reality. Strategic builds reduce reliance on pure stats.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Shattered Realm Rebirth",
+"price": "$11.19",
+"release": "Dec 8, 2026",
+"ts": "2026-12-09T02:17:20.386199+00:00"
+},
 "4112840": {
 "desc": "Kirsten is a soldier troubled by her current way of life. During her adventure, she'll encounter a wide variety of people, and those warm exchanges will shape her in one direction or another...",
 "descriptors": [],
@@ -12360,6 +12420,21 @@
 "total": 74,
 "ts": "2026-10-10T14:58:52.076777+00:00",
 "verdict": "Very Positive"
+},
+"4150720": {
+"desc": "Face off in a Russian roulette drinking survival with a demon who'd kill for you\u2014or kill you\u2014where it's puke or be puked on for your soul. The more you drink, the more the rules break down, until it all spills into one hell of a night you'll never forget.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Drunken Goddess Reflux",
+"price": "$4.99",
+"release": "Dec 8, 2026",
+"ts": "2026-12-09T02:15:01.430272+00:00"
 },
 "4150860": {
 "desc": "The Loopler is a roguelite deckbuilder about a slot car driving in mesmerizing loops. Pick cards, place gates, and collect charms. Settle into the loop as numbers go up and dopamine fills your brain. See how far you can go in the pursuit of infinity.",
@@ -14366,6 +14441,20 @@
 "total": 1191,
 "ts": "2026-09-23T14:02:00.243769+00:00",
 "verdict": "Very Positive"
+},
+"4359360": {
+"desc": "A shop keeper game where you run a small forge. Scavenge trash and combine it to craft over 10,000 absurd weapons like banana swords or frisbee shields, buy upgrades, unlock new recipes, and sell your bizarre creations to quirky customers like tie-wearing otters or spaghetti monsters.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Scrappy Craft",
+"price": "$4.79",
+"release": "Dec 4, 2026",
+"ts": "2026-12-09T02:17:09.400255+00:00"
 },
 "4360290": {
 "desc": "Terraclysm Survivors is a fast-paced action roguelike sidescroller. Earth is in peril, jump and attack through treacherous stages packed with enemy hordes while building the ultimate loadout. With up to 4 players online, defeat the invaders and survive in this apocalyptic and chaotic challenge!",
@@ -20109,6 +20198,18 @@
 "release": "Nov 18, 2026",
 "ts": "2026-11-24T19:53:18.657447+00:00"
 },
+"5112150": {
+"desc": "A turn-based tactical wargame inspired by the classics of the 1990s. Build your own battlegroup and fight on a modern battlefield where detecting the enemy, choosing the right weapon, and landing the first accurate shot decide the outcome.",
+"descriptors": [],
+"genres": [
+"Strategy",
+"Early Access"
+],
+"name": "Steel Wolverines: Modern Armored Combat",
+"price": "$12.59",
+"release": "Dec 7, 2026",
+"ts": "2026-12-09T02:17:05.598714+00:00"
+},
 "5119400": {
 "desc": "A tycoon game about building a racing factory from your garage. Scavenge, buy or design your own parts, fix cars, and climb every tier of motorsport. Balancing tight finances and decaying parts forces hard calls: repairs, upgrades, or paying the debts to keep the team alive.",
 "descriptors": [],
@@ -20793,6 +20894,18 @@
 "release": "Nov 18, 2026",
 "ts": "2026-11-19T23:23:59.674980+00:00"
 },
+"5226410": {
+"desc": "Enter a quiz show solo or with friends. Divide your gold bars among the possible answers; those placed on a wrong answer will fall into a piranha pool. Will you make it to the end?",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Golden Trivia Show",
+"price": "$5.59",
+"release": "Dec 4, 2026",
+"ts": "2026-12-09T02:17:16.797627+00:00"
+},
 "5226940": {
 "desc": "Tidy Farm is a cozy organizing simulator where you transform a chaotic farm into your dream homestead. Pick everything up, figure out where it belongs and sort 4,544 Items.",
 "descriptors": [],
@@ -21131,6 +21244,18 @@
 "price": "$5.22",
 "release": "Oct 26, 2026",
 "ts": "2026-10-28T15:41:51.044331+00:00"
+},
+"5356210": {
+"desc": "Merry Nightmares is a horror anthology featuring three chilling stories, all united by one theme: Christmas.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation"
+],
+"name": "Merry Nightmares",
+"price": "$5.09",
+"release": "Nov 30, 2026",
+"ts": "2026-12-09T02:17:31.163915+00:00"
 },
 "5356470": {
 "desc": "Review with caution.",
@@ -21494,6 +21619,19 @@
 "release": "Nov 19, 2026",
 "ts": "2026-11-24T19:53:11.814946+00:00"
 },
+"5497020": {
+"desc": "Packfish is a cozy pack-opening incremental game about collecting fish. Tear open packs, flip the cards and chase shiny Golden and Prism editions. Build living aquariums that earn while you're away, breed secret hybrids and complete a collection of 97 species. Just one more pack...",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "PACKFISH",
+"price": "$3.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-09T02:17:02.045005+00:00"
+},
 "5508060": {
 "desc": "One Last Cast &quot;is a tabletop game. Place the scenery of lakes and mountains in a corner of the screen, and let your friends accompany you to leisurely fish and collect fish species from various places. Encounter rare and exotic fish, complete local commissions, and upgrade fishing equipment",
 "descriptors": [],
@@ -21637,6 +21775,19 @@
 "price": "$8.49",
 "release": "Dec 2, 2026",
 "ts": "2026-12-04T23:40:28.882617+00:00"
+},
+"5547610": {
+"desc": "Survivor Town blends colony management, autonomous survivor simulation, and tower defense in a post-apocalyptic world. Recruit unique survivors, build production chains, research technology, craft equipment, explore dangerous lands, and defend your settlement against daily raids and powerful Bosses.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Survivor Town",
+"price": "$4.24",
+"release": "Nov 30, 2026",
+"ts": "2026-12-09T02:16:58.412521+00:00"
 },
 "5558370": {
 "desc": "A small cutesy game where you provide magical potions to a variety of strange characters.",
