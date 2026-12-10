@@ -140,6 +140,21 @@
 "ts": "2026-08-29T19:37:45.320302+00:00",
 "verdict": "Very Positive"
 },
+"1150760": {
+"desc": "Trapped in a dark, Victorian city consumed by an ancient curse, you must plan your survival and daring escape using nothing but stealth, an arsenal of eccentric weapons, and your wit in this haunting adventure inspired by the immersive sims and survival horror greats of the late 90s and early 2000s.",
+"descriptors": [
+5
+],
+"genres": [
+"Action",
+"Indie",
+"Early Access"
+],
+"name": "Gloomwood",
+"price": "$19.99",
+"release": "Sep 5, 2022",
+"ts": "2026-12-10T09:09:14.429177+00:00"
+},
 "1160490": {
 "desc": "Master of Pottery is a pottery-themed creation + simulation game. Make pottery, open exhibitions, complete orders, train apprentices, run your own showroom and start a relaxing pottery journey.",
 "descriptors": [],
@@ -847,6 +862,19 @@
 "total": 51,
 "ts": "2026-07-19T04:20:48.442911+00:00",
 "verdict": "Very Positive"
+},
+"1635500": {
+"desc": "Unleash the power of the elements and face your destiny. Elements Destiny is a 2D fantasy RPG with pixelated retro visuals. Embark on an emotional journey and experience a deep story, challenging turn-based combat, handcrafted artwork, and an epic soundtrack!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Elements Destiny",
+"price": "$20.39",
+"release": "Dec 8, 2026",
+"ts": "2026-12-10T09:11:17.201246+00:00"
 },
 "1652580": {
 "desc": "Imperial Grace is a visual novel about romance, medieval intrigue, and political strategy. Will you rule with your head, or your heart?",
@@ -5607,6 +5635,20 @@
 "ts": "2026-09-10T13:17:23.135509+00:00",
 "verdict": "Very Positive"
 },
+"3123420": {
+"desc": "A twin-stick bullet hell roguelite with anime-style Navigators to meet and evolve. Dodge barrages, combine weapons and upgrades, chart branching routes, and take on massive bosses. Unlock new Navigator forms and discover their stories.",
+"descriptors": [
+5
+],
+"genres": [
+"Action",
+"Indie"
+],
+"name": "\u9886\u822a\u5458\u8ba1\u5212 Navigator Project",
+"price": "$11.19",
+"release": "Dec 8, 2026",
+"ts": "2026-12-10T09:11:31.716558+00:00"
+},
 "3126500": {
 "desc": "Command your nation's armies, economy, and diplomacy in this WWII Grand Strategy Wargame. Easy to start, hard to master and a full match fits in one session. Play singleplayer and multiplayer, or create, play and share your own custom scenarios with the built-in Scenario Editor.",
 "descriptors": [],
@@ -9408,6 +9450,19 @@
 "total": 1545,
 "ts": "2026-09-17T14:00:04.333396+00:00",
 "verdict": "Overwhelmingly Positive"
+},
+"3749760": {
+"desc": "Sushi On Wheels is a cozy management game where you run your dream sushi truck business in a Japanese setting inspired by the real life Izu Peninsula. Prep ingredients, customize your truck, and serve handmade sushi to hungry locals as you travel around Japan and complete your grandmother\u2019s dream!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Sushi On Wheels",
+"price": "$9.74",
+"release": "Dec 7, 2026",
+"ts": "2026-12-10T09:11:24.432136+00:00"
 },
 "3755200": {
 "desc": "Build your city block by block and defeat waves of mechs in this tower defense roguelike! Combine powerful cannons with unique effects to survive the unforgiving wasteland and explore the underground to gather resources and find powerful relics.",
@@ -14982,6 +15037,19 @@
 "release": "Nov 2, 2026",
 "ts": "2026-11-04T16:44:49.730702+00:00"
 },
+"4427280": {
+"desc": "Lingering Shadow is a 2D Chinese dreamcore psychological horror puzzle game set in a small town in the 2000s. On her birthday, Lana returns home to find her father missing. To find him, she must navigate eerie streets and piece together nostalgic yet unsettling memories to uncover a dark truth.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Lingering Shadow",
+"price": "$7.19",
+"release": "Dec 3, 2026",
+"ts": "2026-12-10T09:11:27.975707+00:00"
+},
 "4428890": {
 "desc": "A puzzle game with twenty small mazes.",
 "descriptors": [],
@@ -18247,6 +18315,20 @@
 "ts": "2026-08-22T02:13:32.847168+00:00",
 "verdict": "Very Positive"
 },
+"4842990": {
+"desc": "Old school 5 on 5 Arcade hockey! Lay big hits and score top shelf! Pick from 24 teams, build your Franchise, create your own Pro, or play against your friends locally or online!",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie",
+"Sports",
+"Early Access"
+],
+"name": "Barnburners",
+"price": "$7.99",
+"release": "Dec 8, 2026",
+"ts": "2026-12-10T09:11:20.845130+00:00"
+},
 "4843210": {
 "desc": "Collect units and build powerful synergies on a restricted grid in Hell Deck, a dark roguelike deckbuilder defense game. Construct your own bizarre, twisted ecosystem through a brutal cycle of predation and sacrifice, and defend hell from the holy swarm",
 "descriptors": [],
@@ -20221,6 +20303,20 @@
 "release": "Dec 7, 2026",
 "ts": "2026-12-09T02:17:05.598714+00:00"
 },
+"5117550": {
+"desc": "Fart Together is a physics-based co-op obstacle course game where you steer a shared raft using fart power. Tackle obstacles with 2\u20134 players in Classic Mode or race rival teams with up to 16 players in Team Race.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Fart Together",
+"price": "$4.24",
+"release": "Dec 7, 2026",
+"ts": "2026-12-10T09:11:35.218308+00:00"
+},
 "5119400": {
 "desc": "A tycoon game about building a racing factory from your garage. Scavenge, buy or design your own parts, fix cars, and climb every tier of motorsport. Balancing tight finances and decaying parts forces hard calls: repairs, upgrades, or paying the debts to keep the team alive.",
 "descriptors": [],
@@ -20398,6 +20494,19 @@
 "total": 70,
 "ts": "2026-10-10T14:58:48.706822+00:00",
 "verdict": "Very Positive"
+},
+"5156290": {
+"desc": "A tidy-up game set in a 1990s police precinct. Inmates broke out and dumped 3,360 case files on the floor. Put every file back in its place at your own pace, and find out who sent them in to make this mess.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Chief? About That File...",
+"price": "$6.79",
+"release": "Dec 3, 2026",
+"ts": "2026-12-10T09:11:38.799260+00:00"
 },
 "5157730": {
 "desc": "Snow of Penglai is a yuri-themed visual novel set in ancient China. Players will step into the shoes of Xuanhua, a puppet girl, and confront everything about the witch Zhu Hanchuan. This is a story of rebirth. A lotus rising, bleeding, blooming anew.",
@@ -21340,6 +21449,20 @@
 "release": "Oct 26, 2026",
 "ts": "2026-10-27T15:09:16.784994+00:00"
 },
+"5376840": {
+"desc": "Your movie collection on the shelves of a retro video store. Bring in your movie library, walk the aisles, pick up a case, ask the clerk for some picks, watch in the store's viewing room, and invite your friends.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Early Access"
+],
+"name": "Alt Video - Personal Retro Video Store",
+"price": "$11.69",
+"release": "Dec 7, 2026",
+"ts": "2026-12-10T09:11:42.325845+00:00"
+},
 "5378110": {
 "desc": "Mow lawns in first person on a beat-up riding mower, solo or online co-op up to 6 players. You're a grumpy old man who smokes, drinks cheap beer and doesn't care, but leaves perfect stripes. A picky neighbor, an abandoned golf course, an island wedding.",
 "descriptors": [
@@ -21629,6 +21752,20 @@
 "price": "$4.79",
 "release": "Nov 19, 2026",
 "ts": "2026-11-24T19:53:11.814946+00:00"
+},
+"5484940": {
+"desc": "A football management game across 158 countries, 298 leagues, and 4,393 clubs. Shape tactics with live 2D analysis and coach before flare-lit stands. Live every side of football with shifting TV rights, academies abroad, office talks, social media, and TV punditry between jobs.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Sports",
+"Strategy"
+],
+"name": "World League Football",
+"price": "$14.44",
+"release": "Dec 9, 2026",
+"ts": "2026-12-10T09:11:13.634374+00:00"
 },
 "5497020": {
 "desc": "Packfish is a cozy pack-opening incremental game about collecting fish. Tear open packs, flip the cards and chase shiny Golden and Prism editions. Build living aquariums that earn while you're away, breed secret hybrids and complete a collection of 97 species. Just one more pack...",
