@@ -1192,6 +1192,18 @@
 "release": "Dec 5, 2026",
 "ts": "2026-12-06T23:04:26.213241+00:00"
 },
+"1769320": {
+"desc": "Deep beneath the surface of the dead Earth, the City, the last refuge of humanity, hides. Engineering genius and efforts of all mankind; a giant structure of steel, concrete, and biopolymers. It keeps the remnants of civilization one step away from total extinction.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Athanasy",
+"price": "$9.99",
+"release": "Apr 13, 2022",
+"ts": "2026-12-11T06:18:55.885427+00:00"
+},
 "1796580": {
 "desc": "Sorry We're Closed is an eccentric story-driven survival horror game about demons, angels and what happens when both sides collide. A mix of classic fixed-camera exploration and arcade-style shooting where Michelle must use her Third Eye to see between worlds, uncover secrets and solve puzzles.",
 "descriptors": [
@@ -2164,6 +2176,20 @@
 "release": "Oct 29, 2026",
 "ts": "2026-10-30T15:29:53.719376+00:00"
 },
+"2262630": {
+"desc": "Wish Upon A Llama is a cozy life sim RPG for animal lovers! As Llama Town's rancher, breed and raise adorable furry friends while rekindling a forgotten bond between the community and animals. Get to know the townsfolk, build lasting friendships, and perhaps discover romance. Adventure awaits!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"RPG",
+"Simulation"
+],
+"name": "Wish Upon A Llama",
+"price": "$17.99",
+"release": "Dec 9, 2026",
+"ts": "2026-12-11T06:21:09.728340+00:00"
+},
 "2275300": {
 "desc": "Lead nomadic families through the Stone Age in this turn-based 4X strategy game with in-depth characters, cultures, and ecosystems. Explore the wilderness, hunt megafauna, outsmart competitors in trade &amp; autobattler combat. Discover fire, agriculture, politics... and survive to tell the tale.",
 "descriptors": [],
@@ -2670,6 +2696,18 @@
 "price": "$13.49",
 "release": "Nov 12, 2026",
 "ts": "2026-11-14T01:12:03.004583+00:00"
+},
+"2453660": {
+"desc": "Experience the ultimate hoops sim in Hoop Land, a retro-inspired basketball manager with modernized gameplay and fully customizable leagues. Build your legacy, lead a dynasty, or simulate endless seasons from college tournaments to championship trophies!",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Sports"
+],
+"name": "Hoop Land",
+"price": "$13.49",
+"release": "Dec 10, 2026",
+"ts": "2026-12-11T06:21:16.701982+00:00"
 },
 "2456860": {
 "desc": "In the barren wasteland on the brink of extinction, the last Train departs, supposedly carrying its passengers in search of a place where they can survive. A creature named Eilf boards the Train, determined to travel to Spring - the station that has been said to have vanished.",
@@ -4247,6 +4285,20 @@
 "total": 194,
 "ts": "2026-08-27T00:24:45.612505+00:00",
 "verdict": "Very Positive"
+},
+"2828020": {
+"desc": "The creative, pragmatic, limitless city builder. Engineer a masterpiece of urban design, a small sustainable town or a futuristic metropolis. With procedurally generated buildings, grid-less zoning and powerful editor tools, everything is customizable: the city is yours.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Citystate Metropolis",
+"price": "$24.99",
+"release": "Dec 10, 2026",
+"ts": "2026-12-11T06:21:27.307308+00:00"
 },
 "2836460": {
 "desc": "Engineer the marble run of your dreams. No need to get it perfect \u2013 just release your marbles and let the good times roll.",
@@ -11940,6 +11992,19 @@
 "ts": "2026-10-13T19:44:21.401097+00:00",
 "verdict": "Very Positive"
 },
+"4084710": {
+"desc": "Embark on a bold reimagining of the beloved platformer, with new visuals and a retold story. Play solo or in up to 4\u2011player couch co\u2011op, explore a mysterious new realm, jam through new musical stages, and more!",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Casual"
+],
+"name": "Rayman Legends Retold",
+"price": "$39.99",
+"release": "Dec 3, 2026",
+"ts": "2026-12-11T06:21:41.466683+00:00"
+},
 "4086480": {
 "desc": "Scorched Sun is a short experience that combines top down survival horror with turn based combat. As a new initiate, delve into the depths of a monastery of The Scorched Sun Order and discover the secrets within.",
 "descriptors": [
@@ -17633,6 +17698,20 @@
 "ts": "2026-07-26T04:24:40.232269+00:00",
 "verdict": "Very Positive"
 },
+"4738100": {
+"desc": "Shoot bouncing balls through millions of pixels in search of the one Golden Pixel.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "10 Million Pixels",
+"price": "$5.99",
+"release": "Dec 10, 2026",
+"ts": "2026-12-11T06:21:34.239424+00:00"
+},
 "4738220": {
 "desc": "NGL Biathlon 2027 is a biathlon simulator. Pick an athlete from a large roster or create one, develop them in a career from junior to the Big Crystal Globe, build your own tournaments and take on human opponents online. Every discipline, relays included, and 15 tracks",
 "descriptors": [],
@@ -18186,6 +18265,18 @@
 "total": 58,
 "ts": "2026-08-27T00:24:49.124647+00:00",
 "verdict": "Very Positive"
+},
+"4832370": {
+"desc": "A meditative fishing sim with deeply detailed fish behavior and habitats. Pick your spot on the depth map, choose how you fish \u2014 spinning, float or feeder \u2014 and land your trophies!",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Sports"
+],
+"name": "Rogoz Fishing",
+"price": "$6.39",
+"release": "Dec 4, 2026",
+"ts": "2026-12-11T06:21:06.248377+00:00"
 },
 "4832970": {
 "desc": "What the Buck?! is a satisfying incremental game about destroying money. Shred stacks of cash, set off chain reactions across the table, prestige for permanent upgrades and automate your money destruction. Your demo progress carries over to the full game.",
@@ -19469,6 +19560,19 @@
 "release": "Dec 5, 2026",
 "ts": "2026-12-06T23:04:09.208530+00:00"
 },
+"5004930": {
+"desc": "Aim for 100 million fish! Catch fish, earn money, and unlock skills as your hauls grow and your fishing speeds up. Recruit divers, drones, and UFOs in this short pixel-art incremental fishing game, and reel in the very last fish in 5\u20136 hours.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Fish Them All!",
+"price": "$4.79",
+"release": "Dec 7, 2026",
+"ts": "2026-12-11T06:21:37.676053+00:00"
+},
 "5005590": {
 "desc": "A story-driven Sudoku adventure by puzzle setter Nurator, featured on Cracking the Cryptic. Explore a mysterious mansion of handcrafted Sudoku variants, master increasingly intricate puzzles, and uncover the secret hidden beyond the grid.",
 "descriptors": [],
@@ -19656,9 +19760,9 @@
 "Simulation"
 ],
 "name": "Farm to Fortune",
-"price": "$1.79",
+"price": "$2.99",
 "release": "Oct 30, 2026",
-"ts": "2026-11-01T15:40:37.348997+00:00"
+"ts": "2026-12-11T06:18:59.295798+00:00"
 },
 "5027520": {
 "desc": "Megastore: Tidy Up Together is a cozy sorting game for solo or online co-op play. Organize three stores of increasing scale: a Toy Store, a bustling Supermarket, and a massive two-story Megastore. Pick up, sort, and shelve thousands of items, and get ready to open!",
@@ -19690,6 +19794,17 @@
 "total": 57,
 "ts": "2026-08-31T16:37:01.985561+00:00",
 "verdict": "Very Positive"
+},
+"5030470": {
+"desc": "The legendary physics platformer with more than 350 million downloads comes to Steam! Roll, jump and bounce through 75 levels packed with traps, puzzles and boss battles \u2014 and unlock 80 Steam Achievements along the way.",
+"descriptors": [],
+"genres": [
+"Action"
+],
+"name": "Red Ball 4",
+"price": "$3.99",
+"release": "Dec 6, 2026",
+"ts": "2026-12-11T06:21:02.789197+00:00"
 },
 "5031150": {
 "desc": "2030: AI companions reshape romance. As an emotion engineer with missing memories, you awaken in a tangled love affair. A commanding boss, an awakened AI, an anti-AI rebel, and a mysterious system enter your life. Each choice rewrites fate. Is algorithmic love still love?",
@@ -19990,6 +20105,18 @@
 "price": "$7.99",
 "release": "Dec 3, 2026",
 "ts": "2026-12-06T02:02:07.227083+00:00"
+},
+"5080430": {
+"desc": "Build and manage your own TV station. License shows, create schedules, attract viewers, sell advertising, grow your audience, and compete for the top spot in the ratings in this broadcasting management tycoon.",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Strategy"
+],
+"name": "TV Station Tycoon",
+"price": "$5.35",
+"release": "Dec 10, 2026",
+"ts": "2026-12-11T06:21:30.722677+00:00"
 },
 "5084260": {
 "desc": "Help Fireboy and Watergirl explore the Forest Temple, the first game in the series. Play solo or team up with a friend locally or via Steam's Remote Play Together!",
@@ -21289,6 +21416,20 @@
 "release": "Oct 23, 2026",
 "ts": "2026-10-25T13:30:46.227136+00:00"
 },
+"5324080": {
+"desc": "Dungeon: Lanternbearer is a RPG built around loot and buildcraft. Take up your lantern and delve into dungeons lost to the Dark Erosion. Slay monsters, gather loot, and combine Arts and gear into your own build. Recover memories of your sister A-Ning and bring her home before the world forgets her.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Dungeon: The Lantern Bearer",
+"price": "$6.99",
+"release": "Dec 9, 2026",
+"ts": "2026-12-11T06:21:20.131347+00:00"
+},
 "5340870": {
 "desc": "Under a forest that forgot how to grow, one small mushroom wakes up. Spread a glowing web through nine hidden worlds, meet their small, strange neighbours, and wake the Heartseed. A cozy incremental game with a real ending.",
 "descriptors": [],
@@ -21544,6 +21685,19 @@
 "release": "Nov 18, 2026",
 "ts": "2026-11-23T20:47:57.010699+00:00"
 },
+"5401810": {
+"desc": "Explore a Fallout inspired universe, in a cozy open-world hidden-object adventure. Rescue Fofi\u00f1o\u2019s missing friends, search iconic Wasteland locations, team up with companions, and use your Pip-Kitty to solve mysteries\u2014one cat at a time.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "A Wasteland Full of Cats",
+"price": "$8.99",
+"release": "Dec 9, 2026",
+"ts": "2026-12-11T06:20:55.773024+00:00"
+},
 "5404010": {
 "desc": "A dark isometric action RPG with click-to-move combat, deep loot and five classes with three skill trees each. A pet loots for you and grows. Four acts of random maps, alone or with up to 8 players online. Three world levels and the endless Pyre. Loot, die, return.",
 "descriptors": [],
@@ -21701,6 +21855,20 @@
 "price": "$4.19",
 "release": "Nov 13, 2026",
 "ts": "2026-11-15T00:36:59.885327+00:00"
+},
+"5458740": {
+"desc": "Build your own data center, from a single garage rack to a hall full of cutting-edge hardware. Wire power, cooling and network by hand, keep machines running, develop products, mine crypto, launch your own AI platform or rent out computing power. Solo or in online co-op with up to three friends.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "DataCenter Tycoon",
+"price": "$6.59",
+"release": "Dec 10, 2026",
+"ts": "2026-12-11T06:21:23.713384+00:00"
 },
 "5472080": {
 "desc": "SHRED A BILLION is a first-person incremental game about a mountain of money! Grab bills by hand, scoop them with a bucket, level up and feed a billion dollars to the shredder. Only 999,999,999 bills left to go!",
@@ -21988,6 +22156,31 @@
 "price": "$5.99",
 "release": "Dec 4, 2026",
 "ts": "2026-12-08T02:46:27.130316+00:00"
+},
+"5598620": {
+"desc": "You're the tower and approach controller at 36 real airports in the US, Europe, Canada and Australia. Clear the traffic to push back, taxi, take off and land, vector it round the storms on radar, train up through a career, work it with friends, and build airports of your own for the Workshop.",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Strategy"
+],
+"name": "Line Up and Wait",
+"price": "$12.99",
+"release": "Dec 7, 2026",
+"ts": "2026-12-11T06:20:59.373211+00:00"
+},
+"5643690": {
+"desc": "High-speed racing through traffic, against the clock or with up to 12 players. Find the best line and avoid collisions that end your run. Restart instantly and go again.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Racing"
+],
+"name": "Quickdrive",
+"price": "$6.99",
+"release": "Dec 10, 2026",
+"ts": "2026-12-11T06:21:13.215552+00:00"
 },
 "564940": {
 "desc": "Alone With You is a bittersweet sci-fi adventure game that goes right for the heart. Escape a doomed space colony with the help of your troubled AI companion and four chatty holograms in this unique blend of adventure &amp; visual novel storytelling.",
