@@ -1268,7 +1268,7 @@
 "verdict": "Overwhelmingly Positive"
 },
 "1845250": {
-"desc": "In this dark fantasy boss rush, use Ruby's crimson eyes to expose the weak points of the Bloodstained monsters, then strike and shatter them. Carve a road home through the ruined Scarlet Kingdom and face the Witch who took it all.",
+"desc": "Rubinite is an extremely challenging boss rush action game. in a dark fairy tale world, use Ruby's crimson eyes to expose the weak points of the Bloodstained monsters, then strike and shatter them. Carve a road home through the ruined Scarlet Kingdom and face the Witch who took it all.",
 "descriptors": [],
 "genres": [
 "Action",
@@ -1276,12 +1276,9 @@
 "RPG"
 ],
 "name": "Rubinite",
-"pct": 89,
-"price": "$17.99",
+"price": "$19.99",
 "release": "Jul 22, 2026",
-"total": 364,
-"ts": "2026-07-24T04:12:12.416726+00:00",
-"verdict": "Very Positive"
+"ts": "2026-12-12T20:19:16.812049+00:00"
 },
 "1858720": {
 "desc": "Explore an alien logographic writing system with over 1,000 glyphs, from their number system to their culture and thought.",
@@ -11053,6 +11050,19 @@
 "ts": "2026-09-12T12:34:40.952241+00:00",
 "verdict": "Very Positive"
 },
+"3971340": {
+"desc": "Shelve hundreds of real books in a library haunted by blood and meat. A spooky narrative organizing simulator by the studio behind I Am Your Beast and Clickolding.",
+"descriptors": [
+5
+],
+"genres": [
+"Simulation"
+],
+"name": "Something is Wrong with the Library",
+"price": "$8.99",
+"release": "Dec 8, 2026",
+"ts": "2026-12-12T20:22:14.821371+00:00"
+},
 "3971650": {
 "desc": "Your debt comes due in 30 minutes. Twist the rules through demonic contracts and survive impossible production quotas in this chaotic factory-building roguelite.",
 "descriptors": [],
@@ -12486,6 +12496,20 @@
 "total": 57,
 "ts": "2026-07-20T04:34:22.112925+00:00",
 "verdict": "Very Positive"
+},
+"4142520": {
+"desc": "Hire employees. Arrange your office. Turn burnout into profit. MANIFESTO is a corporate roguelike auto battler. Combine worker abilities, stack upgrades, and replace exhausted staff to meet totally unrealistic sales targets. Good luck, CEO. The shareholders expect results.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "MANIFESTO: The Capitalism Roguelike",
+"price": "$8.99",
+"release": "Dec 2, 2026",
+"ts": "2026-12-12T20:21:45.280943+00:00"
 },
 "4145350": {
 "desc": "Escape adventure game. During a tea party, Alice and her friends become trapped in a world created by demons. Will they be able to escape this twisted realm safely?",
@@ -14460,6 +14484,18 @@
 "release": "Nov 17, 2026",
 "ts": "2026-11-21T22:00:32.162497+00:00"
 },
+"4352900": {
+"desc": "A short incremental game about defending your tiny fortress from hordes of tiny mobs. Place towers, gain resources by defeating enemies, and unlock new upgrades in the skill tree to strengthen your goblin stronghold.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Strategy"
+],
+"name": "Tiny Fortress",
+"price": "$5.39",
+"release": "Dec 10, 2026",
+"ts": "2026-12-12T20:21:52.825716+00:00"
+},
 "4353350": {
 "desc": "Roll dice to move Meeples around the board and collect money, skill points, and capsule tickets. Unlock unique skills and minigames, powerful collectibles, and automate dice rolls to increase your income.",
 "descriptors": [],
@@ -15510,6 +15546,32 @@
 "ts": "2026-10-02T15:16:22.365535+00:00",
 "verdict": "Very Positive"
 },
+"4484810": {
+"desc": "In this short, cozy snow-cleaning adventure, help bring Winterlight Harbor back to life after a sudden blizzard! Vacuum up snow, turn it into steam, and power the town. Melt icy paths, help your neighbors, and prepare for the Winter Festival!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Winter Whiskers",
+"price": "$4.79",
+"release": "Dec 9, 2026",
+"ts": "2026-12-12T20:21:33.785123+00:00"
+},
+"4485570": {
+"desc": "Punch Upon a Time is a team-based party fighter inspired by Smash Bros where you take on rounds of modes, mini-games, and combat alongside your friends. Assemble a squad of the biggest fairy tale names to punch, dunk, fly, score, and sumo your way to victory as the LAST TEAM STANDING.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Punch Upon a Time",
+"price": "$7.99",
+"release": "Dec 11, 2026",
+"ts": "2026-12-12T20:22:19.906971+00:00"
+},
 "4486870": {
 "desc": "Feed the AI. Collect data. Unlock upgrades. Watch the algorithm grow beyond your control. An active incremental where you feed an evolving AI with data and shape what it becomes. Will it save the world... or take it over?",
 "descriptors": [],
@@ -15800,6 +15862,19 @@
 "price": "$11.99",
 "release": "Nov 11, 2026",
 "ts": "2026-11-13T01:38:39.801699+00:00"
+},
+"4522410": {
+"desc": "Ember Express is a sci-fi light yuri narrative adventure. Step into the role of a junior researcher at megacorporation COSMIC, uncover the truth behind the &quot;Ember&quot; incident, and rekindle a buried memory with your mysterious superior.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Ember Express",
+"price": "$6.29",
+"release": "Dec 10, 2026",
+"ts": "2026-12-12T20:21:18.969485+00:00"
 },
 "4523120": {
 "desc": "Volvy's Adventure: Reslimed is a spectacular remaster of the original remake of the unreleased action-platformer starring the most famous video game mascot of all time.",
@@ -17788,6 +17863,20 @@
 "release": "Nov 2, 2026",
 "ts": "2026-11-03T19:57:46.033012+00:00"
 },
+"4745300": {
+"desc": "Flightline is an airline management sim about building an airline that actually makes sense. Set routes, choose aircraft, price seats, and shape a network where passengers route themselves through real markets. Expansion succeeds only when the entire operation holds together.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Strategy",
+"Early Access"
+],
+"name": "Flightline: Airline Sim",
+"price": "$17.84",
+"release": "Dec 11, 2026",
+"ts": "2026-12-12T20:21:41.520569+00:00"
+},
 "4746070": {
 "desc": "Descend into Eldara, a dark fantasy idle game where every skill, every monster, and every whispered secret carves your path. Train 17 skills, hunt legendary beasts, command loyal pets, and unravel a forgotten realm \u2014 at your own pace, with progress that never stops.",
 "descriptors": [],
@@ -18200,6 +18289,19 @@
 "total": 69,
 "ts": "2026-09-12T12:34:50.765820+00:00",
 "verdict": "Very Positive"
+},
+"4824220": {
+"desc": "Run a barely-stable nuclear reactor with your friends in this online co-op physics chaos game. Fix broken systems, manage radiation, survive power outages, and prevent a total meltdown before everything goes horribly wrong.",
+"descriptors": [],
+"genres": [
+"Action",
+"Simulation",
+"Strategy"
+],
+"name": "Meltdown Crew",
+"price": "$6.79",
+"release": "Dec 10, 2026",
+"ts": "2026-12-12T20:22:25.153438+00:00"
 },
 "4824420": {
 "desc": "Idle RPG with full offline progression and multiple endgame progression systems. Choose a class and start fighting, gathering, crafting, master elements &amp; talent trees, train mercenaries, join factions and fight world bosses with real players. No microtransactions. By idle players for idle players",
@@ -18650,6 +18752,19 @@
 "total": 450,
 "ts": "2026-10-15T20:10:49.445969+00:00",
 "verdict": "Very Positive"
+},
+"4873130": {
+"desc": "Build, run and play your own fantasy MMO in a single-player management sim. Design the world, classes, loot and raids, then watch simulated adventurers play, form guilds and chase rare drops. Keep them subscribed, log in as a character yourself, and share your MMO on the Steam Workshop.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "MMOS: MMO Simulator",
+"price": "$8.99",
+"release": "Dec 11, 2026",
+"ts": "2026-12-12T20:21:37.657077+00:00"
 },
 "4876650": {
 "desc": "Somewhere under that mountain of bricks is your floor. Sort the impossible Pile with a magnet glove, sieves, and part-seeking vision. Fill labeled drawers, pull parts, watch MOC builds snap together brick by brick. Cozy, satisfying, and governed by one rule: never sort by color.",
@@ -19788,12 +19903,9 @@
 "Simulation"
 ],
 "name": "Too Many Toys!",
-"pct": 95,
-"price": "$5.09",
+"price": "$4.79",
 "release": "Aug 28, 2026",
-"total": 57,
-"ts": "2026-08-31T16:37:01.985561+00:00",
-"verdict": "Very Positive"
+"ts": "2026-12-12T20:19:20.976292+00:00"
 },
 "5030470": {
 "desc": "The legendary physics platformer with more than 350 million downloads comes to Steam! Roll, jump and bounce through 75 levels packed with traps, puzzles and boss battles \u2014 and unlock 80 Steam Achievements along the way.",
@@ -19924,6 +20036,18 @@
 "total": 56,
 "ts": "2026-09-22T13:50:54.298770+00:00",
 "verdict": "Very Positive"
+},
+"5046430": {
+"desc": "It seems your classmate Tia wasn't expecting company and has a secret she's keen on keeping! Collect evidence and confront Tia to reveal what she's been hiding.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie"
+],
+"name": "My Little Secret",
+"price": "$2.69",
+"release": "Dec 10, 2026",
+"ts": "2026-12-12T20:21:22.796526+00:00"
 },
 "5047230": {
 "desc": "Gas reaction simulator. Build the ultimate jet engine, solve puzzles, or just make everything explode!",
@@ -21774,6 +21898,49 @@
 "release": "Nov 26, 2026",
 "ts": "2026-12-08T02:46:20.280995+00:00"
 },
+"5427110": {
+"desc": "Lost Bitcoin is a digging and automation game set in a gigantic junkyard. Collect scrap, burn it for coins, buy upgrades and build a factory that works for you. Crack crates and safes, and check every USB stick to find your lost Bitcoin wallet.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Lost Bitcoin",
+"price": "$6.39",
+"release": "Dec 4, 2026",
+"ts": "2026-12-12T20:22:36.216263+00:00"
+},
+"5427600": {
+"desc": "Inner Scales 2 is a first\u2011person immersive FMV. You act as Zhang Cheng, secretly probing the sinister conspiracy behind the Xinyuan website. Join thirteen female leads in multiple brutal challenge rounds. Your choices trigger branching narratives, unlocking unique endings with different heroines.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"RPG"
+],
+"name": "\u5929\u5e73\u6e38\u620f2 Inner Scales 2",
+"price": "$6.79",
+"release": "Dec 11, 2026",
+"ts": "2026-12-12T20:21:49.117028+00:00"
+},
+"5433480": {
+"desc": "Retired lords share one quiet valley\u2014nobody raids while you sleep. Build a storybook town so welcoming that orc, elf, undead, and dragon heroes move in on their own\u2014never from gacha. Garden, fish, cook, swap gifts with real neighbors, and rally together when monsters knock.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "The Lords Next Door",
+"price": "Free",
+"release": "Dec 11, 2026",
+"ts": "2026-12-12T20:21:30.228297+00:00"
+},
 "5441620": {
 "desc": "Noon casts the shortest shadows. A honkaku mystery told as an interactive sound novel: every clue is in black and white, on pages you've read. Amesaka, winter 2015. A son lies dead at the foot of the stairs; by morning the housekeeper has confessed. The soup spilled on the steps is still warm.",
 "descriptors": [
@@ -21870,6 +22037,18 @@
 "release": "Dec 10, 2026",
 "ts": "2026-12-11T06:21:23.713384+00:00"
 },
+"5467360": {
+"desc": "University Architect is a management game where you build and run your own university. Build the campus, design the courses, manage the professors, and decide whether to prioritize profits or your reputation.",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Strategy"
+],
+"name": "University Architect",
+"price": "$17.99",
+"release": "Dec 4, 2026",
+"ts": "2026-12-12T20:22:32.474693+00:00"
+},
 "5472080": {
 "desc": "SHRED A BILLION is a first-person incremental game about a mountain of money! Grab bills by hand, scoop them with a bucket, level up and feed a billion dollars to the shredder. Only 999,999,999 bills left to go!",
 "descriptors": [],
@@ -21894,6 +22073,18 @@
 "price": "$6.99",
 "release": "Nov 1, 2026",
 "ts": "2026-11-04T16:45:04.626014+00:00"
+},
+"5478190": {
+"desc": "A nostalgic incremental game where you mine whole planets down to their core. Dig, upgrade and hire workers to uncover the secrets that lie beneath...",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation"
+],
+"name": "DeCube",
+"price": "$5.39",
+"release": "Dec 11, 2026",
+"ts": "2026-12-12T20:21:56.422899+00:00"
 },
 "5482350": {
 "desc": "Become Rinnosuke, owner of the Kourindou curio shop, and play chess with the Gensokyo regulars who drop by. Your guests laugh, panic and grumble as the game turns. Learn in a 9-chapter story, sharpen your play with puzzles, and battle with spell cards or play friends online.",
@@ -21947,6 +22138,22 @@
 "price": "$3.99",
 "release": "Dec 3, 2026",
 "ts": "2026-12-09T02:17:02.045005+00:00"
+},
+"5507200": {
+"desc": "Drop into a living alien hive with up to three friends. Reach the stranded crew before the breeders do, bring the uplinks online and fight your way to extraction. A twin-stick co-op roguelite where every hive is new and every run builds a deadlier squad.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Indie"
+],
+"name": "Breeder Protocol",
+"price": "$12.74",
+"release": "Dec 10, 2026",
+"ts": "2026-12-12T20:21:26.568896+00:00"
 },
 "5508060": {
 "desc": "One Last Cast &quot;is a tabletop game. Place the scenery of lakes and mountains in a corner of the screen, and let your friends accompany you to leisurely fish and collect fish species from various places. Encounter rare and exotic fish, complete local commissions, and upgrade fishing equipment",
@@ -22119,6 +22326,18 @@
 "release": "Nov 24, 2026",
 "ts": "2026-11-29T01:49:10.831241+00:00"
 },
+"5568300": {
+"desc": "Hit the highways of California in the most complete edition of the classic truck-driving simulator! Build your trucking empire, compete with rival drivers, explore an expanded world, and enjoy the complete Monster Cup expansion, additional trucks, and over 140 side missions.",
+"descriptors": [],
+"genres": [
+"Racing",
+"Simulation"
+],
+"name": "Rig'n'Roll: GOLD",
+"price": "$6.29",
+"release": "Dec 9, 2026",
+"ts": "2026-12-12T20:22:28.897410+00:00"
+},
 "5568320": {
 "desc": "How much do you remember from school? Start with pinyin and arithmetic, then work your way up to China's university entrance exam in this single-player exam simulator. Write essays, show your work in math, and open your marked papers to see where you earned or lost points.",
 "descriptors": [],
@@ -22144,6 +22363,23 @@
 "release": "Nov 27, 2026",
 "ts": "2026-11-29T23:00:32.685750+00:00"
 },
+"5571410": {
+"desc": "A sandbox of battles up to 1,000 men where every soldier thinks for himself. Pick any army from any era, from Roman legions to orcs to sci-fi squads, set them on any field, then watch the lines hold and break, or take control of one man and fight it yourself.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "SEND MORE MEN",
+"price": "$8.99",
+"release": "Dec 10, 2026",
+"ts": "2026-12-12T20:22:09.489415+00:00"
+},
 "5588570": {
 "desc": "Build your dream cat caf\u00e9! Adopt adorable cats, care for them, and fill your caf\u00e9 with love. Decorate your space, collect unique cats, play with your furry friends, and welcome happy customers. Grow your business and create the ultimate cozy paradise for CAT !!!",
 "descriptors": [],
@@ -22168,6 +22404,19 @@
 "price": "$12.99",
 "release": "Dec 7, 2026",
 "ts": "2026-12-11T06:20:59.373211+00:00"
+},
+"5618230": {
+"desc": "Snowball fights with your friends \u2014 online, loud and completely ridiculous. Pack, throw, dodge, and smack your buddies off rooftops across snowy city streets. Deathmatch, Team Deathmatch and Hold the Fort. No friends online? Warm up against bots.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "SNOWBALLZ",
+"price": "$5.99",
+"release": "Dec 10, 2026",
+"ts": "2026-12-12T20:21:59.999908+00:00"
 },
 "5643690": {
 "desc": "High-speed racing through traffic, against the clock or with up to 12 players. Find the best line and avoid collisions that end your run. Restart instantly and go again.",
