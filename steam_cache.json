@@ -2784,6 +2784,19 @@
 "ts": "2026-08-07T01:01:29.605636+00:00",
 "verdict": "Very Positive"
 },
+"2481240": {
+"desc": "Build a Safe Haven! An alchemy accident has devastated the mainland and the people are looking for a new home. Take the lead and rebuild society, house by house. HavenCraft is a third-person town builder and management game, playable in single- and multiplayer.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Early Access"
+],
+"name": "HavenCraft",
+"price": "$22.49",
+"release": "Dec 9, 2026",
+"ts": "2026-12-14T00:29:42.188511+00:00"
+},
 "2483700": {
 "desc": "HARMA is a retro dark fantasy roguelike deckbuilding game featuring a story-driven campaign. Uncover the truth behind the fallen knights, the burning kingdom, and your missing father. Harness the power of mighty artifacts to defeat demons and save a world on the brink of destruction.",
 "descriptors": [],
@@ -7697,6 +7710,20 @@
 "total": 328,
 "ts": "2026-07-24T04:12:25.774210+00:00",
 "verdict": "Very Positive"
+},
+"3465440": {
+"desc": "Captain a giant drill-city in this roguelite citybuilder. Dig deep into an infested planet, collect resources, expand your city under the dome, upgrade your drill, and protect yourself against waves of fearsome creatures together with your mettle and paw-some cat crew.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"Strategy"
+],
+"name": "CitaDrill",
+"price": "$10.19",
+"release": "Dec 3, 2026",
+"ts": "2026-12-14T00:29:38.441057+00:00"
 },
 "3467040": {
 "desc": "Open your own bookshop! Order books, stock your shelves, and earn revenue. Use your profits to decorate, expand, and hire staff. Collect rare books that give powerful abilities. Adopt a cat to keep you and your customers company along the way!",
@@ -19006,6 +19033,19 @@
 "ts": "2026-08-15T13:26:32.592013+00:00",
 "verdict": "Very Positive"
 },
+"4911450": {
+"desc": "Lost in the wild and unable to move? No big deal! Just don't let the cute animals help you: it would hurt your ego. Blast millions of them by combining weapons, upgrades, and delusions.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "shatAAAAp!",
+"price": "$8.99",
+"release": "Dec 9, 2026",
+"ts": "2026-12-14T00:29:34.912340+00:00"
+},
 "4914570": {
 "desc": "ON&amp;OFF is a turn-based strategy game where you manipulate pieces on a grid to trigger explosive chain reactions. Toggle pieces ON to attack, defend, and heal. Read the enemy's telegraphed intents, unleash powerful skills, and master the board to survive!",
 "descriptors": [],
@@ -19462,9 +19502,9 @@
 "Strategy"
 ],
 "name": "Towers of Babble",
-"price": "$7.19",
+"price": "$8.99",
 "release": "Nov 10, 2026",
-"ts": "2026-11-13T01:38:03.623012+00:00"
+"ts": "2026-12-14T00:27:38.717033+00:00"
 },
 "4984870": {
 "desc": "Selkie\u2019s Salvage&amp;Co. is a first-person physics based incremental fishing game. Your task is to clean up the flooded planet! Fish up scrap, grind all of it down and collect trinkets of the past. Expand your salvaging operation and go beyond!",
@@ -22196,6 +22236,17 @@
 "release": "Nov 24, 2026",
 "ts": "2026-12-04T01:40:37.803630+00:00"
 },
+"5520870": {
+"desc": "Cozy co-op incremental automation game for 1-16 players. Harvest an entire planet of carrots to feed the Bunny Mothership. Pick carrots, drive vehicles, automate everything, and befriend the locals. Build a massive carrot empire together!",
+"descriptors": [],
+"genres": [
+"Indie"
+],
+"name": "Carrot Planet",
+"price": "$6.74",
+"release": "Dec 11, 2026",
+"ts": "2026-12-14T00:29:47.149393+00:00"
+},
 "5524170": {
 "desc": "Return to the flower shop for a Christmas tidy-up. Sort 16 festive flower varieties, stock gifts, decorate the tree, and discover the notes left behind.",
 "descriptors": [],
@@ -22298,6 +22349,18 @@
 "price": "$8.49",
 "release": "Dec 2, 2026",
 "ts": "2026-12-04T23:40:28.882617+00:00"
+},
+"5545430": {
+"desc": "Real time world strategy with no turns. Pick any country on a real map of the Earth, from ancient empires to the nuclear age. Build up its economy, command its armies, dictate the peace and launch hydrogen bombs. Play historical scenarios solo against bots or online against other players",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Strategy"
+],
+"name": "Borderfall",
+"price": "$8.49",
+"release": "Dec 12, 2026",
+"ts": "2026-12-14T00:29:50.657878+00:00"
 },
 "5547610": {
 "desc": "Survivor Town blends colony management, autonomous survivor simulation, and tower defense in a post-apocalyptic world. Recruit unique survivors, build production chains, research technology, craft equipment, explore dangerous lands, and defend your settlement against daily raids and powerful Bosses.",
