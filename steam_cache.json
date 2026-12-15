@@ -402,6 +402,19 @@
 "ts": "2026-09-23T14:01:43.596501+00:00",
 "verdict": "Very Positive"
 },
+"1410070": {
+"desc": "A simple, yet challenging, 2D platforming game based in a world of exploration and hope.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Bunny Hop",
+"price": "$7.99",
+"release": "Dec 29, 2020",
+"ts": "2026-12-15T13:07:49.926636+00:00"
+},
 "1411580": {
 "desc": "You are stranded in the vast expanse of the island. Alone, without any means to call for help, you must do what you can to survive. Explore The land as you hunt for supplies to craft the tools, weapons, and base you\u2019ll need to stay alive. Stay Alive!",
 "descriptors": [
@@ -1459,6 +1472,22 @@
 "release": "Aug 14, 2026",
 "ts": "2026-11-17T23:43:27.719586+00:00"
 },
+"1959420": {
+"desc": "Help Tugboat recover his beloved bone collection and find out who's taking them! Platform, fight, find all your bones scattered around a MeatCanyon world.",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Free To Play"
+],
+"name": "Tugboat's Boneventure",
+"price": "Free",
+"release": "Dec 11, 2026",
+"ts": "2026-12-15T13:09:25.866968+00:00"
+},
 "1965550": {
 "desc": "Tame any creature. Ride them into battle. Challenge the Animal Gods. Explore an infinite, procedurally generated fantasy world. Fight, quest, trade, and grow stronger alongside your pets in this open-world action-adventure RPG.",
 "descriptors": [],
@@ -2444,9 +2473,9 @@
 "RPG"
 ],
 "name": "Neo Junk City",
-"price": "$16.99",
+"price": "$19.99",
 "release": "Nov 9, 2026",
-"ts": "2026-11-11T23:17:22.256097+00:00"
+"ts": "2026-12-15T13:07:10.462161+00:00"
 },
 "2396200": {
 "desc": "Recruit over 1,000 Letalis, conquer coliseums and explore a non-linear world packed with secrets.",
@@ -3553,6 +3582,20 @@
 "ts": "2026-08-19T09:27:31.082203+00:00",
 "verdict": "Very Positive"
 },
+"2658840": {
+"desc": "Carsick Carventure is a hyper-casual game where you drive your cute 2D car as far as possible. Discover new places, set new records, and beat your friends! Enjoy infinite levels and different game modes!",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie",
+"Racing"
+],
+"name": "Carsick Carventure",
+"price": "Free",
+"release": "Dec 14, 2026",
+"ts": "2026-12-15T13:09:36.690469+00:00"
+},
 "2659460": {
 "desc": "Lead a Roman legion through enemy hordes in a survivors-like where every level-up adds a new soldier. Evolve your troops, strengthen your general, and build an unstoppable army. Conquer for Rome.",
 "descriptors": [
@@ -4453,6 +4496,22 @@
 "total": 76,
 "ts": "2026-09-05T12:17:50.724191+00:00",
 "verdict": "Very Positive"
+},
+"2855020": {
+"desc": "Haymaker is a physics-first VR brawler where every punch, grab, kick, and weapon strike is driven by physics. Battle reactive AI, use everyday objects as weapons, and test your skills in Sandbox, Roguelite, and Tournament modes.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Simulation",
+"Early Access"
+],
+"name": "Haymaker",
+"price": "$11.99",
+"release": "Dec 11, 2026",
+"ts": "2026-12-15T13:09:54.572210+00:00"
 },
 "2860490": {
 "desc": "\u3010Village-Building Action RPG\u3011Reincarnated into a ravaged world ruled by the Demon King. Gather resources, build your village, and swap hats to change classes! But when the Idol Demon King throws a live concert, a massive wave of hyped-up monsters stampedes straight toward your village!",
@@ -8445,6 +8504,22 @@
 "total": 66,
 "ts": "2026-08-14T14:13:06.598356+00:00",
 "verdict": "Very Positive"
+},
+"3585490": {
+"desc": "A casual team vs. team FPS about gunfights and negotiation. Your character is completely physically simulated and can interact with the world and be injured dynamically.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Standard Procedures",
+"price": "$8.99",
+"release": "Dec 14, 2026",
+"ts": "2026-12-15T13:09:29.498524+00:00"
 },
 "3590290": {
 "desc": "Every descent is a deadly gamble. DIVE or DIE in the cursed abyss, face Eldritch horrors to uncover the mystery of the black rain. Scavenge and upgrade, recruit and sacrifice. Save your camp... The Flood is coming.",
@@ -12667,6 +12742,17 @@
 "ts": "2026-08-12T14:18:25.341513+00:00",
 "verdict": "Very Positive"
 },
+"4157840": {
+"desc": "Slide and match colorful chuzzles, put three together, and watch them sneeze, shiver and explode with delight! But watch out for locks and other dangers as you take on dozens of Chuzzle challenges in your quest to funkify the universe!",
+"descriptors": [],
+"genres": [
+"Casual"
+],
+"name": "Chuzzle 2",
+"price": "$9.74",
+"release": "Dec 12, 2026",
+"ts": "2026-12-15T13:09:15.012055+00:00"
+},
 "4159350": {
 "desc": "Test your sixth sense. Will you eat a wild rabbit, or tie someone to the train tracks? Every choice is yours to make. May you find a reason to laugh inside your nightmares.",
 "descriptors": [
@@ -16197,6 +16283,20 @@
 "ts": "2026-10-03T14:08:10.820084+00:00",
 "verdict": "Very Positive"
 },
+"4551060": {
+"desc": "A turn-based colony sim set on the American frontier from 1607 to 1900, where you guide one family through generations as towns grow, trade routes shift, and historical upheavals reshape the world around you",
+"descriptors": [],
+"genres": [
+"RPG",
+"Simulation",
+"Strategy",
+"Early Access"
+],
+"name": "Salt and Soil: A Frontier Family Sim",
+"price": "$13.49",
+"release": "Dec 14, 2026",
+"ts": "2026-12-15T13:09:47.415354+00:00"
+},
 "4554330": {
 "desc": "You broke into the house of a popular blogger to uncover all his secrets, but it\u2019s not that simple! He locks you inside, and now you must do everything you can to escape. Hide, solve puzzle quests, and make your way out in this horror escape adventure!",
 "descriptors": [],
@@ -16987,6 +17087,22 @@
 "total": 56,
 "ts": "2026-08-03T04:27:34.142093+00:00",
 "verdict": "Very Positive"
+},
+"4632780": {
+"desc": "Red Life is a Soviet car-building survival game where you maintain, upgrade, and race your rusty project car! Earn money by chopping wood, working farms, and delivering goods, or skip the honest work and brew moonshine in your backyard instead!",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Indie",
+"Racing",
+"Simulation"
+],
+"name": "Red Life",
+"price": "$14.99",
+"release": "Dec 11, 2026",
+"ts": "2026-12-15T13:09:51.031867+00:00"
 },
 "4634560": {
 "desc": "Clean carpets, earn money, and grow stronger in this incremental cleaning game. Scrub, rinse, and squeegee your way to profit\u2014before time resets and you start again.",
@@ -18937,6 +19053,22 @@
 "ts": "2026-10-03T14:07:54.275796+00:00",
 "verdict": "Very Positive"
 },
+"4893850": {
+"desc": "The only man in a women-only mansion? That's you! Starring Chinese FMV star Wang Han and popular influencers Winter, Kim Woohyun, Lee Yeonwoo, and Hyeji, this live-action dating sim blends romance, mystery, and danger. Can you catch the stalker and win her heart?",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Adventure",
+"RPG",
+"Simulation"
+],
+"name": "The Serena Villa Files",
+"price": "$17.99",
+"release": "Dec 14, 2026",
+"ts": "2026-12-15T13:09:18.638183+00:00"
+},
 "4901540": {
 "desc": "Pick up a brick and build a little world. Follow the instructions, add stickers, and collect new models in this cozy brick-building game. Unwind on your own or grow your collection with friends.",
 "descriptors": [],
@@ -19182,6 +19314,19 @@
 "ts": "2026-09-02T13:09:58.693889+00:00",
 "verdict": "Very Positive"
 },
+"4925690": {
+"desc": "Gofoot is a fast, lightweight, and nostalgic football management game. Create your manager, build squads, compete in championships, and customize leagues, clubs, and players in a simple, addictive sandbox experience built for the community.",
+"descriptors": [],
+"genres": [
+"Sports",
+"Strategy",
+"Early Access"
+],
+"name": "Gofoot ",
+"price": "$8.21",
+"release": "Dec 10, 2026",
+"ts": "2026-12-15T13:09:22.224150+00:00"
+},
 "4927490": {
 "desc": "Cleaning Up The Puzzle Gallery is a cozy first-person organization simulator about cleaning up 2071 puzzle pieces scattered across a gallery of 87 famous paintings. Whether you want to relax and solve jigsaw puzzles to classical music, or min-max to get the fastest times, the gallery needs cleaning.",
 "descriptors": [],
@@ -19212,6 +19357,20 @@
 "total": 92,
 "ts": "2026-08-26T02:23:59.535392+00:00",
 "verdict": "Very Positive"
+},
+"4932460": {
+"desc": "Create a planet, bring it to life, and decide what role you\u2019ll play in its history.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Massively Multiplayer",
+"Simulation"
+],
+"name": "Earth Simulator",
+"price": "$3.89",
+"release": "Aug 20, 2026",
+"ts": "2026-12-15T13:07:14.039497+00:00"
 },
 "4933500": {
 "desc": "Me and You is a co-op puzzle game inspired by the acclaimed \u201cBaba Is You\u201d. Create, change and break the rules of each level to solve it together.",
@@ -20756,6 +20915,19 @@
 "release": "Dec 1, 2026",
 "ts": "2026-12-04T01:40:48.037790+00:00"
 },
+"5150590": {
+"desc": "**Dog Escape: Extraction Shooter** A cute meme\u2011themed top\u2011down shooter\u2011survival game. Step into the paws of a brave pup, scavenge for supplies amid hostile forces and colossal bosses. Hunt for rare loot, upgrade your gear, craft high\u2011tier weapons, and grow from a nobody into a formidable fighter.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"RPG"
+],
+"name": "Dog Escape: Extraction Shooter",
+"price": "$7.99",
+"release": "Dec 14, 2026",
+"ts": "2026-12-15T13:09:33.139411+00:00"
+},
 "5152560": {
 "desc": "\ud83e\udd55Harvest an absurd number of carrots in a first-person incremental game. Start with hands, unlock tools and buy robots. Explore huge carrot fields, catch Mandrakes, and turn manual labor into harvesting automated system \ud83e\udd16",
 "descriptors": [],
@@ -20843,6 +21015,18 @@
 "total": 51,
 "ts": "2026-10-11T15:15:29.360856+00:00",
 "verdict": "Very Positive"
+},
+"5162770": {
+"desc": "Winter is coming; gather the food scattered around. A cozy job simulator where you play as an ANT. The colony needs calories, and you're their only hope. Lead your colony, hire other ants, unlock upgrades, and collect all the food in 8 different areas to make the summer a breeze!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Simulation"
+],
+"name": "Summer for ANT",
+"price": "$3.99",
+"release": "Dec 8, 2026",
+"ts": "2026-12-15T13:09:43.806540+00:00"
 },
 "5165390": {
 "desc": "Local gangs got you laid off your shit job. In the urban jungle of possibilities, your survival instincts kick in to keep a roof over your head, find ways to make bread alone or with your buddies.",
@@ -22467,6 +22651,19 @@
 "price": "$12.99",
 "release": "Dec 7, 2026",
 "ts": "2026-12-11T06:20:59.373211+00:00"
+},
+"5610820": {
+"desc": "Physics street football. Run routes, fight for catches, run up walls and lay people out. Play 1 ON 1 up to 5 ON 5 against the CPU, or online with up to 10 players on PC and phones.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Sports",
+"Early Access"
+],
+"name": "Street League Football",
+"price": "$5.99",
+"release": "Dec 8, 2026",
+"ts": "2026-12-15T13:09:40.214640+00:00"
 },
 "5618230": {
 "desc": "Snowball fights with your friends \u2014 online, loud and completely ridiculous. Pack, throw, dodge, and smack your buddies off rooftops across snowy city streets. Deathmatch, Team Deathmatch and Hold the Fort. No friends online? Warm up against bots.",
