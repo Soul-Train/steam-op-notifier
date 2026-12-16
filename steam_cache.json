@@ -2153,6 +2153,18 @@
 "release": "Mar 20, 2026",
 "ts": "2026-11-26T00:48:13.056277+00:00"
 },
+"2248890": {
+"desc": "Beekeeper (and former world\u2019s greatest detective) Sherlock Holmes is arranging a surprise picnic for his friend Watson. Unfortunately pesky mysteries keep getting in the way! Explore, find clues and interrogate your neighbours in this cosy adventure.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie"
+],
+"name": "The Beekeeper's Picnic - A Sherlockian Adventure",
+"price": "$13.99",
+"release": "Mar 26, 2025",
+"ts": "2026-12-16T19:14:50.354107+00:00"
+},
 "2251220": {
 "desc": "Manage your own cafe and become a donut therapist in this cozy dating/cooking sim. Cook mood-changing donuts, decorate your shop, and help customers navigate life, love, and heartbreak\u2014one bite at a time.",
 "descriptors": [],
@@ -4012,6 +4024,18 @@
 "ts": "2026-09-25T14:23:02.999126+00:00",
 "verdict": "Very Positive"
 },
+"2763470": {
+"desc": "Kill the Clock is a narrative time-loop mystery adventure where you relive the same week to solve a murder that keeps changing. Customize your character, roll dice to influence story outcomes, and uncover the truth\u2014before time resets again.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie"
+],
+"name": "Kill The Clock",
+"price": "$11.99",
+"release": "Dec 15, 2026",
+"ts": "2026-12-16T19:17:22.014515+00:00"
+},
 "2764460": {
 "desc": "Explore and mine fully destructible worlds. Automate increasingly complex production chains. Delve deep to uncover an ancient civilization\u2019s powerful secrets and learn to love the sand in this factory game where every pixel is a valuable resource.",
 "descriptors": [],
@@ -4651,6 +4675,19 @@
 "total": 1937,
 "ts": "2026-08-13T14:20:04.500470+00:00",
 "verdict": "Very Positive"
+},
+"2885610": {
+"desc": "Celebrate Halloween night with cute capybaras with orange! Find all the hidden capybaras in their Halloween costumes and light up the town on this magical night. A fun-filled adventure awaits you!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Free To Play"
+],
+"name": "Hidden Capybaras with Orange and Pumpkins: Spooky Halloween Edition",
+"price": "Free",
+"release": "Oct 28, 2024",
+"ts": "2026-12-16T19:14:53.974671+00:00"
 },
 "2885870": {
 "desc": "Become the custodian of a store dealing in occult antiquities. Explore the quaint and gloomy town of Undermere, where strange goings-on and dark mysteries abound. Find and identify arcane artefacts, use your collection to aid the townsfolk with their unusual problems \u2014 and remember to pet your cat!",
@@ -5306,6 +5343,19 @@
 "ts": "2026-09-12T12:32:52.561393+00:00",
 "verdict": "Overwhelmingly Positive"
 },
+"3045200": {
+"desc": "THE BEAT REVOLVES AROUND YOU in Beatblock, the headspinning rhythm-action game! Move your paddle and block to the beat in simple yet deviously bombastic levels, each complete with their own unique theming and visuals.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Beatblock",
+"price": "$11.24",
+"release": "Dec 15, 2026",
+"ts": "2026-12-16T19:17:11.275280+00:00"
+},
 "3046540": {
 "desc": "Make mini music with other people online! A creative, low-stress game with async co-creation. Make unique songs with crazy instruments, or just hang out and watch other players' bands take the stage!",
 "descriptors": [],
@@ -5409,6 +5459,19 @@
 "total": 577,
 "ts": "2026-09-19T12:50:17.483095+00:00",
 "verdict": "Very Positive"
+},
+"3059390": {
+"desc": "A board game roguelike where you create your own little world. Place hexagon tiles, exploit adjacency bonuses, and discover powerful relics to build game breaking combos.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Strategy"
+],
+"name": "Hexagod",
+"price": "$5.59",
+"release": "Dec 15, 2026",
+"ts": "2026-12-16T19:17:18.373811+00:00"
 },
 "3062500": {
 "desc": "The Adventurers is a turn-based tactical RPG where every decision shapes your legacy. Lead your party of heroes in an open world filled with random events that affect your story. Survive a high fantasy landscape where your epic saga is waiting to be written.",
@@ -6316,6 +6379,19 @@
 "total": 81,
 "ts": "2026-10-22T14:18:04.984908+00:00",
 "verdict": "Very Positive"
+},
+"3216520": {
+"desc": "On a sun-warmed tropical shore, quietly craft a mighty sandcastle. Carve moats, raise towers and walls, then embellish with driftwood, pebbles, shells and seaweed. Gentle tides, soft surf and a calming color palette turn every build into a peaceful, relaxing moment.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Sandcastle",
+"price": "$6.99",
+"release": "Dec 15, 2026",
+"ts": "2026-12-16T19:17:14.851673+00:00"
 },
 "3218350": {
 "desc": "Embark on a brand-new RuneScape idle adventure with Melvor Idle 2. Master iconic RuneScape Skills, face powerful Combat challenges, or uncover the history of the world via Quests, all while enjoying zen-like progression.",
@@ -9768,6 +9844,19 @@
 "price": "$17.99",
 "release": "Oct 29, 2026",
 "ts": "2026-11-02T19:02:18.261926+00:00"
+},
+"3797790": {
+"desc": "A gothic management sim set in a Victorian-inspired underground metropolis. Appraise raw ores, cut exquisite gems, and craft unique jewellery for strange clients. Some stones are worth a fortune. Others stare back.",
+"descriptors": [],
+"genres": [
+"Indie",
+"RPG",
+"Simulation"
+],
+"name": "Abyssal Lapidary",
+"price": "$15.83",
+"release": "Dec 9, 2026",
+"ts": "2026-12-16T19:17:32.866579+00:00"
 },
 "3804370": {
 "desc": "Grow magical crops\u2014and your own workforce. Run an alchemy shop in a city trapped in a time loop, forge bonds with humans and non-humans, and shape its fate. A dark fantasy management sim with branching stories and multiple endings.",
@@ -20429,6 +20518,19 @@
 "release": "Dec 3, 2026",
 "ts": "2026-12-06T02:02:07.227083+00:00"
 },
+"5076320": {
+"desc": "Take on carpet cleaning contracts across nine locations in this first-person simulator. Shift furniture, treat stains and pull a clean stripe through the grime. Choose Relaxed for a simpler clean or use the full kit in Realism.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Carpet Daddy",
+"price": "$8.99",
+"release": "Dec 11, 2026",
+"ts": "2026-12-16T19:17:29.273680+00:00"
+},
 "5080430": {
 "desc": "Build and manage your own TV station. License shows, create schedules, attract viewers, sell advertising, grow your audience, and compete for the top spot in the ratings in this broadcasting management tycoon.",
 "descriptors": [],
@@ -20610,6 +20712,18 @@
 "total": 120,
 "ts": "2026-09-08T13:14:30.317068+00:00",
 "verdict": "Very Positive"
+},
+"5099290": {
+"desc": "Grab a mic and redub the internet. Dub Night Live mutes the cast of a short clip and hands the roles to you and up to 8 friends. Everyone records at once, nobody hears anyone, then the whole party watches the finished cut together. Build your own clips with the in-app editor.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Dub Night Live",
+"price": "$2.99",
+"release": "Oct 13, 2026",
+"ts": "2026-12-16T19:14:57.801478+00:00"
 },
 "5099380": {
 "desc": "Start with one five-a-side pitch. Answer the phone, haggle over the price, fill the hours. Reinvest: more pitches, more land, more staff. Grow enough and the neighbourhood league plays its season on your grass.",
@@ -21764,6 +21878,19 @@
 "release": "Oct 23, 2026",
 "ts": "2026-10-25T13:30:46.227136+00:00"
 },
+"5322140": {
+"desc": "Your cozy bakery is a little\u2026 messy \ud83c\udf70 Sort, organize, and put away about 3,000 freshly baked treats. Take your time, enjoy the cozy atmosphere, and turn bakery chaos into perfect order.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Tidy Bakery",
+"price": "$4.89",
+"release": "Dec 11, 2026",
+"ts": "2026-12-16T19:17:00.175381+00:00"
+},
 "5324080": {
 "desc": "Dungeon: Lanternbearer is a RPG built around loot and buildcraft. Take up your lantern and delve into dungeons lost to the Dark Erosion. Slay monsters, gather loot, and combine Arts and gear into your own build. Recover memories of your sister A-Ning and bring her home before the world forgets her.",
 "descriptors": [],
@@ -22111,6 +22238,19 @@
 "release": "Nov 14, 2026",
 "ts": "2026-11-22T22:18:18.107226+00:00"
 },
+"5417260": {
+"desc": "Five witches. Five familiars. One Root. A dark-fantasy roguelike deckbuilder: pick a witch and her familiar, build a deck and climb the Thorn Road through a cursed wood, a bridge of briars and a candle-lit chapel to the Gardener. Every run is a new map.",
+"descriptors": [],
+"genres": [
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "Coven of Thorns",
+"price": "$10.49",
+"release": "Dec 14, 2026",
+"ts": "2026-12-16T19:16:56.583543+00:00"
+},
 "5417370": {
 "desc": "Touhou Auto Chess is a single-player roguelite auto battler based on the Touhou Project. Recruit companions from Gensokyo and build diverse team compositions by combining equipment, treasures, and synergies. Discover fresh combos with your favorite characters!",
 "descriptors": [],
@@ -22363,6 +22503,17 @@
 "release": "Dec 3, 2026",
 "ts": "2026-12-09T02:17:02.045005+00:00"
 },
+"5497770": {
+"desc": "Click, build, craft, and defend! Lead a colony of cute slimes in this cozy city-builder clicker. Arm your slimes with munitions to stop the Overlord's thief goblins from plundering your vaults!",
+"descriptors": [],
+"genres": [
+"Casual"
+],
+"name": "Slimetopia",
+"price": "$5.59",
+"release": "Dec 14, 2026",
+"ts": "2026-12-16T19:17:25.599778+00:00"
+},
 "5507200": {
 "desc": "Drop into a living alien hive with up to three friends. Reach the stranded crew before the breeders do, bring the uplinks online and fight your way to extraction. A twin-stick co-op roguelite where every hive is new and every run builds a deadlier squad.",
 "descriptors": [
@@ -22559,6 +22710,21 @@
 "release": "Nov 30, 2026",
 "ts": "2026-12-09T02:16:58.412521+00:00"
 },
+"5554860": {
+"desc": "The world has fallen to zombies. Flee east. To Gangnam. Don't worry if you die\u2014this is a roguelite. Explore shifting maps across time loops, manage your inventory, bond with companions, and uncover the truth. You can reach all 5 endings and the True Ending in 3\u20134 hours.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Seoul Zombie City",
+"price": "$4.49",
+"release": "Dec 4, 2026",
+"ts": "2026-12-16T19:17:03.920758+00:00"
+},
 "5558370": {
 "desc": "A small cutesy game where you provide magical potions to a variety of strange characters.",
 "descriptors": [],
@@ -22690,6 +22856,20 @@
 "price": "$6.99",
 "release": "Dec 10, 2026",
 "ts": "2026-12-11T06:21:13.215552+00:00"
+},
+"5647020": {
+"desc": "Nassau, 1715. Rise from a leaking sloop to Pirate Lord in a pirate action roguelite. Trade broadsides, break coastal forts, board your prizes and fight across endless islands. When your Legend ends, the sea takes everything you didn't bank.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Gallows Tide",
+"price": "$13.99",
+"release": "Dec 14, 2026",
+"ts": "2026-12-16T19:17:07.586181+00:00"
 },
 "564940": {
 "desc": "Alone With You is a bittersweet sci-fi adventure game that goes right for the heart. Escape a doomed space colony with the help of your troubled AI companion and four chatty holograms in this unique blend of adventure &amp; visual novel storytelling.",
