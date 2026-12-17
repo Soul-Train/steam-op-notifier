@@ -109,6 +109,20 @@
 "ts": "2026-07-16T17:59:49.630223+00:00",
 "verdict": "Very Positive"
 },
+"1084600": {
+"desc": "Travel to the desert community of Sandrock and take on the role of a fledgling Builder. Use your trusty toolset to gather resources, construct machines, and turn your run-down workshop into a well-oiled production facility to save the town from the jaws of economic ruin!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"RPG"
+],
+"name": "My Time at Sandrock",
+"price": "$11.99",
+"release": "Nov 2, 2023",
+"ts": "2026-12-17T18:10:51.511082+00:00"
+},
 "1091870": {
 "desc": "Outsmart hungry dinosaurs and bloodthirsty barbarians in a wordless point-and-click adventure through a prehistoric world \u2014 with a sci-fi twist.",
 "descriptors": [],
@@ -5053,6 +5067,19 @@
 "total": 68,
 "ts": "2026-08-03T04:27:27.232754+00:00",
 "verdict": "Very Positive"
+},
+"2987920": {
+"desc": "FPV Military Kamikaze Drone Simulator is an advanced and realistic sim with physics-based flight, analog video, kamikaze strikes, grenade drops, heavy bombers, night vision and thermal. Fly with keyboard and mouse, gamepad or your own EdgeTX/OpenTX radio: RadioMaster, Jumper, BetaFPV and more.",
+"descriptors": [],
+"genres": [
+"Action",
+"Simulation",
+"Early Access"
+],
+"name": "FPV Military Kamikaze Drone Simulator",
+"price": "$6.39",
+"release": "Dec 9, 2026",
+"ts": "2026-12-17T18:12:30.897296+00:00"
 },
 "2990600": {
 "desc": "Share your thoughts and discover those shared by others, in Fireside Feelings. Gather around the welcoming warmth of the campfire and take part in conversations between real people separated in space and time. Sometimes, we all need a good talk under the stars.",
@@ -18505,6 +18532,17 @@
 "release": "Oct 22, 2026",
 "ts": "2026-10-23T14:01:30.258849+00:00"
 },
+"4818880": {
+"desc": "SCA-DI's award-winning visual novel masterpiece is finally available in English and in full HD! Sakura no Uta is a story of those whose paths stop short\u2014and of those who walk on.",
+"descriptors": [],
+"genres": [
+"Adventure"
+],
+"name": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+"price": "$27.99",
+"release": "Dec 16, 2026",
+"ts": "2026-12-17T18:12:16.730922+00:00"
+},
 "4821420": {
 "desc": "King of Jade: Stone Tycoon is a casual management simulation game. Inspect raw stones, polish the surface to reveal unique hidden jadeite, craft products of all sizes, and sell them to build your ultimate business empire!",
 "descriptors": [],
@@ -21029,6 +21067,19 @@
 "release": "Dec 1, 2026",
 "ts": "2026-12-04T01:40:48.037790+00:00"
 },
+"5149680": {
+"desc": "Run the night shift at a neighborhood kiosk in Buenos Aires, Argentina, in this shop management simulator. Serve customers through a walk-up window, make hot dogs, and keep the shop running through blackouts and heat waves. Reinvest your earnings to unlock new products and customize your shop.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Kiosco Simulator",
+"price": "$5.94",
+"release": "Dec 11, 2026",
+"ts": "2026-12-17T18:12:23.812781+00:00"
+},
 "5150590": {
 "desc": "**Dog Escape: Extraction Shooter** A cute meme\u2011themed top\u2011down shooter\u2011survival game. Step into the paws of a brave pup, scavenge for supplies amid hostile forces and colossal bosses. Hunt for rare loot, upgrade your gear, craft high\u2011tier weapons, and grow from a nobody into a formidable fighter.",
 "descriptors": [],
@@ -21866,6 +21917,18 @@
 "release": "Nov 24, 2026",
 "ts": "2026-11-27T21:48:08.386130+00:00"
 },
+"5307120": {
+"desc": "A relaxing single-player sorting game where you restore 30 hand-crafted color gradients by finding the perfect spot for each piece! Pick up, sort and place over 6,000 mosaic pieces of all shapes and colors, earn money, unlock helpful upgrades, and watch your messy gallery slowly come to life!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Simulation"
+],
+"name": "A Place for Hue",
+"price": "$5.39",
+"release": "Dec 14, 2026",
+"ts": "2026-12-17T18:12:20.242853+00:00"
+},
 "5316540": {
 "desc": "Something has made a spectacular mess of this cozy Halloween shop. Put pumpkins, potions and sweets back where they belong, uncover curious clues, and meet a mysterious new friend. A relaxing first-person tidy-up, with a little mischief.",
 "descriptors": [],
@@ -22673,6 +22736,17 @@
 "price": "$5.09",
 "release": "Dec 1, 2026",
 "ts": "2026-12-06T23:04:15.830810+00:00"
+},
+"5538620": {
+"desc": "Online multiplayer game where you blend in, peck, shoot and win.",
+"descriptors": [],
+"genres": [
+"Free To Play"
+],
+"name": "Pigeon Agents",
+"price": "Free",
+"release": "Dec 11, 2026",
+"ts": "2026-12-17T18:12:27.430386+00:00"
 },
 "5541730": {
 "desc": "Run a hospital's night lab by hand. Open each sample capsule, label the tubes, spin the centrifuge and check every result before you stamp it. Buy machines and desk toys, paint the walls, or bring a friend.",
