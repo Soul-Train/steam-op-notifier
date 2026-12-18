@@ -791,6 +791,20 @@
 "release": "May 9, 2024",
 "ts": "2026-10-30T21:16:04.586368+00:00"
 },
+"1599600": {
+"desc": "Cook and serve your dishes, design and decorate your restaurants, and expand your culinary kingdom with new unlocks, abilities and dishes in procedurally-generated locations. Classic cooking action with permanent roguelite progression. Hire your friends - or do it all yourself!",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie",
+"Strategy"
+],
+"name": "PlateUp!",
+"price": "$4.99",
+"release": "Aug 4, 2022",
+"ts": "2026-12-18T20:54:44.963278+00:00"
+},
 "1602620": {
 "desc": "Deadzoned is a sci-fi turn-based action Roguelike. Blast your way through zones battling the beasts, bandits, and monsters that stalk the blackouts. But you'll need your wits to make best use of the gear you stumble upon to survive and save the fate of the planet!",
 "descriptors": [],
@@ -23077,6 +23091,18 @@
 "total": 105,
 "ts": "2026-09-03T19:32:09.520745+00:00",
 "verdict": "Very Positive"
+},
+"5711280": {
+"desc": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual"
+],
+"name": "Vampire Party",
+"price": "Free",
+"release": "Dec 18, 2026",
+"ts": "2026-12-18T20:54:50.408773+00:00"
 },
 "606150": {
 "desc": "Moonlighter is an Action RPG with rogue-lite elements that demonstrates two sides of the coin \u2013 revealing everyday routines of Will, an adventurous shopkeeper that secretly dreams of becoming a hero.",
