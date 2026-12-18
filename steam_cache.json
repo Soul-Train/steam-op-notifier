@@ -530,6 +530,18 @@
 "ts": "2026-07-28T03:58:53.684651+00:00",
 "verdict": "Very Positive"
 },
+"1459800": {
+"desc": "Start with Fire, Water, Earth and Air, and see what happens when they meet. Fakutori is a cozy automation game where every combination could reveal something new. Discover 100+ elements, build humming production lines and hunt down the mysterious Legendary Blocks!",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation"
+],
+"name": "Fakutori",
+"price": "$11.99",
+"release": "Dec 16, 2026",
+"ts": "2026-12-18T15:34:24.155967+00:00"
+},
 "1478500": {
 "desc": "Hang out and get lost with close friends in a big world. A cooperative online walker-talker from the creators of Untitled Goose Game.",
 "descriptors": [],
@@ -1562,6 +1574,21 @@
 "total": 872,
 "ts": "2026-08-26T02:21:33.293231+00:00",
 "verdict": "Overwhelmingly Positive"
+},
+"1986880": {
+"desc": "Growing My Grandpa! is a Cronenberg-inspired point-and-click adventure game with virtual pet elements that puts a heavy emphasis on exploration and lore.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Growing My Grandpa!",
+"price": "$1.49",
+"release": "Jul 12, 2022",
+"ts": "2026-12-18T15:32:03.600793+00:00"
 },
 "2000040": {
 "desc": "Space Menace is a sci-fi space RTS and battle game. You play as a space captain, seeking fortune and glory as you see fit. Leave your mark on the world and determine the fate of the galaxy with your decisions.",
@@ -6114,6 +6141,20 @@
 "ts": "2026-09-13T13:36:10.125348+00:00",
 "verdict": "Very Positive"
 },
+"3173130": {
+"desc": "Gun Frog is a unique physics-based movement shooter where you bounce on lily pads, kill flies and explore a vibrant world as a frog that ate a gun.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Indie"
+],
+"name": "Gun Frog",
+"price": "$2.49",
+"release": "Oct 12, 2024",
+"ts": "2026-12-18T15:32:07.296031+00:00"
+},
 "3176720": {
 "desc": "This hilarious party brawler features iconic characters, stages, and music reimagined for a modern generation\u2014and simplifies combat, including an all new PARTY MODE, perfect for friends new to the genre",
 "descriptors": [],
@@ -6972,6 +7013,18 @@
 "total": 4742,
 "ts": "2026-08-16T13:25:35.778516+00:00",
 "verdict": "Overwhelmingly Positive"
+},
+"3311670": {
+"desc": "Craft delicious lunch boxes in this cozy-yet-challenging ingredient-cutting puzzle game.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Bento Blocks",
+"price": "$10.64",
+"release": "Jan 29, 2026",
+"ts": "2026-12-18T15:32:10.837908+00:00"
 },
 "3312030": {
 "desc": "Train AI to drive! Create your own neural network and watch it evolve from chaos to mastery with the power of evolutionary algorithms and natural selection. Fine-tune the learning process to craft the ultimate AI driver, and test your creation in campaign challenges or on custom-built tracks.",
@@ -15225,6 +15278,18 @@
 "release": "Nov 11, 2026",
 "ts": "2026-11-13T01:38:36.289805+00:00"
 },
+"4411580": {
+"desc": "Real gears that don't slip in a mechanical invention sandbox. Build freely with resizable parts and shapes, overcome physics challenges, and follow kit instructions. Unleash your engineering creativity with precision machines and intricate clockwork contraptions.",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Early Access"
+],
+"name": "Geareo",
+"price": "$17.99",
+"release": "Dec 10, 2026",
+"ts": "2026-12-18T15:34:27.805178+00:00"
+},
 "4412320": {
 "desc": "Dumb Ways to Build is a chaotic, physics-based co-op game. Team up with friends to assemble your crew and take-on dangerous construction jobs. With all the gear and no idea, work together to build your path forward, or die trying!",
 "descriptors": [],
@@ -18947,6 +19012,19 @@
 "ts": "2026-08-03T04:27:23.882984+00:00",
 "verdict": "Very Positive"
 },
+"4868800": {
+"desc": "A relaxing incremental fishing simulation, until you dive too deep. Catch fish, sell haul, and upgrade your gear as you descend through glowing waters. Track down legendary creatures, explore increasingly strange depths, collect absurd treasures. It's just a game, no real animal were harmed.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Abyss Haul",
+"price": "$4.49",
+"release": "Dec 9, 2026",
+"ts": "2026-12-18T15:34:20.605317+00:00"
+},
 "4869070": {
 "desc": "\u300aDelvegg\u300b is a desktop idle mining game. The core gameplay revolves around digging eggs, collecting pets, and building your underground mining empire.",
 "descriptors": [],
@@ -20362,6 +20440,21 @@
 "total": 56,
 "ts": "2026-09-22T13:50:54.298770+00:00",
 "verdict": "Very Positive"
+},
+"5044770": {
+"desc": "Investigate how each participant in a death game passed away, and report the details.",
+"descriptors": [
+5
+],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "The Death Game Report",
+"price": "$3.19",
+"release": "Sep 1, 2026",
+"ts": "2026-12-18T15:32:14.365727+00:00"
 },
 "5046430": {
 "desc": "It seems your classmate Tia wasn't expecting company and has a secret she's keen on keeping! Collect evidence and confront Tia to reveal what she's been hiding.",
@@ -22813,6 +22906,19 @@
 "release": "Nov 24, 2026",
 "ts": "2026-11-29T01:49:10.831241+00:00"
 },
+"5563270": {
+"desc": "Fire Up the Stadium is an incremental restoration game where you bring a massive stadium back to its former glory. Restore faded seats, earn money, unlock powerful tools and upgrades, and build automated restoration machines. The more seats you restore, the faster and more powerful you become!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Fire Up the Stadium",
+"price": "$3.89",
+"release": "Dec 14, 2026",
+"ts": "2026-12-18T15:34:31.515227+00:00"
+},
 "5568300": {
 "desc": "Hit the highways of California in the most complete edition of the classic truck-driving simulator! Build your trucking empire, compete with rival drivers, explore an expanded world, and enjoy the complete Monster Cup expansion, additional trucks, and over 140 side missions.",
 "descriptors": [],
@@ -22879,6 +22985,18 @@
 "price": "$5.99",
 "release": "Dec 4, 2026",
 "ts": "2026-12-08T02:46:27.130316+00:00"
+},
+"5589670": {
+"desc": "Everyone at the table can see the card stuck on your forehead. Everyone but you. Ask yes or no questions out loud, knock down the cards it can't be and guess first. A cozy, noisy party game for 2 to 8 friends with felt puppets and built in voice chat.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Stuck On Me",
+"price": "$3.99",
+"release": "Dec 10, 2026",
+"ts": "2026-12-18T15:34:35.096669+00:00"
 },
 "5598620": {
 "desc": "You're the tower and approach controller at 36 real airports in the US, Europe, Canada and Australia. Clear the traffic to push back, taxi, take off and land, vector it round the storms on radar, train up through a career, work it with friends, and build airports of your own for the Workshop.",
@@ -23076,12 +23194,9 @@
 "Simulation"
 ],
 "name": "Breathedge",
-"pct": 82,
-"price": "Free",
+"price": "$2.49",
 "release": "Feb 25, 2021",
-"total": 16440,
-"ts": "2026-08-07T17:42:07.199197+00:00",
-"verdict": "Very Positive"
+"ts": "2026-12-18T15:32:54.194247+00:00"
 },
 "777150": {
 "desc": "Adventure Land is an experimental Indie MMORPG. ANYONE can Code not just one, but up to 4 characters! You can play manually, use the given default Javascript Code, or learn programming to do more! Going open-source at 10,000 installs!",
@@ -23170,6 +23285,19 @@
 "price": "$24.99",
 "release": "Dec 4, 2025",
 "ts": "2026-11-05T17:00:26.649909+00:00"
+},
+"834740": {
+"desc": "Circle Empires is a fresh take on the RTS genre, featuring a fast-paced approach to conquering the world.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Strategy"
+],
+"name": "Circle Empires",
+"price": "$1.79",
+"release": "Aug 8, 2018",
+"ts": "2026-12-18T15:32:50.466937+00:00"
 },
 "865360": {
 "desc": "As we explore these frozen wastes, misfortune strikes once again. Through the fierce blizzard, a flare lights the sky, followed by a cry for help over the radio - broken, dying... No one else can come to their rescue. Can we make it back - together?",
