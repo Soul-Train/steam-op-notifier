@@ -17476,6 +17476,17 @@
 "ts": "2026-08-27T00:25:06.360177+00:00",
 "verdict": "Very Positive"
 },
+"4651960": {
+"desc": "3-in-1 collection of weird comedy adventure games about little guys and epic quests. Solve riddles to make your wish come true, uncover the dark secret plaguing a mysterious hotel, and throw the best party your hometown has ever seen.",
+"descriptors": [],
+"genres": [
+"Adventure"
+],
+"name": "Quest Quest",
+"price": "$8.49",
+"release": "Dec 9, 2026",
+"ts": "2026-12-19T14:52:15.959545+00:00"
+},
 "4653120": {
 "desc": "Thiis is a desktop pet\u00a0companion game. Maybe Touhou girls can let you feel less lonely.",
 "descriptors": [
@@ -22344,18 +22355,18 @@
 "ts": "2026-12-11T06:20:55.773024+00:00"
 },
 "5404010": {
-"desc": "A dark isometric action RPG with click-to-move combat, deep loot and five classes with three skill trees each. A pet loots for you and grows. Four acts of random maps, alone or with up to 8 players online. Three world levels and the endless Pyre. Loot, die, return.",
+"desc": "A dark isometric action RPG with deep loot and eight classes with three skill trees each. Click to move, use WASD or play with a controller. A pet loots for you and grows. Six acts of random maps, alone or with up to 8 players online. Three world levels and the endless Pyre. Loot, die, return.",
 "descriptors": [],
 "genres": [
 "Action",
+"Adventure",
 "Indie",
-"RPG",
-"Early Access"
+"RPG"
 ],
 "name": "Cinderwake",
 "price": "$5.99",
 "release": "Oct 30, 2026",
-"ts": "2026-11-04T16:44:57.234149+00:00"
+"ts": "2026-12-19T14:50:21.905645+00:00"
 },
 "5404460": {
 "desc": "A cozy first-person tidying game. Thousands of board game boxes lie scattered across a charming two-storey shop. Gather stacks of copies, shelve every game in its category and watch the shop come back to life, one satisfying section at a time.",
@@ -23000,6 +23011,20 @@
 "release": "Dec 4, 2026",
 "ts": "2026-12-08T02:46:27.130316+00:00"
 },
+"5589330": {
+"desc": "The first FREE Dokimon experience: a monster-taming roguelike! Discover up to 100 Dokimon, find rare items, and unlock Character Classes from your Ranger Skill Tree. Level up and battle to your heart's content!",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "Dokimon Frontier",
+"price": "Free",
+"release": "Dec 15, 2026",
+"ts": "2026-12-19T14:52:19.297756+00:00"
+},
 "5589670": {
 "desc": "Everyone at the table can see the card stuck on your forehead. Everyone but you. Ask yes or no questions out loud, knock down the cards it can't be and guess first. A cozy, noisy party game for 2 to 8 friends with felt puppets and built in voice chat.",
 "descriptors": [],
@@ -23103,6 +23128,20 @@
 "price": "Free",
 "release": "Dec 18, 2026",
 "ts": "2026-12-18T20:54:50.408773+00:00"
+},
+"5711870": {
+"desc": "Someone watched you all through the last day of school. Then a stranger knocked on your door. Then a black car pulled up beside you on the road. A short first-person horror game about a boy who wonders what Christmas is really about. Every choice can be your last.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"Free To Play"
+],
+"name": "Fear Not: Christmas Night",
+"price": "Free",
+"release": "Dec 16, 2026",
+"ts": "2026-12-19T14:52:22.747415+00:00"
 },
 "606150": {
 "desc": "Moonlighter is an Action RPG with rogue-lite elements that demonstrates two sides of the coin \u2013 revealing everyday routines of Will, an adventurous shopkeeper that secretly dreams of becoming a hero.",
