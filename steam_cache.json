@@ -3956,6 +3956,23 @@
 "release": "Nov 26, 2026",
 "ts": "2026-11-29T01:49:58.912783+00:00"
 },
+"2716830": {
+"desc": "Play as Fret trapped inside a nightmare music school. Hide, distract, and survive horrifying creatures as you tune your way through puzzles and fractured memories to uncover the truth in this fully voiced 8 hour horror campaign accompanied by 25 original songs!",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"Free To Play"
+],
+"name": "Don't Fret",
+"price": "$19.99",
+"release": "Dec 8, 2026",
+"ts": "2026-12-20T15:02:16.893918+00:00"
+},
 "2719060": {
 "desc": "\u300cMaybe one day, I won't have to fight when I fly.\u300d",
 "descriptors": [
@@ -13693,6 +13710,19 @@
 "release": "Oct 26, 2026",
 "ts": "2026-10-27T15:09:31.293817+00:00"
 },
+"4240090": {
+"desc": "This is a horror type anomaly finding game, where you accidentally enter a strange room where a demon Kun Kun lives for two and a half years. Kun Kun likes to tease people who enter its room. It is capricious, sometimes dancing happily, sometimes crying sadly, sometimes hunting with anger, and sometimes making you laugh.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Indie"
+],
+"name": "KunKunNest",
+"price": "$2.39",
+"release": "Mar 4, 2026",
+"ts": "2026-12-20T15:00:15.383629+00:00"
+},
 "4240150": {
 "desc": "A dark visual novel by acclaimed creator nyalra. Overly sensitive to other people's emotions, the protagonist\u2014a light novel writer\u2014develops the ability to read minds, only to be driven even deeper into isolation. His sole remaining comfort is his younger sister, gifted yet lonely.",
 "descriptors": [
@@ -16197,6 +16227,18 @@
 "price": "$6.29",
 "release": "Dec 10, 2026",
 "ts": "2026-12-12T20:21:18.969485+00:00"
+},
+"4522670": {
+"desc": "Dominate the lanes in the most realistic bowling game ever! Enhanced true-to-life ball and pin physics make every shot feel real. Forge your legacy in PBA Tour Mode, then dominate Online Leagues, Ranked Play, and Online Tournaments to defend your title. This is where champions are made.",
+"descriptors": [],
+"genres": [
+"Simulation",
+"Sports"
+],
+"name": "PBA Pro Bowling 2027",
+"price": "$39.99",
+"release": "Dec 17, 2026",
+"ts": "2026-12-20T15:02:09.884053+00:00"
 },
 "4523120": {
 "desc": "Volvy's Adventure: Reslimed is a spectacular remaster of the original remake of the unreleased action-platformer starring the most famous video game mascot of all time.",
@@ -19790,6 +19832,19 @@
 "ts": "2026-09-27T14:29:39.109719+00:00",
 "verdict": "Very Positive"
 },
+"4967630": {
+"desc": "Starfall Samurai is an incremental action game. Drag to aim, then release to slash! Shatter asteroids, collect carrots, master new Sword Arts, and awaken the power of the Demon Blade. Start with Flash and grow strong enough to cleave the stars in a single slash.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Starfall Samurai",
+"price": "$4.79",
+"release": "Dec 15, 2026",
+"ts": "2026-12-20T15:02:13.450146+00:00"
+},
 "4968640": {
 "desc": "Japanese Ramen Simulator is a ramen shop management sim for up to six players. Prepare ingredients, cook noodles, and arrange toppings to craft the perfect bowl. Create original dishes, design your kitchen and dining area, and build your ramen restaurant with friends or on your own!",
 "descriptors": [],
@@ -21856,6 +21911,18 @@
 "ts": "2026-10-04T14:34:15.571076+00:00",
 "verdict": "Very Positive"
 },
+"5241040": {
+"desc": "His ex-girlfriend returns the day after their breakup\u2014but she is now a \u201cpretender,\u201d a creature that devours and mimics humans. To save the real Chise, Hiroto must become her fake girlfriend\u2019s boyfriend\u2014for a limited time. But when a fake romance becomes real\u2026 Can he still call her a monster?",
+"descriptors": [],
+"genres": [
+"Casual",
+"RPG"
+],
+"name": "Twilight Pretender",
+"price": "$11.99",
+"release": "Dec 18, 2026",
+"ts": "2026-12-20T15:02:02.852416+00:00"
+},
 "5245310": {
 "desc": "Idle Demon Lord\u00a0II combines idle progression with dark fantasy loot hunting. Fight automatically and earn rewards offline. Choose from five classes, each with unique skills and mechanics. Hunt six tiers of gear, customize affixes, gems, runes, and Legendary Powers, and build your endgame character.",
 "descriptors": [],
@@ -22099,6 +22166,20 @@
 "price": "$6.99",
 "release": "Dec 9, 2026",
 "ts": "2026-12-11T06:21:20.131347+00:00"
+},
+"5337420": {
+"desc": "Slide an old two-door through the woods in a 121-stage arcade rally career. Build your own stages, race a friend in split screen or hand them a phone to call the next corner. When you\u2019re done chasing times, take the Endless Road.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Racing",
+"Sports",
+"Early Access"
+],
+"name": "Hardpack Rally",
+"price": "$19.99",
+"release": "Dec 16, 2026",
+"ts": "2026-12-20T15:02:06.502065+00:00"
 },
 "5340870": {
 "desc": "Under a forest that forgot how to grow, one small mushroom wakes up. Spread a glowing web through nine hidden worlds, meet their small, strange neighbours, and wake the Heartseed. A cozy incremental game with a real ending.",
