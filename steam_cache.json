@@ -334,6 +334,20 @@
 "ts": "2026-10-05T17:38:21.719169+00:00",
 "verdict": "Very Positive"
 },
+"1306180": {
+"desc": "Race. Do not crash. Trap your enemies. Enter the maze. Dominate the zone. DO NOT CRASH.",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie",
+"Racing",
+"Sports"
+],
+"name": "Retrocycles",
+"price": "Free",
+"release": "Jul 22, 2020",
+"ts": "2026-12-21T18:28:45.315693+00:00"
+},
 "1318690": {
 "desc": "shapez is an easy-going, minimalistic factory building game about the automation of shapes through extraction and satisfying production lines. Adapt to increasingly complex shapes and grow your factory across an infinitely expanding map. Your only limitation is your creativity!",
 "descriptors": [],
@@ -7926,6 +7940,18 @@
 "ts": "2026-09-05T12:17:54.085849+00:00",
 "verdict": "Very Positive"
 },
+"3444020": {
+"desc": "Demonic Mahjong is a Roguelike deckbuilding game inspired by the timeless mechanics of Mahjong. Masterfully use the tiles in your hand to craft powerful combinations, reach staggering high scores, and develop strategies that are uniquely your own!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Strategy"
+],
+"name": "Demonic Mahjong",
+"price": "$12.74",
+"release": "Jul 15, 2025",
+"ts": "2026-12-21T18:29:21.090531+00:00"
+},
 "3445190": {
 "desc": "Breakout Garage is an open world racing game, created by 2 indie developers, that takes place in small town USA. Featuring old-school American vehicles that you can build from scratch based on your preferences and race them in different types of races.",
 "descriptors": [],
@@ -10555,6 +10581,18 @@
 "ts": "2026-10-15T20:08:42.802098+00:00",
 "verdict": "Overwhelmingly Positive"
 },
+"3875750": {
+"desc": "Dig through dumpsters in an island town and turn trash into cash. Clean and repair your finds, flip them online and at the flea market, win storage auctions and sell what is inside. Build PCs, upgrade your truck, buy a house and stream it all live. From broke stranger to island legend.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation"
+],
+"name": "Dumpster Diving Simulator",
+"price": "$6.79",
+"release": "Dec 11, 2026",
+"ts": "2026-12-21T18:30:57.253107+00:00"
+},
 "3878090": {
 "desc": "Pixel Survivors: Defense is a roguelite tower defense game. Stand your ground as a lone hero against hordes of monsters, combine auto-casting spells with 200+ items, and survive up to 40 waves of elites and bosses to protect your base.",
 "descriptors": [],
@@ -11863,6 +11901,20 @@
 "total": 59,
 "ts": "2026-08-11T14:17:04.030949+00:00",
 "verdict": "Very Positive"
+},
+"4014180": {
+"desc": "Free introduction to the full Car Rental Simulator game puts you behind the desk of a small-town rental office in Winston Springs. Manage customers, grow your fleet, and deal with surprises along the way",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Car Rental Simulator: Prologue - Early Days",
+"price": "Free",
+"release": "Dec 17, 2026",
+"ts": "2026-12-21T18:30:46.870629+00:00"
 },
 "4014680": {
 "desc": "Aqua Catholicism; Explore Man's Original Sin Under The Sea",
@@ -13676,6 +13728,22 @@
 "total": 61,
 "ts": "2026-10-11T15:15:32.644812+00:00",
 "verdict": "Very Positive"
+},
+"4234750": {
+"desc": "Explore a phantasmic realm! Pulverize your enemies! Don't die! Ah... But don't forget to find a way out! Choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. Get ready for a fast-paced roguelike survival game!",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Kaiju Princess: Super Survivor Showdown",
+"price": "$7.19",
+"release": "Dec 16, 2026",
+"ts": "2026-12-21T18:30:53.791857+00:00"
 },
 "4235410": {
 "desc": "Frenetic action and LCD aesthetic! In this 2D Shoot 'Em Up, switch between a robot hero and his benign tumor to stop a bizarre cult. You have 8 hours to save humanity's memory: defeat grotesque bosses, ride the skies on your Future Board, and master the chaos in a retro-futuristic Tokyo.",
@@ -19671,6 +19739,18 @@
 "release": "Nov 25, 2026",
 "ts": "2026-11-27T21:48:04.846894+00:00"
 },
+"4935330": {
+"desc": "A 1\u20134 player co-op investigation horror game where you enter the Backrooms through an experimental gateway. Explore procedurally generated environments, document anomalies, recover valuable artifacts, and survive the unknown.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Early Access"
+],
+"name": "The Backrooms : Threshold",
+"price": "$14.99",
+"release": "Dec 18, 2026",
+"ts": "2026-12-21T18:30:50.300733+00:00"
+},
 "4935510": {
 "desc": "Cellar Keeper is a cozy single-player organizing simulator where you sort 2,448 scattered bottles throughout a forgotten cellar. Return every bottle to its proper shelf, organize collections by type, unlock helpful abilities, and restore perfect order as efficiently as possible.",
 "descriptors": [],
@@ -23025,6 +23105,20 @@
 "price": "Free",
 "release": "Nov 24, 2026",
 "ts": "2026-11-29T01:49:10.831241+00:00"
+},
+"5558940": {
+"desc": "An armored train, a straight track across a dead continent, and a horde that never stops chasing you. Turn your train into a fortress, loot abandoned villages and decide whether the next kilometer is worth the risk.",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Indie",
+"Strategy"
+],
+"name": "Blood Rails",
+"price": "$10.39",
+"release": "Dec 17, 2026",
+"ts": "2026-12-21T18:30:43.367446+00:00"
 },
 "5563270": {
 "desc": "Fire Up the Stadium is an incremental restoration game where you bring a massive stadium back to its former glory. Restore faded seats, earn money, unlock powerful tools and upgrades, and build automated restoration machines. The more seats you restore, the faster and more powerful you become!",
