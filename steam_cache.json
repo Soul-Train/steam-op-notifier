@@ -430,6 +430,21 @@
 "ts": "2026-09-23T14:01:43.596501+00:00",
 "verdict": "Very Positive"
 },
+"1391530": {
+"desc": "Mud and Blood, the cult classic flash real time strategy game, returns with its signature take on infantry tactics. Command a small squad through brutal battles against unfair odds. This is combat. Experience the chaos and unceremonious violence of modern war, where every decision counts.",
+"descriptors": [
+5
+],
+"genres": [
+"Action",
+"Adventure",
+"Strategy"
+],
+"name": "Mud and Blood",
+"price": "$12.99",
+"release": "Dec 21, 2026",
+"ts": "2026-12-22T19:48:51.572443+00:00"
+},
 "1410070": {
 "desc": "A simple, yet challenging, 2D platforming game based in a world of exploration and hope.",
 "descriptors": [],
@@ -2524,6 +2539,20 @@
 "total": 3224,
 "ts": "2026-09-03T13:11:52.732981+00:00",
 "verdict": "Very Positive"
+},
+"2356780": {
+"desc": "Dungeon Clawler is a Roguelike Claw Machine Deckbuilder. Build your deck, grab weapons and items from the claw machine to battle enemies, discover powerful perks that create game-changing synergies and unleash crazy combos as you fight your way through the dungeon!",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"RPG",
+"Simulation"
+],
+"name": "Dungeon Clawler",
+"price": "$9.74",
+"release": "Apr 30, 2026",
+"ts": "2026-12-22T19:47:08.773074+00:00"
 },
 "2361460": {
 "desc": "Are you prepared for a thrilling toy army tower defense adventure? Welcome to the Toy Shire! Battle diverse foes in various locations, defend your family, and repel foes from your area. Save the world by strengthening your defense with toy towers!",
@@ -20033,6 +20062,19 @@
 "release": "Aug 5, 2026",
 "ts": "2026-08-20T17:21:11.118467+00:00"
 },
+"4984150": {
+"desc": "Just Place It: Tidy Up the Cozy House is a cozy, first-person home organizing simulator. Pick up and place 3,000+ scattered items, unlock abilities, and style your space with custom shelf layouts. Organize 999+ unique objects in a stress-free journey with no pressure.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Just Place It: Tidy Up the Cozy House",
+"price": "$5.39",
+"release": "Dec 11, 2026",
+"ts": "2026-12-22T19:48:48.055184+00:00"
+},
 "4984400": {
 "desc": "Word Game Tower Defense. Spell AXE to harvest wood. Spell FORT to make an armored tower. Every word you spell becomes a tower with unique stats and powers. Every word is also a unique level with procedural challenges. 121,683 levels. Together we must clear them all to reach paradise.",
 "descriptors": [],
@@ -21302,6 +21344,20 @@
 "total": 77,
 "ts": "2026-09-25T14:22:42.341203+00:00",
 "verdict": "Very Positive"
+},
+"5136710": {
+"desc": "Goblin Smasher is an incremental game where you hover to smash. Wave the hammer over the horde, scoop up the gold, buy 500+ upgrades, forge 10 hammers, topple 8 big brothers and free 8 lands. One goblin becomes thousands. No clicking. Just smashing.",
+"descriptors": [],
+"genres": [
+"Action",
+"Casual",
+"Indie",
+"Strategy"
+],
+"name": "Goblin Smasher",
+"price": "$4.99",
+"release": "Dec 14, 2026",
+"ts": "2026-12-22T19:48:54.993743+00:00"
 },
 "5140150": {
 "desc": "\u201cA Glimmer\u201dis a FMV . Set in 1940\u2019s China, the protagonist takes the identity of agent Wang Qiming. Navigates bandits, National Revolutionary Army, Japanese\u2011puppet forces and Communist underground groups. Choices between justice, personal revenge and self\u2011identity bring totally distinct endings.",
@@ -23077,6 +23133,18 @@
 "release": "Nov 30, 2026",
 "ts": "2026-12-09T02:16:58.412521+00:00"
 },
+"5551820": {
+"desc": "Your home planet sent you and your alien crew with one job: pave the whole planet, every last square metre. Dig, level, cut pavers to size, build factories and robots, and take over a wild little planet. Solo or with up to 8 friends.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation"
+],
+"name": "Pave The Universe",
+"price": "$6.74",
+"release": "Dec 15, 2026",
+"ts": "2026-12-22T19:48:44.596842+00:00"
+},
 "5554860": {
 "desc": "The world has fallen to zombies. Flee east. To Gangnam. Don't worry if you die\u2014this is a roguelite. Explore shifting maps across time loops, manage your inventory, bond with companions, and uncover the truth. You can reach all 5 endings and the True Ending in 3\u20134 hours.",
 "descriptors": [
@@ -23264,6 +23332,20 @@
 "release": "Dec 10, 2026",
 "ts": "2026-12-12T20:21:59.999908+00:00"
 },
+"5641690": {
+"desc": "Construct an entire skyscraper; from pouring foundations, to welding framing, to drywall, painting, and finishing touches! Play alone or in 4 player co-op with your crew.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Free To Play"
+],
+"name": "Todo Crew",
+"price": "Free",
+"release": "Dec 17, 2026",
+"ts": "2026-12-22T19:48:41.220390+00:00"
+},
 "5643690": {
 "desc": "High-speed racing through traffic, against the clock or with up to 12 players. Find the best line and avoid collisions that end your run. Restart instantly and go again.",
 "descriptors": [],
@@ -23305,6 +23387,31 @@
 "total": 105,
 "ts": "2026-09-03T19:32:09.520745+00:00",
 "verdict": "Very Positive"
+},
+"5659500": {
+"desc": "Cinder Vigil is a side-scrolling dark-fantasy pixel action RPG. Choose from seven classes and 126 skills, face twenty bosses across five acts, and shape your build with random affixes, uniques, sets and runewords. Play solo or team up online or over LAN with up to 4 players.",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie",
+"RPG"
+],
+"name": "Cinder Vigil",
+"price": "$4.49",
+"release": "Dec 22, 2026",
+"ts": "2026-12-22T19:48:37.740270+00:00"
+},
+"5709890": {
+"desc": "Gamble Taker is an incremental game with one massive goal: collect one billion casino chips! Upgrade your tools, automate with drones, unlock new casino rooms and gain permanent upgrades through Prestige. Play solo or with up to 8 players!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Gamble Taker",
+"price": "$5.59",
+"release": "Dec 18, 2026",
+"ts": "2026-12-22T19:48:34.141903+00:00"
 },
 "5711280": {
 "desc": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
