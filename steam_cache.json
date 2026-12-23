@@ -2091,6 +2091,20 @@
 "ts": "2026-09-04T19:14:20.559752+00:00",
 "verdict": "Very Positive"
 },
+"2211730": {
+"desc": "KILLBUG is a fast-paced, first-person movement shooter set in an endless arena. Slash and shoot your way through hordes of ravenous insects, mastering fluid aerial movement mechanics as you fight for glory on the leaderboards.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action"
+],
+"name": "KILLBUG",
+"price": "$1.74",
+"release": "May 3, 2023",
+"ts": "2026-12-23T16:10:41.923818+00:00"
+},
 "2219390": {
 "desc": "Discover and colonize the world, Allocate your labor force, Monopolize markets, Fight tactical battles, Survive the age of imperialism...",
 "descriptors": [
@@ -8146,6 +8160,20 @@
 "release": "Mar 7, 2025",
 "ts": "2026-11-21T21:58:29.838687+00:00"
 },
+"3491570": {
+"desc": "Immerse yourself in an exciting adventure in Find All 7: Japan! You will have to explore the unique scenery of an ancient temple and a colorful summer festival. Look for hidden items and color this mysterious painted world.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie",
+"Free To Play"
+],
+"name": "FIND ALL 7: Japan",
+"price": "Free",
+"release": "May 15, 2025",
+"ts": "2026-12-23T16:10:45.429223+00:00"
+},
 "3491690": {
 "desc": "A chat dating sim game inspired by Mystic Messenger, VTuber communities, and internet spam",
 "descriptors": [],
@@ -10595,6 +10623,19 @@
 "total": 53,
 "ts": "2026-10-06T18:46:14.651197+00:00",
 "verdict": "Very Positive"
+},
+"3874000": {
+"desc": "A gothic roguelike shopkeeping game where you sell antiques, read the tarot, and manage your inventory to survive crushing rent increases. Match strange customers with the relics they crave, unlock powerful cards, and gamble your way out of debt, one deal at a time.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Strategy"
+],
+"name": "Fortune Seller",
+"price": "$4.89",
+"release": "Apr 6, 2026",
+"ts": "2026-12-23T16:11:21.536685+00:00"
 },
 "3874950": {
 "desc": "Bit Buddy reacts to your keyboard, mouse, and even your voice in real time. Collect decorations as you use your computer, customize your workspace, explore over 3,000 community-made buddies and decorations through Steam Workshop, or create and share your own.",
@@ -23332,6 +23373,19 @@
 "release": "Dec 10, 2026",
 "ts": "2026-12-12T20:21:59.999908+00:00"
 },
+"5628110": {
+"desc": "A special interactive cooking lesson in OneShot Cafe, the coffee shop AU where nobody dies.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Free To Play"
+],
+"name": "OneShot: The Pancake Episode",
+"price": "Free",
+"release": "Dec 22, 2026",
+"ts": "2026-12-23T16:12:46.601199+00:00"
+},
 "5641690": {
 "desc": "Construct an entire skyscraper; from pouring foundations, to welding framing, to drywall, painting, and finishing touches! Play alone or in 4 player co-op with your crew.",
 "descriptors": [],
@@ -23557,6 +23611,18 @@
 "total": 3049,
 "ts": "2026-07-23T18:08:55.899516+00:00",
 "verdict": "Very Positive"
+},
+"720830": {
+"desc": "Drive trains on real-world subway routes in an advanced simulator with realistic physics and fully functional systems. Explore underground networks alone or in cross-platform multiplayer.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation"
+],
+"name": "Subtransit Drive",
+"price": "$26.99",
+"release": "Dec 22, 2026",
+"ts": "2026-12-23T16:12:50.244109+00:00"
 },
 "738520": {
 "desc": "Survive in outer space! Together with your immortal chicken, discover the truth behind your sudden spaceship crash. Craft tools, pilot vehicles, and even control space stations to survive and explore the wreckage.",
