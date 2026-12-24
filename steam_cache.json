@@ -234,6 +234,19 @@
 "ts": "2026-09-25T14:23:10.045757+00:00",
 "verdict": "Very Positive"
 },
+"1244090": {
+"desc": "Sea of Stars is a turn-based RPG inspired by the classics. It tells the story of two Children of the Solstice who will combine the powers of the sun and moon to perform Eclipse Magic, the only force capable of fending off the monstrous creations of the evil alchemist known as The Fleshmancer.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Sea of Stars: Sunset Edition",
+"price": "$17.49",
+"release": "Aug 28, 2023",
+"ts": "2026-12-24T16:02:55.456134+00:00"
+},
 "1269640": {
 "desc": "Beacon Pines is a cute and creepy adventure set within a mysterious book. Sneak out late, make new friends, uncover hidden truths, and collect words that will change the course of fate!",
 "descriptors": [],
@@ -1496,6 +1509,20 @@
 "ts": "2026-07-20T04:34:08.797714+00:00",
 "verdict": "Very Positive"
 },
+"1910150": {
+"desc": "Lead a better life than your friends in this competitive life simulator! Walk of Life offers unique roles and quirky playstyles to come out ahead! Duke it out with up to 6 players, or by yourself, in this hilarious party game!",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Walk of Life",
+"price": "$9.99",
+"release": "Apr 30, 2026",
+"ts": "2026-12-24T16:02:08.197805+00:00"
+},
 "1913120": {
 "desc": "Fight solo or up to 4-player co-op to reclaim your island alongside your Scottish battalion. On each campaign, gain new powerful upgrades, rally your forces, and stop the invader as they carve into the Mother Stone to harvest its power.",
 "descriptors": [
@@ -1852,6 +1879,20 @@
 "ts": "2026-10-17T16:05:55.952793+00:00",
 "verdict": "Very Positive"
 },
+"2098790": {
+"desc": "A free, Open-Source 3D Wuxia RPG engine &amp; content platform with a built-in editor. Play Echoes of Ducheng and Endless Wuxia Roguelike DEMO out of the box, build 3D scenes &amp; TypeScript MODs in XiaStart STUDIO, and share directly on Steam Workshop.",
+"descriptors": [],
+"genres": [
+"Indie",
+"RPG",
+"Strategy",
+"Free To Play"
+],
+"name": "\u7fa4\u4fa0\u4f20\uff0c\u542f\u52a8\uff01",
+"price": "Free",
+"release": "Sep 15, 2022",
+"ts": "2026-12-24T16:02:11.824824+00:00"
+},
 "2099090": {
 "desc": "Discover secrets long forgotten, and nurture relationships waiting to bloom. In a game inspired by the lore of Dragon and Fae, make choices that can shape your story, relationships, and even personality. Will you be brave, kind, wise, charismatic? Only you know the answer to your fate.",
 "descriptors": [],
@@ -1959,6 +2000,19 @@
 "total": 63,
 "ts": "2026-08-07T21:33:43.103573+00:00",
 "verdict": "Very Positive"
+},
+"2144220": {
+"desc": "DUNGEON ARTIFACT is a title that fuses authentic card game mechanics with the deep complexity of roguelike deck-building. Freely combine over 400 different cards to unleash the ultimate combos!",
+"descriptors": [],
+"genres": [
+"Indie",
+"RPG",
+"Strategy"
+],
+"name": "DUNGEON ARTIFACT",
+"price": "$7.99",
+"release": "Dec 23, 2026",
+"ts": "2026-12-24T16:04:25.730471+00:00"
 },
 "2173570": {
 "desc": "A speed-based platformer with throwable platforms! Travel through the dangers in the woods as a fox boy to join afternoon tea with Mr. Bear.",
@@ -7392,7 +7446,7 @@
 "name": "WendyQuest: Legend of the Four Corner Stones",
 "price": "Free",
 "release": "Nov 3, 2026",
-"ts": "2026-11-05T17:02:08.108725+00:00"
+"ts": "2026-12-24T16:02:15.403602+00:00"
 },
 "3345550": {
 "desc": "Experience turn-based strategy with free-form base building, multi-unit control, colossal units, and powerful battle skills. It captures the depth of an RTS in turn-based form, like Advanced Wars with massive super units!",
@@ -7725,6 +7779,18 @@
 "total": 178,
 "ts": "2026-07-15T18:01:49.430094+00:00",
 "verdict": "Mostly Positive"
+},
+"3382070": {
+"desc": "Poor Windy has come to search for the treasure hidden on the island. The queens who protect the island are not afraid of her as long as she doesn't do anything unnecessary.",
+"descriptors": [],
+"genres": [
+"Action",
+"Indie"
+],
+"name": "Queen of treasure isle",
+"price": "$9.00",
+"release": "Dec 24, 2026",
+"ts": "2026-12-24T16:04:21.802828+00:00"
 },
 "3390880": {
 "desc": "You're trapped in an apartment with ever-changing rooms. Capture anomalies on camera, survive deadly entities and escape an endless nightmare.",
@@ -20221,9 +20287,9 @@
 "Simulation"
 ],
 "name": "Scawy Game",
-"price": "$7.64",
+"price": "$7.19",
 "release": "Nov 12, 2026",
-"ts": "2026-11-14T01:11:30.534329+00:00"
+"ts": "2026-12-24T16:02:19.044077+00:00"
 },
 "4992770": {
 "desc": "A purely minimalist, text-based idle incremental game! Focused on time management and strategic planning, carefully prioritize your action queue under strict time limits. Death is inevitable, but every loop makes you stronger. Build your automation routines and break the infinite loop!",
