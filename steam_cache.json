@@ -247,6 +247,21 @@
 "release": "Aug 28, 2023",
 "ts": "2026-12-24T16:02:55.456134+00:00"
 },
+"1252330": {
+"desc": "DEATHLOOP is a next-gen FPS from Arkane Lyon, the award-winning studio behind Dishonored. In DEATHLOOP, two rival assassins are trapped in a mysterious timeloop on the island of Blackreef, doomed to repeat the same day for eternity.",
+"descriptors": [
+1,
+2,
+5
+],
+"genres": [
+"Action"
+],
+"name": "DEATHLOOP",
+"price": "$11.99",
+"release": "Sep 13, 2021",
+"ts": "2026-12-25T16:10:45.587346+00:00"
+},
 "1269640": {
 "desc": "Beacon Pines is a cute and creepy adventure set within a mysterious book. Sneak out late, make new friends, uncover hidden truths, and collect words that will change the course of fate!",
 "descriptors": [],
@@ -1522,6 +1537,19 @@
 "price": "$9.99",
 "release": "Apr 30, 2026",
 "ts": "2026-12-24T16:02:08.197805+00:00"
+},
+"1912750": {
+"desc": "A shortage of magic crystals and the sudden awakening of ancient robots leads six new friends on an incredible investigation across Terra \u2013 a cozy and fantastic world that combines 3D and pixel art.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"RPG"
+],
+"name": "Terra Memoria",
+"price": "$3.99",
+"release": "Mar 27, 2024",
+"ts": "2026-12-25T16:10:50.835333+00:00"
 },
 "1913120": {
 "desc": "Fight solo or up to 4-player co-op to reclaim your island alongside your Scottish battalion. On each campaign, gain new powerful upgrades, rally your forces, and stop the invader as they carve into the Mother Stone to harvest its power.",
@@ -11109,6 +11137,23 @@
 "ts": "2026-09-30T15:32:07.257643+00:00",
 "verdict": "Very Positive"
 },
+"3919900": {
+"desc": "The legendary 2012 zombie survival game is back, rebuilt on a new engine. Build and defend your compound, lead your survivors on real-time missions, loot and craft gear, and fight alongside your alliance. Free to play, no pay to win.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"RPG",
+"Strategy",
+"Free To Play"
+],
+"name": "Dead Zone Revive",
+"price": "Free",
+"release": "Dec 23, 2026",
+"ts": "2026-12-25T16:12:18.679210+00:00"
+},
 "3920300": {
 "desc": "Mothkeep is a short singleplayer moth documenting game where you step into a peaceful nature sanctuary and discover its native moths, one journal entry at a time. \u2712\ufe0f\ud83e\udd8b",
 "descriptors": [],
@@ -19875,6 +19920,21 @@
 "release": "Nov 25, 2026",
 "ts": "2026-11-27T21:48:04.846894+00:00"
 },
+"4933740": {
+"desc": "10 streamers. 1,600+ dance videos spanning over 10 hours. Request a dance, chain gifts and steal the top spot in a group livestream, all with in-game coins. Run a shop by day, then meet your favorite for a midnight snack. Your choices shape 60 chapters and 30 endings.",
+"descriptors": [
+5
+],
+"genres": [
+"Casual",
+"Simulation",
+"Strategy"
+],
+"name": "Whale Simulator",
+"price": "$5.59",
+"release": "Dec 14, 2026",
+"ts": "2026-12-25T16:12:22.303876+00:00"
+},
 "4935330": {
 "desc": "A 1\u20134 player co-op investigation horror game where you enter the Backrooms through an experimental gateway. Explore procedurally generated environments, document anomalies, recover valuable artifacts, and survive the unknown.",
 "descriptors": [],
@@ -23558,6 +23618,19 @@
 "price": "Free",
 "release": "Dec 16, 2026",
 "ts": "2026-12-19T14:52:22.747415+00:00"
+},
+"5770790": {
+"desc": "Grandpa left you his waterpark, one enormous pool, and a spoon. Drain it! Scoop, pump and blast the water out in this first-person incremental game, sell every litre, upgrade your tools, dive for lost treasure, and find out what is waiting at the bottom.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Drain The Pool!",
+"price": "$2.99",
+"release": "Dec 24, 2026",
+"ts": "2026-12-25T16:12:15.161474+00:00"
 },
 "599140": {
 "desc": "Build and manage a medieval graveyard while facing ethical dilemmas and making questionable decisions. Welcome to Graveyard Keeper, the most inaccurate medieval cemetery sim of the year.",
