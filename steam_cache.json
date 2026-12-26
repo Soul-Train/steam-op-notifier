@@ -8646,6 +8646,19 @@
 "ts": "2026-09-02T13:08:02.525942+00:00",
 "verdict": "Overwhelmingly Positive"
 },
+"3556350": {
+"desc": "Let chaos reign. DRAFTYCAR 2 is a 200 mph stock car racer with 43-car fields and over 200 ovals. Draft, bump and side draft to the front online, or build your own race team from one car and a small shop in a full career mode. One wrong move and you're in the middle of a sheet metal blender.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Racing",
+"Sports"
+],
+"name": "DRAFTYCAR 2",
+"price": "$11.99",
+"release": "Dec 21, 2026",
+"ts": "2026-12-26T15:28:40.449689+00:00"
+},
 "3558600": {
 "desc": "Run a cute little plant shop in this cozy and relaxing game. Grow, sell, and care for a variety of real-life plants, help customers find their dream plants, complete orders, and customize your cozy shop just the way you like!",
 "descriptors": [],
@@ -15806,6 +15819,22 @@
 "price": "$11.99",
 "release": "Nov 2, 2026",
 "ts": "2026-11-05T17:02:23.002340+00:00"
+},
+"4433840": {
+"desc": "Collect dazzling anime girls in an idle game at your own pace. Battles and leveling are automatic: just leave the game running. No click spamming or constant upgrades. When you feel like it, open invitations for new companions and adjust gear and formation to deal more damage with your favorite!",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Casual",
+"Indie",
+"RPG"
+],
+"name": "Starlit Archive: Idle Collector",
+"price": "$5.94",
+"release": "Dec 21, 2026",
+"ts": "2026-12-26T15:28:36.955603+00:00"
 },
 "4435720": {
 "desc": "HOLY GRAIL for DUMMIES is a colorful and absurd action-platformer about Buckethead, a hero past his prime, in a world that, let's be honest, has seen better days...",
@@ -23947,6 +23976,18 @@
 "total": 53,
 "ts": "2026-09-10T13:17:13.271388+00:00",
 "verdict": "Very Positive"
+},
+"873270": {
+"desc": "Get ready to tilt and bounce your way through Rolled Out!, a marble-rolling game with charming characters and precise controls. All you need is one joystick to roll to the goal; with over 250 hand-crafted stages to tackle, there's always a new challenge around the corner!",
+"descriptors": [],
+"genres": [
+"Indie",
+"Racing"
+],
+"name": "Rolled Out!",
+"price": "$14.99",
+"release": "Dec 21, 2026",
+"ts": "2026-12-26T15:28:43.998778+00:00"
 },
 "896250": {
 "desc": "Enter the war-torn world of Ve\u00e1, where sci-fi and fantasy collide in Liquidation, an immersive RTS. Lead your armies and harness powerful abilities in a high-stakes battle for Quenrium, the mysterious substance that holds Ve\u00e1\u2019s fate.",
