@@ -9056,6 +9056,21 @@
 "ts": "2026-09-05T12:18:04.187766+00:00",
 "verdict": "Very Positive"
 },
+"3612720": {
+"desc": "A first-person folk horror story about a scammer exorcist priest trapped in a cursed 19th-century village. Investigate the seven deadly sins by day and survive the forest spirits that hunt you at night.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Adventure",
+"Indie"
+],
+"name": "The Seven Enchantments",
+"price": "$1.99",
+"release": "Dec 6, 2025",
+"ts": "2026-12-26T06:53:52.043751+00:00"
+},
 "3614130": {
 "desc": "Restore order to three ransacked fantasy shops! Organize thousands of items, master helpful sorceries and enchantments, relax at your own pace, race the global leaderboards, and unlock new ways to play. Every item has a shelf. Can you find them all?",
 "descriptors": [],
