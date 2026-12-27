@@ -137,6 +137,18 @@
 "ts": "2026-08-23T02:22:56.185892+00:00",
 "verdict": "Very Positive"
 },
+"1114940": {
+"desc": "I Wanna Maker is a precision platformer with a robust level editor and online level sharing, based on I Wanna Be The Guy fangames. Create complex levels using a variety of objects, a powerful events system, and customizable visuals. Browse levels online, take on challenge modes, and more!",
+"descriptors": [],
+"genres": [
+"Indie",
+"Free To Play"
+],
+"name": "I Wanna Maker",
+"price": "Free",
+"release": "Nov 9, 2023",
+"ts": "2026-12-27T15:49:05.556417+00:00"
+},
 "1148130": {
 "desc": "Divinum is an action-adventure that blends stylish, expressive combat with rewarding exploration. Master devastating combos and craft unique builds to repel mysterious invaders and uncover your island's hidden truth.",
 "descriptors": [],
@@ -2357,6 +2369,18 @@
 "price": "$19.99",
 "release": "Mar 20, 2026",
 "ts": "2026-11-26T00:48:13.056277+00:00"
+},
+"2245130": {
+"desc": "A wholesome puzzle game about shaking hands to play alone or with a friend.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie"
+],
+"name": "Handshakes: Hands On",
+"price": "$7.49",
+"release": "Dec 14, 2026",
+"ts": "2026-12-27T15:51:01.805627+00:00"
 },
 "2248890": {
 "desc": "Beekeeper (and former world\u2019s greatest detective) Sherlock Holmes is arranging a surprise picnic for his friend Watson. Unfortunately pesky mysteries keep getting in the way! Explore, find clues and interrogate your neighbours in this cosy adventure.",
@@ -21612,6 +21636,19 @@
 "release": "Dec 1, 2026",
 "ts": "2026-12-04T01:40:48.037790+00:00"
 },
+"5149130": {
+"desc": "Trapped in a mysterious mansion, two detectives investigate their mentor's disappearance. With different visions of their surroundings and a shell as their only tool and bond between them, they must cooperate to solve the puzzles, unravel the cult's story, and make it out alive.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"Free To Play"
+],
+"name": "Whispers from Below",
+"price": "Free",
+"release": "Dec 18, 2026",
+"ts": "2026-12-27T15:51:12.359422+00:00"
+},
 "5149680": {
 "desc": "Run the night shift at a neighborhood kiosk in Buenos Aires, Argentina, in this shop management simulator. Serve customers through a walk-up window, make hot dogs, and keep the shop running through blackouts and heat waves. Reinvest your earnings to unlock new products and customize your shop.",
 "descriptors": [],
@@ -23636,6 +23673,23 @@
 "release": "Dec 22, 2026",
 "ts": "2026-12-22T19:48:37.740270+00:00"
 },
+"5660000": {
+"desc": "Defend Kyiv from waves of Shahed drones and cruise missiles. Place and drive air-defence units, run ammo and crews, fight fires and save people across the whole real city at 1:1 scale, where every building can be hit and collapses piece by piece.",
+"descriptors": [
+2,
+5
+],
+"genres": [
+"Action",
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "KYIV 2027",
+"price": "$14.99",
+"release": "Dec 24, 2026",
+"ts": "2026-12-27T15:51:05.377791+00:00"
+},
 "5709890": {
 "desc": "Gamble Taker is an incremental game with one massive goal: collect one billion casino chips! Upgrade your tools, automate with drones, unlock new casino rooms and gain permanent upgrades through Prestige. Play solo or with up to 8 players!",
 "descriptors": [],
@@ -23673,6 +23727,19 @@
 "price": "Free",
 "release": "Dec 16, 2026",
 "ts": "2026-12-19T14:52:22.747415+00:00"
+},
+"5735060": {
+"desc": "Run your own auto parts store. Order stock on the PC, fill the shelves, set your prices and serve customers at the counter. Mix car paint to the gram, open trade accounts with the town's garages and deliver their orders in your van. Play solo or in online co-op with up to 4 players.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Auto Supply Simulator",
+"price": "$9.99",
+"release": "Dec 17, 2026",
+"ts": "2026-12-27T15:51:09.002557+00:00"
 },
 "5770790": {
 "desc": "Grandpa left you his waterpark, one enormous pool, and a spoon. Drain it! Scoop, pump and blast the water out in this first-person incremental game, sell every litre, upgrade your tools, dive for lost treasure, and find out what is waiting at the bottom.",
