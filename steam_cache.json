@@ -2054,6 +2054,19 @@
 "release": "Dec 23, 2026",
 "ts": "2026-12-24T16:04:25.730471+00:00"
 },
+"214490": {
+"desc": "Discover the true meaning of fear in Alien: Isolation, a survival horror set in an atmosphere of constant dread and mortal danger.",
+"descriptors": [
+5
+],
+"genres": [
+"Action"
+],
+"name": "Alien: Isolation",
+"price": "$11.99",
+"release": "Oct 6, 2014",
+"ts": "2026-12-28T19:39:38.890925+00:00"
+},
 "2173570": {
 "desc": "A speed-based platformer with throwable platforms! Travel through the dangers in the woods as a fox boy to join afternoon tea with Mr. Bear.",
 "descriptors": [],
@@ -17697,6 +17710,19 @@
 "release": "Dec 11, 2026",
 "ts": "2026-12-15T13:09:51.031867+00:00"
 },
+"4634150": {
+"desc": "Stomp grapes barefoot! A first-person incremental game inspired by traditional winemaking. Crush grapes, sell wine, and buy upgrades to automate your winery. Go from barefoot stomping to rows of busy machines, earning more each day. Secrets await deep in the cellar.",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Simulation"
+],
+"name": "Grape Stomper",
+"price": "$5.09",
+"release": "Dec 21, 2026",
+"ts": "2026-12-28T19:41:12.085629+00:00"
+},
 "4634560": {
 "desc": "Clean carpets, earn money, and grow stronger in this incremental cleaning game. Scrub, rinse, and squeegee your way to profit\u2014before time resets and you start again.",
 "descriptors": [],
@@ -22549,6 +22575,20 @@
 "release": "Oct 23, 2026",
 "ts": "2026-10-25T13:30:46.227136+00:00"
 },
+"5317860": {
+"desc": "Build a Slavic gord and lead your warband across a great map of the Slavic lands: 68 provinces, each one a full RTS map. A 90s-style real-time strategy with a deep simulation, where wars are won with granaries, supply trains, weather and faith long before the first blow.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Strategy",
+"Early Access"
+],
+"name": "Slavs: Tribes at War",
+"price": "$10.49",
+"release": "Dec 18, 2026",
+"ts": "2026-12-28T19:41:08.699148+00:00"
+},
 "5322140": {
 "desc": "Your cozy bakery is a little\u2026 messy \ud83c\udf70 Sort, organize, and put away about 3,000 freshly baked treats. Take your time, enjoy the cozy atmosphere, and turn bakery chaos into perfect order.",
 "descriptors": [],
@@ -23579,6 +23619,21 @@
 "release": "Dec 7, 2026",
 "ts": "2026-12-11T06:20:59.373211+00:00"
 },
+"5608670": {
+"desc": "Grow your horde, eradicate humanity! Bow Before the Horde is an incremental game where your sole goal is to build a massive horde and wipe out your foes. Upgrade your abilities, level up your troops, and collect gems. Face increasingly chaotic, large-scale battles.",
+"descriptors": [
+5
+],
+"genres": [
+"Action",
+"Casual",
+"Indie"
+],
+"name": "Bow Before the Horde",
+"price": "$4.92",
+"release": "Dec 22, 2026",
+"ts": "2026-12-28T19:41:05.257570+00:00"
+},
 "5610820": {
 "desc": "Physics street football. Run routes, fight for catches, run up walls and lay people out. Play 1 ON 1 up to 5 ON 5 against the CPU, or online with up to 10 players on PC and phones.",
 "descriptors": [],
@@ -23767,6 +23822,21 @@
 "price": "$2.99",
 "release": "Dec 24, 2026",
 "ts": "2026-12-25T16:12:15.161474+00:00"
+},
+"5783200": {
+"desc": "Experience the deepest economic simulation ever made. Lead Korzarkia through economic crisis from the minister's desk. Set budgets, taxes and monetary policy, confront banking failures and political pressure, and face the consequences of your decisions in a deeply connected economic simulation.",
+"descriptors": [
+5
+],
+"genres": [
+"Indie",
+"Simulation",
+"Strategy"
+],
+"name": "Boom and Bust: A Minister's Dilemma",
+"price": "$16.99",
+"release": "Dec 26, 2026",
+"ts": "2026-12-28T19:41:01.852969+00:00"
 },
 "599140": {
 "desc": "Build and manage a medieval graveyard while facing ethical dilemmas and making questionable decisions. Welcome to Graveyard Keeper, the most inaccurate medieval cemetery sim of the year.",
