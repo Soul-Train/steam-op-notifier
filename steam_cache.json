@@ -22297,9 +22297,9 @@
 "Simulation"
 ],
 "name": "Tidy Farm",
-"price": "$5.09",
+"price": "$4.19",
 "release": "Oct 26, 2026",
-"ts": "2026-10-29T15:47:39.808876+00:00"
+"ts": "2026-12-29T22:33:21.193997+00:00"
 },
 "5228390": {
 "desc": "Football manager inspired by 90s classics. Run your club, sign and sell players, and set tactics. Enjoy matches via results, spectator or interactive mode. Play solo, with up to 4 local managers or 8 online players. Includes an editor and patches.",
@@ -22463,6 +22463,20 @@
 "price": "$8.99",
 "release": "Nov 3, 2026",
 "ts": "2026-11-04T16:45:11.612519+00:00"
+},
+"5274480": {
+"desc": "From underdogs to a dynasty that defines an era. Draft and develop players, sign free agents, make trades, and manage your stadium in a deep baseball club management sim. Two-way stars, breakout players, and unexpected transfers\u2014every season writes a new story.",
+"descriptors": [],
+"genres": [
+"Indie",
+"Simulation",
+"Sports",
+"Early Access"
+],
+"name": "Ballpark Champions \u2014 Japanese Baseball Club Manager",
+"price": "$15.29",
+"release": "Dec 23, 2026",
+"ts": "2026-12-29T22:35:26.099205+00:00"
 },
 "5275590": {
 "desc": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
@@ -24167,6 +24181,20 @@
 "total": 70,
 "ts": "2026-08-06T04:02:06.128568+00:00",
 "verdict": "Very Positive"
+},
+"897450": {
+"desc": "A living world full of surprises, secrets and danger awaits in The Survivalists, an adventure-filled survival sandbox set in The Escapists universe. Explore, build, craft and even train monkeys with up to three friends in a desperate bid to survive. Have you got what it takes to be a Survivalist?",
+"descriptors": [],
+"genres": [
+"Action",
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "The Survivalists",
+"price": "$2.49",
+"release": "Oct 9, 2020",
+"ts": "2026-12-29T22:33:57.963571+00:00"
 },
 "903930": {
 "desc": "Isometric insurgent simulator. Fight on foot and in vehicles, build and steal a private arsenal and bring the war home to the businessmen who started it all in this continuation of the Brigador saga.",
