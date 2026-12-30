@@ -6941,6 +6941,17 @@
 "release": "Oct 22, 2026",
 "ts": "2026-10-23T13:59:17.669465+00:00"
 },
+"3259910": {
+"desc": "Step into the world of galactic combat in &quot;WarOS&quot;, a Chinese sci-fi game! It creates its own structure, integrating the core gameplay of RTS with the details, plot and growth system of RPG, simplifying complex micro-manipulation, and making the game experience both fun and exhilarating.",
+"descriptors": [],
+"genres": [
+"Strategy"
+],
+"name": "WarOS",
+"price": "$17.99",
+"release": "Dec 28, 2026",
+"ts": "2026-12-30T22:39:02.661444+00:00"
+},
 "3271280": {
 "desc": "Gather and grow cards in Shroom &amp; Gloom, a moody first-person, roguelike double-deckbuilder bursting with fungal foes and mountains of mega-combos!",
 "descriptors": [],
@@ -17016,6 +17027,17 @@
 "ts": "2026-08-25T02:17:03.974373+00:00",
 "verdict": "Very Positive"
 },
+"4560870": {
+"desc": "A roguelike action game where you absorb bullets to fight. Switch between Light and Dark, turn bullets into energy, and unleash powerful bursts! Build your skills and survive the overwhelming bullet storm.",
+"descriptors": [],
+"genres": [
+"Action"
+],
+"name": "\u30ac\u30c3\u30c1\u30e3\uff01\u30b5\u30d0\u30a4\u30d0\u30fc",
+"price": "$7.19",
+"release": "Dec 28, 2026",
+"ts": "2026-12-30T22:38:55.631811+00:00"
+},
 "4562940": {
 "desc": "HOPE 01 is a single player extraction survival RPG with multiple endings. Explore, Loot, and Fight your way through the dangerous enemies and bosses of the hab cluster and solve the mystery of the legendary HAB 01.",
 "descriptors": [
@@ -18813,6 +18835,19 @@
 "price": "$8.37",
 "release": "Oct 22, 2026",
 "ts": "2026-10-23T14:01:08.423821+00:00"
+},
+"4772980": {
+"desc": "Combine the Baby Dragon's versatility with the Young Dragon's strength to overcome challenges and guide this team of Dragons back home. Play solo with both Dragons or team up with friends to jump, solve puzzles, dodge hazards and glide your way to safety. Just make sure they don't fall all at once!",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Casual",
+"Indie"
+],
+"name": "Dragon Up! Together",
+"price": "$5.99",
+"release": "Dec 18, 2026",
+"ts": "2026-12-30T22:38:59.158239+00:00"
 },
 "4773180": {
 "desc": "They killed your cat. Fatal mistake. In this magic-infused bullet-heaven roguelike, develop your wizard, upgrade and evolve spells, collect items, and create unstoppable builds while battling hordes of enemies.",
@@ -23752,6 +23787,19 @@
 "price": "$13.99",
 "release": "Dec 14, 2026",
 "ts": "2026-12-16T19:17:07.586181+00:00"
+},
+"5649130": {
+"desc": "Run a pawnshop on the road to immortality. No questions asked. Haggle by day, hunt for treasure by lamplight at night. That flying sword someone pawned? Take it into the Arena and fight in first person. Streets and townsfolk are layered 2D paper cutouts. Every treasure is 3D.",
+"descriptors": [],
+"genres": [
+"RPG",
+"Simulation",
+"Strategy"
+],
+"name": "No Questions Asked? As If!",
+"price": "$14.39",
+"release": "Dec 24, 2026",
+"ts": "2026-12-30T22:39:06.381142+00:00"
 },
 "564940": {
 "desc": "Alone With You is a bittersweet sci-fi adventure game that goes right for the heart. Escape a doomed space colony with the help of your troubled AI companion and four chatty holograms in this unique blend of adventure &amp; visual novel storytelling.",
