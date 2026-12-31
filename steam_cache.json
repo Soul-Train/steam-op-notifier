@@ -14874,6 +14874,19 @@
 "release": "Jun 22, 2026",
 "ts": "2026-11-26T00:48:23.976283+00:00"
 },
+"4313160": {
+"desc": "Castle of the Winds is a classic early Windows roguelike. Set in a world inspired by Norse mythology, players explore procedurally generated dungeons beneath a quiet village, battling monsters, discovering magical items, and unraveling the mystery of an ancient evil.",
+"descriptors": [],
+"genres": [
+"Indie",
+"RPG",
+"Free To Play"
+],
+"name": "Castle of the Winds",
+"price": "Free",
+"release": "Dec 30, 2026",
+"ts": "2026-12-31T22:29:10.035827+00:00"
+},
 "4314170": {
 "desc": "Physics-driven ski game with fully simulated bodies and flexible skis. No trick buttons. Control, timing, and motion earn every move. Full customization, tunable physics, community maps, multiplayer.",
 "descriptors": [],
@@ -17236,6 +17249,22 @@
 "release": "Nov 11, 2026",
 "ts": "2026-11-13T01:38:32.753100+00:00"
 },
+"4575010": {
+"desc": "\u201cFinding a wife in a week? Are you for real?!&quot; Your parents are visiting next week, and they expect you to show up with a bride. With only days left, your only hope may be the five gorgeous women staying at your seaside guesthouse. As feelings shift fast, who will you choose?",
+"descriptors": [
+1,
+5
+],
+"genres": [
+"Adventure",
+"RPG",
+"Simulation"
+],
+"name": "Too Hot to Be True",
+"price": "$19.99",
+"release": "Dec 16, 2026",
+"ts": "2026-12-31T22:29:17.303391+00:00"
+},
 "4576490": {
 "desc": "Casualties: Unknown is an unforgiving cave-exploration survival simulator. Your captors have tasked you with retrieving lost cargo on a foreign planet, explore its 11 layers and do your best to survive diverse hostile environments. You are just one of the thousands of test subjects sent to die.",
 "descriptors": [
@@ -17374,6 +17403,19 @@
 "total": 330,
 "ts": "2026-07-29T04:01:41.215575+00:00",
 "verdict": "Very Positive"
+},
+"4595270": {
+"desc": "Tactical Commanders R revives the classic large-scale sci-fi strategy warfare of the original Tactical Commanders. Command your forces, control the battlefield, and experience intense real-time strategic combat once again.",
+"descriptors": [],
+"genres": [
+"Massively Multiplayer",
+"Strategy",
+"Early Access"
+],
+"name": "Tactical Commanders R",
+"price": "$17.99",
+"release": "Dec 30, 2026",
+"ts": "2026-12-31T22:29:13.758768+00:00"
 },
 "4596010": {
 "desc": "Bar After Bar is a multiplayer game where 5 friends drive to the top of a mountain. You will be mixing drinks and throwing them at each other the whole way up. The drunker you get, the harder it is to drive. How far can you make it?",
