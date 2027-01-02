@@ -3566,6 +3566,19 @@
 "release": "Oct 26, 2026",
 "ts": "2026-10-27T15:09:13.104336+00:00"
 },
+"2551780": {
+"desc": "A &quot;spot the difference&quot; horror game where you have to monitor cameras in a haunted house and report anomalies. You have no choice but to finish the job. Can you spot every anomaly? Can you survive the night?",
+"descriptors": [],
+"genres": [
+"Casual",
+"Indie",
+"Strategy"
+],
+"name": "Midnight Monitor: Anomaly Watch",
+"price": "$6.99",
+"release": "Jan 1, 2027",
+"ts": "2027-01-02T01:49:20.644038+00:00"
+},
 "2551970": {
 "desc": "A challenging post-apocalyptic roguelite turn-based RPG about the psychological stresses of adventuring with complete idiots. Lead a crew of flawed heroes against the consequences of their own terrible decisions. Can you keep your heroes together when everyone thinks they're in charge?",
 "descriptors": [],
@@ -11150,9 +11163,9 @@
 "Indie"
 ],
 "name": "Desktop Duck",
-"price": "$3.99",
+"price": "$3.49",
 "release": "Oct 29, 2026",
-"ts": "2026-11-01T15:40:41.046799+00:00"
+"ts": "2027-01-02T01:47:20.018754+00:00"
 },
 "3901910": {
 "desc": "Embark on a journey to save the prince\u2019s eyesight in this 2D puzzle-adventure game featuring beautiful hand-drawn art and a bittersweet tale of wishes and what we\u2019re willing to do to make them come true. Utilize your wolf and princess forms to lead the way!",
@@ -20941,6 +20954,19 @@
 "price": "$3.99",
 "release": "Dec 6, 2026",
 "ts": "2026-12-11T06:21:02.789197+00:00"
+},
+"5030960": {
+"desc": "A psychological horror game about the night shift at a pawn shop. Haggle with whoever walks up to the window, inspect what they sell you, and stock the shelf behind you. People keep going missing on the canal road. Their things keep turning up at your counter.",
+"descriptors": [],
+"genres": [
+"Adventure",
+"Indie",
+"Simulation"
+],
+"name": "PAWN SHIFT",
+"price": "$3.39",
+"release": "Dec 26, 2026",
+"ts": "2027-01-02T01:49:17.007552+00:00"
 },
 "5031150": {
 "desc": "2030: AI companions reshape romance. As an emotion engineer with missing memories, you awaken in a tangled love affair. A commanding boss, an awakened AI, an anti-AI rebel, and a mysterious system enter your life. Each choice rewrites fate. Is algorithmic love still love?",
